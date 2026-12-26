@@ -1,0 +1,89 @@
+<svg viewBox="0 0 680 520" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: var(--font-sans, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif); }
+    .ttl { font-size: 14px; font-weight: 500; fill: var(--color-text-primary, #1a1a1a); }
+    .lbl { font-size: 12px; fill: var(--color-text-secondary, #5c5c5c); }
+    .sm  { font-size: 11px; }
+    .hint{ font-size: 12px; fill: var(--color-text-tertiary, #8a8a8a); }
+    .frame { fill: none; stroke: var(--color-border-tertiary, rgba(128,128,128,0.25)); stroke-width: 0.5; }
+  </style>
+
+  <!-- 标题 -->
+  <text x="340" y="26" text-anchor="middle" class="ttl">常见辅酶按"转移基团"分类</text>
+  <text x="340" y="44" text-anchor="middle" class="hint">维生素来源 → 辅酶形式 → 在代谢中搬运什么</text>
+
+  <!-- 分类框 1：电子/氢 -->
+  <rect x="20" y="60" width="300" height="200" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+  <text x="36" y="82" class="ttl">① 电子 / 氢负离子（氧化还原载体）</text>
+  <text x="36" y="100" class="lbl">B3 烟酸、B2 核黄素、CoQ</text>
+
+  <rect x="36" y="110" width="130" height="56" rx="6" fill="#E6F1FB" stroke="#042C53" stroke-width="0.8"/>
+  <text x="101" y="132" text-anchor="middle" class="sm" fill="#042C53">NAD⁺ / NADH</text>
+  <text x="101" y="148" text-anchor="middle" class="sm" fill="#042C53">递 H⁻（2e⁻）</text>
+
+  <rect x="176" y="110" width="130" height="56" rx="6" fill="#E6F1FB" stroke="#042C53" stroke-width="0.8"/>
+  <text x="241" y="132" text-anchor="middle" class="sm" fill="#042C53">NADP⁺ / NADPH</text>
+  <text x="241" y="148" text-anchor="middle" class="sm" fill="#042C53">还原当量（合成用）</text>
+
+  <rect x="36" y="176" width="130" height="56" rx="6" fill="#E6F1FB" stroke="#042C53" stroke-width="0.8"/>
+  <text x="101" y="198" text-anchor="middle" class="sm" fill="#042C53">FAD / FADH₂</text>
+  <text x="101" y="214" text-anchor="middle" class="sm" fill="#042C53">递 2H（呼吸链）</text>
+
+  <rect x="176" y="176" width="130" height="56" rx="6" fill="#E6F1FB" stroke="#042C53" stroke-width="0.8"/>
+  <text x="241" y="198" text-anchor="middle" class="sm" fill="#042C53">FMN / FMNH₂</text>
+  <text x="241" y="214" text-anchor="middle" class="sm" fill="#042C53">复合体 I 起始</text>
+
+  <!-- 分类框 2：酰基 -->
+  <rect x="360" y="60" width="300" height="200" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+  <text x="376" y="82" class="ttl">② 酰基（B5 泛酸、硫辛酸）</text>
+  <text x="376" y="100" class="lbl">以"活化硫酯"形式搬运酰基</text>
+
+  <rect x="376" y="110" width="130" height="56" rx="6" fill="#E1F5EE" stroke="#04342C" stroke-width="0.8"/>
+  <text x="441" y="132" text-anchor="middle" class="sm" fill="#04342C">CoA（辅酶 A）</text>
+  <text x="441" y="148" text-anchor="middle" class="sm" fill="#04342C">乙酰基→TCA</text>
+
+  <rect x="516" y="110" width="130" height="56" rx="6" fill="#E1F5EE" stroke="#04342C" stroke-width="0.8"/>
+  <text x="581" y="132" text-anchor="middle" class="sm" fill="#04342C">ACP（酰基载体蛋白）</text>
+  <text x="581" y="148" text-anchor="middle" class="sm" fill="#04342C">脂肪酸合成</text>
+
+  <rect x="376" y="176" width="130" height="56" rx="6" fill="#E1F5EE" stroke="#04342C" stroke-width="0.8"/>
+  <text x="441" y="198" text-anchor="middle" class="sm" fill="#04342C">硫辛酸</text>
+  <text x="441" y="214" text-anchor="middle" class="sm" fill="#04342C">酰基 + 2e⁻</text>
+
+  <rect x="516" y="176" width="130" height="56" rx="6" fill="#E1F5EE" stroke="#04342C" stroke-width="0.8"/>
+  <text x="581" y="198" text-anchor="middle" class="sm" fill="#04342C">辅酶 Q（CoQ）</text>
+  <text x="581" y="214" text-anchor="middle" class="sm" fill="#04342C">呼吸链电子流</text>
+
+  <!-- 分类框 3：一碳单位 -->
+  <rect x="20" y="280" width="200" height="130" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+  <text x="36" y="302" class="ttl">③ 一碳单位（B9 叶酸）</text>
+  <rect x="36" y="314" width="168" height="50" rx="6" fill="#FAEEDA" stroke="#412402" stroke-width="0.8"/>
+  <text x="120" y="334" text-anchor="middle" class="sm" fill="#412402">FH₄（四氢叶酸）</text>
+  <text x="120" y="350" text-anchor="middle" class="sm" fill="#412402">甲基/亚甲基转移</text>
+  <rect x="36" y="372" width="168" height="30" rx="6" fill="#FAEEDA" stroke="#412402" stroke-width="0.8"/>
+  <text x="120" y="391" text-anchor="middle" class="sm" fill="#412402">SAM（S-腺苷甲硫氨酸）</text>
+
+  <!-- 分类框 4：羧化/脱羧 -->
+  <rect x="240" y="280" width="200" height="130" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+  <text x="256" y="302" class="ttl">④ 氨基 / 羧基</text>
+  <rect x="256" y="314" width="168" height="50" rx="6" fill="#FBE9E7" stroke="#8C1D18" stroke-width="0.8"/>
+  <text x="340" y="334" text-anchor="middle" class="sm" fill="#8C1D18">PLP（磷酸吡哆醛）</text>
+  <text x="340" y="350" text-anchor="middle" class="sm" fill="#8C1D18">转氨 / 脱羧（B6）</text>
+  <rect x="256" y="372" width="168" height="30" rx="6" fill="#FBE9E7" stroke="#8C1D18" stroke-width="0.8"/>
+  <text x="340" y="391" text-anchor="middle" class="sm" fill="#8C1D18">生物素：递 CO₂（B7）</text>
+
+  <!-- 分类框 5：醛基/重排 -->
+  <rect x="460" y="280" width="200" height="130" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+  <text x="476" y="302" class="ttl">⑤ 醛基 / 分子内重排</text>
+  <rect x="476" y="314" width="168" height="50" rx="6" fill="#EDE7F6" stroke="#311B92" stroke-width="0.8"/>
+  <text x="560" y="334" text-anchor="middle" class="sm" fill="#311B92">TPP（焦磷酸硫胺素）</text>
+  <text x="560" y="350" text-anchor="middle" class="sm" fill="#311B92">α-酮酸脱羧（B1）</text>
+  <rect x="476" y="372" width="168" height="30" rx="6" fill="#EDE7F6" stroke="#311B92" stroke-width="0.8"/>
+  <text x="560" y="391" text-anchor="middle" class="sm" fill="#311B92">B12：1,2-重排</text>
+
+  <!-- 底部：连接反应链 -->
+  <text x="340" y="440" text-anchor="middle" class="hint">辅酶是代谢流的"接口"：TCA / 呼吸链 / 糖异生 / 氨基酸代谢共用同一套载体</text>
+  <rect x="20" y="456" width="640" height="48" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.25))" class="frame"/>
+  <text x="340" y="476" text-anchor="middle" class="lbl">例：丙酮酸 →（TPP + 硫辛酸 + CoA）→ 乙酰-CoA →（NAD⁺/FAD/CoQ）→ 呼吸链</text>
+  <text x="340" y="494" text-anchor="middle" class="lbl">氨基转移（PLP）→ 一碳单位（FH₄）→ 再甲基化（SAM / B12）</text>
+</svg>

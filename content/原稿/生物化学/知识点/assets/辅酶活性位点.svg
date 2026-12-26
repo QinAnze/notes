@@ -1,0 +1,98 @@
+<svg viewBox="0 0 680 560" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family: var(--font-sans, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif); }
+    .ttl { font-size: 14px; font-weight: 500; fill: var(--color-text-primary, #1a1a1a); }
+    .lbl { font-size: 12px; fill: var(--color-text-secondary, #5c5c5c); }
+    .sm  { font-size: 11px; }
+    .hint{ font-size: 12px; fill: var(--color-text-tertiary, #8a8a8a); }
+    .frame { fill: none; stroke: var(--color-border-tertiary, rgba(128,128,128,0.25)); stroke-width: 0.5; }
+  </style>
+
+  <text x="340" y="26" text-anchor="middle" class="ttl">七种辅酶的"活性位点"与化学反应</text>
+  <text x="340" y="44" text-anchor="middle" class="hint">红色标记 = 转移基团实际落点；虚线箭头 = 电子/质子流向</text>
+
+  <!-- NAD+ -->
+  <g>
+    <rect x="20" y="58" width="300" height="140" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+    <text x="34" y="80" class="ttl">NAD⁺ → NADH（B3 烟酸）</text>
+    <text x="34" y="96" class="lbl">烟酰胺 C4 接受氢负离子（H⁻ = 2e⁻ + H⁺）</text>
+    <rect x="110" y="112" width="80" height="52" rx="4" fill="#E6F1FB" stroke="#042C53" stroke-width="0.8"/>
+    <text x="150" y="134" text-anchor="middle" class="sm" fill="#042C53">烟酰胺环</text>
+    <text x="150" y="150" text-anchor="middle" class="sm" fill="#042C53">(C4–H)</text>
+    <rect x="210" y="112" width="96" height="52" rx="4" fill="#F5F5F5" stroke="var(--color-border-tertiary, rgba(128,128,128,0.4))" stroke-width="0.8"/>
+    <text x="258" y="134" text-anchor="middle" class="sm">核糖-磷酸</text>
+    <text x="258" y="150" text-anchor="middle" class="sm">(连接 ADP 部分)</text>
+    <path d="M 190 138 L 208 138" stroke="#8C1D18" stroke-width="1.5" marker-end="url(#arR)"/>
+    <text x="34" y="188" class="sm" fill="#8C1D18">关键：只转移"还原当量"，被还原的是烟酰胺而非整个分子；NADPH 只差一个 2′-磷酸</text>
+  </g>
+
+  <!-- FAD -->
+  <g>
+    <rect x="360" y="58" width="300" height="140" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+    <text x="374" y="80" class="ttl">FAD → FADH₂（B2 核黄素）</text>
+    <text x="374" y="96" class="lbl">异咯嗪环 N1/N5 接受两个氢原子</text>
+    <rect x="440" y="112" width="110" height="52" rx="4" fill="#E6F1FB" stroke="#042C53" stroke-width="0.8"/>
+    <text x="495" y="134" text-anchor="middle" class="sm" fill="#042C53">异咯嗪 (isoalloxazine)</text>
+    <text x="495" y="150" text-anchor="middle" class="sm" fill="#042C53">N1–H / N5–H</text>
+    <rect x="570" y="112" width="76" height="52" rx="4" fill="#F5F5F5" stroke="var(--color-border-tertiary, rgba(128,128,128,0.4))" stroke-width="0.8"/>
+    <text x="608" y="134" text-anchor="middle" class="sm">核糖醇-P</text>
+    <text x="608" y="150" text-anchor="middle" class="sm">(ADP 部分)</text>
+    <path d="M 550 138 L 568 138" stroke="#8C1D18" stroke-width="1.5" marker-end="url(#arR)"/>
+    <text x="374" y="188" class="sm" fill="#8C1D18">关键：与酶蛋白共价/紧密结合（黄素蛋白），FMN 为缺 ADP 的简化形式</text>
+  </g>
+
+  <!-- CoA -->
+  <g>
+    <rect x="20" y="218" width="300" height="150" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+    <text x="34" y="240" class="ttl">CoA → 乙酰-CoA（B5 泛酸）</text>
+    <text x="34" y="256" class="lbl">末端巯基（-SH）与羧基缩合成高能硫酯</text>
+    <rect x="70" y="270" width="200" height="52" rx="4" fill="#E1F5EE" stroke="#04342C" stroke-width="0.8"/>
+    <text x="170" y="292" text-anchor="middle" class="sm" fill="#04342C">泛酸—β-巯基乙胺—ADP</text>
+    <text x="170" y="308" text-anchor="middle" class="sm" fill="#04342C">末端 –S–CO–CH₃（硫酯键）</text>
+    <path d="M 170 322 L 170 336" stroke="#8C1D18" stroke-width="1.5" marker-end="url(#arR)"/>
+    <text x="34" y="356" class="sm" fill="#8C1D18">关键：硫酯 ΔG°′ ≈ −31 kJ/mol，"活化"的酰基由此驱动 TCA 与脂肪酸 β-氧化</text>
+  </g>
+
+  <!-- TPP -->
+  <g>
+    <rect x="360" y="218" width="300" height="150" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+    <text x="374" y="240" class="ttl">TPP（B1 硫胺素焦磷酸）</text>
+    <text x="374" y="256" class="lbl">噻唑环 C2 生成碳负离子，进攻 α-酮酸</text>
+    <rect x="420" y="270" width="160" height="52" rx="4" fill="#EDE7F6" stroke="#311B92" stroke-width="0.8"/>
+    <text x="500" y="292" text-anchor="middle" class="sm" fill="#311B92">噻唑环 C2⁻（内鎓盐）</text>
+    <text x="500" y="308" text-anchor="middle" class="sm" fill="#311B92">丙酮酸脱羧的"电子池"</text>
+    <path d="M 500 322 L 500 336" stroke="#8C1D18" stroke-width="1.5" marker-end="url(#arR)"/>
+    <text x="374" y="356" class="sm" fill="#8C1D18">关键：PDH / α-KGDH / 转酮醇酶共用；缺 B1 → 丙酮酸堆积 → 脚气病 / Wernicke 脑病</text>
+  </g>
+
+  <!-- PLP -->
+  <g>
+    <rect x="20" y="388" width="300" height="150" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+    <text x="34" y="410" class="ttl">PLP（B6 磷酸吡哆醛）</text>
+    <text x="34" y="426" class="lbl">醛基与酶 Lys 形成内部醛亚胺(Schiff 碱)</text>
+    <rect x="80" y="440" width="180" height="52" rx="4" fill="#FBE9E7" stroke="#8C1D18" stroke-width="0.8"/>
+    <text x="170" y="462" text-anchor="middle" class="sm" fill="#8C1D18">吡啶环 C4′ 醛基</text>
+    <text x="170" y="478" text-anchor="middle" class="sm" fill="#8C1D18">–CH=N–Lys（Schiff 碱）</text>
+    <path d="M 170 492 L 170 506" stroke="#8C1D18" stroke-width="1.5" marker-end="url(#arR)"/>
+    <text x="34" y="526" class="sm" fill="#8C1D18">关键：一个辅酶统管转氨、脱羧、消旋；底物氨基替代 Lys 后形成外部醛亚胺</text>
+  </g>
+
+  <!-- FH4 -->
+  <g>
+    <rect x="360" y="388" width="300" height="150" rx="10" fill="var(--color-bg-secondary, #F3F6FA)" stroke="var(--color-border-tertiary, rgba(128,128,128,0.3))" class="frame"/>
+    <text x="374" y="410" class="ttl">FH₄（B9 叶酸还原产物）</text>
+    <text x="374" y="426" class="lbl">喋啶环携带一碳单位于 N5 / N10</text>
+    <rect x="400" y="440" width="200" height="52" rx="4" fill="#FAEEDA" stroke="#412402" stroke-width="0.8"/>
+    <text x="500" y="462" text-anchor="middle" class="sm" fill="#412402">N5-甲基-FH₄ / N5,N10-亚甲基-FH₄</text>
+    <text x="500" y="478" text-anchor="middle" class="sm" fill="#412402">N10-甲酰-FH₄ / N5,N10-甲炔-FH₄</text>
+    <path d="M 500 492 L 500 506" stroke="#8C1D18" stroke-width="1.5" marker-end="url(#arR)"/>
+    <text x="374" y="526" class="sm" fill="#8C1D18">关键：甲钴胺素(B12)是 N5-甲基-FH₄ 把甲基交给同型半胱氨酸的必要搭档</text>
+  </g>
+
+  <!-- 图例 -->
+  <defs>
+    <marker id="arR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--color-text-secondary, #5c5c5c)"/>
+    </marker>
+  </defs>
+</svg>
