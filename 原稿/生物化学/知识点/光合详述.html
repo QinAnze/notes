@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html><head><title>光合详述</title><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta property="og:title" content="光合详述"/><meta property="og:description" content="光合作用详述：光反应、暗反应与 C3/C4/CAM 相关笔记：糖分解、电子传递链、基本类型 0. 总反应与读法 \ce6CO2+6H2O−&amp;gt;[light]C6H12O6+6O2 拆成两个阶段： \ce6CO2+18ATP+12NADPH−&amp;gt;C6H12O6+18ADP+12NADP++18Pi​ 光反应在类囊体膜上：把光能变成 ATP 与 NADPH，并放出 O₂。 **暗反应（Calvin–Benson 循环）**在基质中：用 ATP 与 NADPH 把 CO₂ 固定成糖。 C4 与 CAM 是两条”预浓缩 CO₂”的路线，最终仍然汇入 Calvin 循环。 缩写表： 缩写全称缩写全称RuBPribulose-1,5-bisphosphatePGA3-phosphoglycerateBPGA1,3-bisphosphoglycerateG3Pglyceraldehyde-3-phosphateDHAPdihydroxyacetone phosphateRu5Pribulose-5-phosphateR5Pribose-5-phosphateXu5Pxylulose-5-phosphateS7Psedoheptulose-7-phosphateE4Perythrose-4-phosphatePEPphosphoenolpyruvateOAAoxaloacetateMALmalatePYRpyruvatePEPCPEP carboxylasePPDKpyruvate phosphate dikinaseMEmalic enzymeMDHmalate dehydrogenaseCAcarbonic anhydraseOECoxygen-evolving complexPQplastoquinonePCplastocyaninFdferredoxinFNRFd-NADP⁺ reductase 1."/><meta property="og:image" content="https://qinanze.github.io/notes/static/og-image.png"/><meta property="og:width" content="1200"/><meta property="og:height" content="675"/><link rel="icon" href="../../../static/icon.png"/><meta name="description" content="光合作用详述：光反应、暗反应与 C3/C4/CAM 相关笔记：糖分解、电子传递链、基本类型 0. 总反应与读法 \ce6CO2+6H2O−&amp;gt;[light]C6H12O6+6O2 拆成两个阶段： \ce6CO2+18ATP+12NADPH−&amp;gt;C6H12O6+18ADP+12NADP++18Pi​ 光反应在类囊体膜上：把光能变成 ATP 与 NADPH，并放出 O₂。 **暗反应（Calvin–Benson 循环）**在基质中：用 ATP 与 NADPH 把 CO₂ 固定成糖。 C4 与 CAM 是两条”预浓缩 CO₂”的路线，最终仍然汇入 Calvin 循环。 缩写表： 缩写全称缩写全称RuBPribulose-1,5-bisphosphatePGA3-phosphoglycerateBPGA1,3-bisphosphoglycerateG3Pglyceraldehyde-3-phosphateDHAPdihydroxyacetone phosphateRu5Pribulose-5-phosphateR5Pribose-5-phosphateXu5Pxylulose-5-phosphateS7Psedoheptulose-7-phosphateE4Perythrose-4-phosphatePEPphosphoenolpyruvateOAAoxaloacetateMALmalatePYRpyruvatePEPCPEP carboxylasePPDKpyruvate phosphate dikinaseMEmalic enzymeMDHmalate dehydrogenaseCAcarbonic anhydraseOECoxygen-evolving complexPQplastoquinonePCplastocyaninFdferredoxinFNRFd-NADP⁺ reductase 1."/><meta name="generator" content="Quartz"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link href="../../../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://fonts.googleapis.com/css2?family=IBM Plex Mono&amp;family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;display=swap" rel="stylesheet" type="text/css" spa-preserve/><script src="../../../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch(`../../../static/contentIndex.json`).then(data => data.json())</script></head><body data-slug="原稿/生物化学/知识点/光合详述"><div id="quartz-root" class="page"><div class="bg-stack" aria-hidden="true"><div class="bg-layer bg-image-light"></div><div class="bg-layer bg-image-dark"></div><div class="bg-tint"></div></div><div id="quartz-body"><div class="left sidebar"><h1 class="page-title"><a href="https://qinanze.github.io/notes/" data-router-ignore="true">🪴 Quartz 4.0</a><a href="#" class="page-back" id="page-back-btn" title="返回上一级" aria-label="返回上一级"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="20" y1="12" x2="5" y2="12"></line><polyline points="11,18 5,12 11,6"></polyline></svg></a></h1><div class="spacer mobile-only"></div><div class="search"><div id="search-icon"><p>Search</p><div></div><svg tabIndex="0" aria-labelledby="title desc" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title id="title">Search</title><desc id="desc">Search</desc><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg></div><div id="search-container"><div id="search-space"><input autocomplete="off" id="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div id="results-container"></div></div></div></div><div class="darkmode"><input class="toggle" id="darkmode-toggle" type="checkbox" tabIndex="-1"/><label id="toggle-label-light" for="darkmode-toggle" tabIndex="-1"><svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" id="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35;" xmlSpace="preserve"><title>Light mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg></label><label id="toggle-label-dark" for="darkmode-toggle" tabIndex="-1"><svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" id="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background='new 0 0 100 100'" xmlSpace="preserve"><title>Dark mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></label></div><div class="toc desktop-only"><button type="button" id="toc"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="toc-content"><ul class="overflow"><li class="depth-0"><a href="#光合作用详述光反应暗反应与-c3c4cam" data-for="光合作用详述光反应暗反应与-c3c4cam">光合作用详述：光反应、暗反应与 C3/C4/CAM</a></li><li class="depth-1"><a href="#0-总反应与读法" data-for="0-总反应与读法">0. 总反应与读法</a></li><li class="depth-1"><a href="#1-总览图" data-for="1-总览图">1. 总览图</a></li><li class="depth-1"><a href="#2-光反应类囊体膜上的-z-方案" data-for="2-光反应类囊体膜上的-z-方案">2. 光反应：类囊体膜上的 Z 方案</a></li><li class="depth-2"><a href="#21-色素与天线" data-for="21-色素与天线">2.1 色素与天线</a></li><li class="depth-2"><a href="#22-光系统-ii水的裂解" data-for="22-光系统-ii水的裂解">2.2 光系统 II：水的裂解</a></li><li class="depth-2"><a href="#23-细胞色素-b6f-与-q-循环" data-for="23-细胞色素-b6f-与-q-循环">2.3 细胞色素 b6f 与 Q 循环</a></li><li class="depth-2"><a href="#24-光系统-i-与铁氧还蛋白" data-for="24-光系统-i-与铁氧还蛋白">2.4 光系统 I 与铁氧还蛋白</a></li><li class="depth-2"><a href="#25-质子梯度与-atp-合酶" data-for="25-质子梯度与-atp-合酶">2.5 质子梯度与 ATP 合酶</a></li><li class="depth-2"><a href="#26-线性-vs-循环电子传递" data-for="26-线性-vs-循环电子传递">2.6 线性 vs 循环电子传递</a></li><li class="depth-2"><a href="#27-光保护" data-for="27-光保护">2.7 光保护</a></li><li class="depth-2"><a href="#28-z-方案的电位阶梯" data-for="28-z-方案的电位阶梯">2.8 Z 方案的电位阶梯</a></li><li class="depth-1"><a href="#3-暗反应calvinbenson-循环" data-for="3-暗反应calvinbenson-循环">3. 暗反应：Calvin–Benson 循环</a></li><li class="depth-2"><a href="#31-三个阶段" data-for="31-三个阶段">3.1 三个阶段</a></li><li class="depth-2"><a href="#32-分步反应mhchem" data-for="32-分步反应mhchem">3.2 分步反应（mhchem）</a></li><li class="depth-2"><a href="#33-化学计量" data-for="33-化学计量">3.3 化学计量</a></li><li class="depth-2"><a href="#34-调控" data-for="34-调控">3.4 调控</a></li><li class="depth-2"><a href="#35-光呼吸" data-for="35-光呼吸">3.5 光呼吸</a></li><li class="depth-1"><a href="#4-c3-途径" data-for="4-c3-途径">4. C3 途径</a></li><li class="depth-1"><a href="#5-c4-途径" data-for="5-c4-途径">5. C4 途径</a></li><li class="depth-2"><a href="#51-解剖基础kranz-结构" data-for="51-解剖基础kranz-结构">5.1 解剖基础：Kranz 结构</a></li><li class="depth-2"><a href="#52-四步" data-for="52-四步">5.2 四步</a></li><li class="depth-2"><a href="#53-三种亚型" data-for="53-三种亚型">5.3 三种亚型</a></li><li class="depth-2"><a href="#54-代价与收益" data-for="54-代价与收益">5.4 代价与收益</a></li><li class="depth-1"><a href="#6-cam-途径" data-for="6-cam-途径">6. CAM 途径</a></li><li class="depth-2"><a href="#61-时间分离" data-for="61-时间分离">6.1 时间分离</a></li><li class="depth-2"><a href="#62-特点" data-for="62-特点">6.2 特点</a></li><li class="depth-1"><a href="#7-c3--c4--cam-对比" data-for="7-c3--c4--cam-对比">7. C3 / C4 / CAM 对比</a></li><li class="depth-1"><a href="#8-能量与物质总账" data-for="8-能量与物质总账">8. 能量与物质总账</a></li><li class="depth-1"><a href="#9-常见误区" data-for="9-常见误区">9. 常见误区</a></li><li class="depth-1"><a href="#10-一页速记" data-for="10-一页速记">10. 一页速记</a></li></ul></div></div><div class="molecule-wrapper desktop-only" id="molecule-wrapper" style="display:none;"><h3>结构演示</h3><svg class="zoom-btn is-hidden" id="molecule-zoom-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大结构式"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div class="molecule-head"><span class="molecule-title" id="molecule-title">结构演示</span><span class="molecule-group" id="molecule-group"></span></div><div class="molecule-view" id="molecule-view"><div class="molecule-hint" id="molecule-hint">正在加载渲染器…</div></div><div class="molecule-meta" id="molecule-meta"></div><div class="molecule-ctrl"><button class="molecule-btn" id="molecule-prev" title="上一个结构" aria-label="上一个">◀</button><span class="molecule-index" id="molecule-index">0 / 0</span><button class="molecule-btn" id="molecule-next" title="下一个结构" aria-label="下一个">▶</button><button class="molecule-btn molecule-btn-mode" id="molecule-mode" title="切换 2D / 3D">看 3D</button></div><div class="molecule-tip" id="molecule-tip"></div><div class="zoom-overlay" id="molecule-zoom-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="molecule-zoom-body"></div></div></div></div></div><div class="center"><div class="page-header"><div class="popover-hint"><h1 class="article-title">光合详述</h1><p class="content-meta">Dec 26, 2026, 14 min read</p></div></div><article class="popover-hint"><h1 id="光合作用详述光反应暗反应与-c3c4cam">光合作用详述：光反应、暗反应与 C3/C4/CAM<a aria-hidden="true" tabindex="-1" href="#光合作用详述光反应暗反应与-c3c4cam" class="internal"></a></h1>
+<blockquote>
+<p>相关笔记：<a href="../../../原稿/生物化学/知识点/糖分解" class="internal">糖分解</a>、<a href="../../../细胞生物学/知识点/电子传递链" class="internal">电子传递链</a>、<a href="../../../原稿/生物化学/知识点/基本类型" class="internal">基本类型</a></p>
+</blockquote>
+<h2 id="0-总反应与读法">0. 总反应与读法<a aria-hidden="true" tabindex="-1" href="#0-总反应与读法" class="internal"></a></h2>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord">6</span><span class="mord mathnormal" style="margin-right:0.02778em;">CO</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">6</span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mopen">[</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.03588em;">g</span><span class="mord mathnormal">h</span><span class="mord mathnormal">t</span><span class="mclose">]</span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mord">6</span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mord">12</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord">6</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">6</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord">2</span></span></span></span></span></span></p>
+<p>拆成两个阶段：</p>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord">6</span><span class="mord mathnormal" style="margin-right:0.02778em;">CO</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">18</span><span class="mord text"><span class="mord">ATP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">12</span><span class="mord text"><span class="mord">NADPH</span></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mord">6</span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mord">12</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord">6</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">18</span><span class="mord text"><span class="mord">ADP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">12</span><span class="mord text"><span class="mord">NADP+</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">18</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></span></p>
+<ul>
+<li><strong>光反应</strong>在类囊体膜上：把光能变成 ATP 与 NADPH，并放出 O₂。</li>
+<li>**暗反应（Calvin–Benson 循环）**在基质中：用 ATP 与 NADPH 把 CO₂ 固定成糖。</li>
+<li><strong>C4 与 CAM</strong> 是两条”预浓缩 CO₂”的路线，最终仍然汇入 Calvin 循环。</li>
+</ul>
+<p>缩写表：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>缩写</th><th>全称</th><th>缩写</th><th>全称</th></tr></thead><tbody><tr><td>RuBP</td><td>ribulose-1,5-bisphosphate</td><td>PGA</td><td>3-phosphoglycerate</td></tr><tr><td>BPGA</td><td>1,3-bisphosphoglycerate</td><td>G3P</td><td>glyceraldehyde-3-phosphate</td></tr><tr><td>DHAP</td><td>dihydroxyacetone phosphate</td><td>Ru5P</td><td>ribulose-5-phosphate</td></tr><tr><td>R5P</td><td>ribose-5-phosphate</td><td>Xu5P</td><td>xylulose-5-phosphate</td></tr><tr><td>S7P</td><td>sedoheptulose-7-phosphate</td><td>E4P</td><td>erythrose-4-phosphate</td></tr><tr><td>PEP</td><td>phosphoenolpyruvate</td><td>OAA</td><td>oxaloacetate</td></tr><tr><td>MAL</td><td>malate</td><td>PYR</td><td>pyruvate</td></tr><tr><td>PEPC</td><td>PEP carboxylase</td><td>PPDK</td><td>pyruvate phosphate dikinase</td></tr><tr><td>ME</td><td>malic enzyme</td><td>MDH</td><td>malate dehydrogenase</td></tr><tr><td>CA</td><td>carbonic anhydrase</td><td>OEC</td><td>oxygen-evolving complex</td></tr><tr><td>PQ</td><td>plastoquinone</td><td>PC</td><td>plastocyanin</td></tr><tr><td>Fd</td><td>ferredoxin</td><td>FNR</td><td>Fd-NADP⁺ reductase</td></tr></tbody></table>
+<hr/>
+<h2 id="1-总览图">1. 总览图<a aria-hidden="true" tabindex="-1" href="#1-总览图" class="internal"></a></h2>
+<pre><code class="mermaid">flowchart LR
+  subgraph THY[&quot;类囊体膜 · 光反应&quot;]
+    H2O[&quot;H2O&quot;] -->|&quot;OEC 裂解&lt;br/>4 H+ 进腔&quot;| PSII[&quot;PSII P680&quot;]
+    PSII -->|&quot;Pheo → QA → QB&quot;| PQ[&quot;PQ / PQH2&quot;]
+    PQ -->|&quot;Q 循环&lt;br/>H+ 进腔&quot;| B6F[&quot;cyt b6f&quot;]
+    B6F --> PC[&quot;PC&quot;]
+    PC --> PSI[&quot;PSI P700&quot;]
+    PSI -->|&quot;A0 → A1 → Fx → FA/FB&quot;| FD[&quot;Fd&quot;]
+    FD -->|&quot;FNR&quot;| NADPH[&quot;NADPH&quot;]
+    FD -.->|&quot;循环电子传递&quot;| PQ
+    B6F -.->|&quot;H+&quot;| H[&quot;ΔpH / Δψ&quot;]
+    PSII -.->|&quot;H+&quot;| H
+    H -->|&quot;ATP synthase&lt;br/>ADP + Pi&quot;| ATP[&quot;ATP&quot;]
+  end
+  subgraph STR[&quot;基质 · Calvin 循环&quot;]
+    RU[&quot;RuBP&quot;] -->|&quot;Rubisco +CO2&quot;| PGA[&quot;2 PGA&quot;]
+    PGA -->|&quot;PGK +ATP&quot;| BPGA[&quot;BPGA&quot;]
+    BPGA -->|&quot;GAPDH +NADPH&quot;| G3P[&quot;G3P&quot;]
+    G3P -->|&quot;再生&lt;br/>ATP&quot;| RU
+    G3P -->|&quot;输出&quot;| SUG[&quot;蔗糖 / 淀粉&quot;]
+  end
+  NADPH --> BPGA
+  ATP --> PGA
+  classDef thy fill:#F3E8F8,stroke:#8E44AD,color:#3E2450
+  classDef str fill:#FFF3E6,stroke:#B5651D,color:#5A3A12
+  classDef energy fill:#FFF9DB,stroke:#B7950B,color:#5C4A00
+  class H2O,PSII,PQ,B6F,PC,PSI,FD,NADPH thy
+  class RU,PGA,BPGA,G3P,SUG str
+  class H,ATP energy
+</code></pre>
+<hr/>
+<h2 id="2-光反应类囊体膜上的-z-方案">2. 光反应：类囊体膜上的 Z 方案<a aria-hidden="true" tabindex="-1" href="#2-光反应类囊体膜上的-z-方案" class="internal"></a></h2>
+<h3 id="21-色素与天线">2.1 色素与天线<a aria-hidden="true" tabindex="-1" href="#21-色素与天线" class="internal"></a></h3>
+<ul>
+<li><strong>叶绿素 a/b</strong>：主要吸收红光（约 680 nm）与蓝紫光（约 430–460 nm）。</li>
+<li><strong>类胡萝卜素</strong>：吸收蓝绿光，兼有光保护作用。</li>
+<li><strong>藻胆素</strong>：蓝藻与红藻的附加天线。</li>
+<li>天线色素把能量共振传递给反应中心；反应中心把光能变成<strong>电荷分离</strong>，这才是真正”把光变成化学能”的一步。</li>
+</ul>
+<h3 id="22-光系统-ii水的裂解">2.2 光系统 II：水的裂解<a aria-hidden="true" tabindex="-1" href="#22-光系统-ii水的裂解" class="internal"></a></h3>
+<ul>
+<li>反应中心 <strong>P680</strong> 被光激发，失去电子成为强氧化剂 P680⁺。</li>
+<li>P680⁺ 从 <strong>OEC（Mn₄CaO₅ 簇）</strong> 夺取电子；OEC 累积 4 个正电荷后裂解水：</li>
+</ul>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">4</span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">+</span><span class="mord">4</span><span class="mord mathnormal">e</span><span class="mord">−</span></span></span></span></span></span></p>
+<ul>
+<li>电子经 Pheophytin → <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">A</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> → <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05017em;">B</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>，最后把 PQ 还原为 PQH₂：</li>
+</ul>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord text"><span class="mord">PQ</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mord mathnormal">e</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">+</span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">PQH2</span></span></span></span></span></span></span></p>
+<ul>
+<li>水裂解发生在<strong>类囊体腔侧</strong>，释放的 H⁺ 直接进入腔，是质子梯度的重要来源。</li>
+</ul>
+<h3 id="23-细胞色素-b6f-与-q-循环">2.3 细胞色素 b6f 与 Q 循环<a aria-hidden="true" tabindex="-1" href="#23-细胞色素-b6f-与-q-循环" class="internal"></a></h3>
+<ul>
+<li>PQH₂ 在 b6f 的 <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> 位点被氧化，电子分两条路：
+<ul>
+<li>高电位路：Rieske [2Fe-2S] → cyt f → PC；</li>
+<li>低电位路：<span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">L</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> → <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.08125em;">H</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span> → <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>，把 PQ 重新还原。</li>
+</ul>
+</li>
+<li>每氧化 1 个 PQH₂，净向腔侧释放约 4 个 H⁺（与线粒体复合体 III 的 Q 循环同源）。</li>
+<li>**PC（质体蓝素）**是含铜的可溶蛋白，在腔侧把电子从 b6f 送到 PSI。</li>
+</ul>
+<h3 id="24-光系统-i-与铁氧还蛋白">2.4 光系统 I 与铁氧还蛋白<a aria-hidden="true" tabindex="-1" href="#24-光系统-i-与铁氧还蛋白" class="internal"></a></h3>
+<ul>
+<li>P700 被光激发，电子经 <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>（Chl a）→ <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>（叶绿醌）→ Fx → <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">A</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>/<span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">F</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05017em;">B</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>（Fe-S）→ <strong>Fd（铁氧还蛋白）</strong>。</li>
+<li>P700⁺ 从 PC 取得电子，恢复基态。</li>
+<li><strong>FNR</strong> 把 Fd 的电子交给 NADP⁺：</li>
+</ul>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord">2</span><span class="mord text"><span class="mord">Fd(red)</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">NADP+</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">2</span><span class="mord text"><span class="mord">Fd(ox)</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">NADPH</span></span></span></span></span></span></span></p>
+<h3 id="25-质子梯度与-atp-合酶">2.5 质子梯度与 ATP 合酶<a aria-hidden="true" tabindex="-1" href="#25-质子梯度与-atp-合酶" class="internal"></a></h3>
+<ul>
+<li>三个 H⁺ 来源：水裂解（腔侧）、PQH₂ 氧化（腔侧）、NADPH 合成消耗基质 H⁺。</li>
+<li>腔侧 H⁺ 积累形成 <strong>ΔpH</strong>（约 2–3 个单位）与 <strong>Δψ</strong>，合称质子动力势。</li>
+<li>**ATP 合酶（CF₀–CF₁）**让 H⁺ 回流，驱动 ADP + Pi → ATP；叶绿体 c 环亚基数因物种而异，约 3–4 H⁺/ATP。</li>
+</ul>
+<h3 id="26-线性-vs-循环电子传递">2.6 线性 vs 循环电子传递<a aria-hidden="true" tabindex="-1" href="#26-线性-vs-循环电子传递" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>模式</th><th>电子路径</th><th>产物</th><th>意义</th></tr></thead><tbody><tr><td>线性</td><td>H₂O → PSII → PQ → b6f → PC → PSI → Fd → NADP⁺</td><td>ATP + NADPH + O₂</td><td>主要产能</td></tr><tr><td>循环</td><td>Fd → PQ → b6f → PC → PSI → Fd</td><td>只产 ΔpH/ATP，不产 NADPH</td><td>补足 ATP、保护 PSI</td></tr></tbody></table>
+<ul>
+<li>线性电子传递的 ATP/NADPH 比约 1.5（3 ATP / 2 NADPH），而 Calvin 循环需要 1.5，刚好匹配；但 C4、光呼吸等会额外消耗 ATP，因此需要循环电子传递补 ATP。</li>
+</ul>
+<h3 id="27-光保护">2.7 光保护<a aria-hidden="true" tabindex="-1" href="#27-光保护" class="internal"></a></h3>
+<ul>
+<li><strong>NPQ（非光化学猝灭）</strong>：类囊体腔酸化触发紫黄质→玉米黄质循环，把多余激发能以热耗散。</li>
+<li><strong>PSII 修复循环</strong>：强光损伤 D1 蛋白，通过降解—重合成修复。</li>
+<li><strong>ROS 清除</strong>：SOD、抗坏血酸—谷胱甘肽循环、类胡萝卜素。</li>
+</ul>
+<h3 id="28-z-方案的电位阶梯">2.8 Z 方案的电位阶梯<a aria-hidden="true" tabindex="-1" href="#28-z-方案的电位阶梯" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>中心</th><th>近似 E°′（V）</th><th>说明</th></tr></thead><tbody><tr><td>P680⁺/P680</td><td>+1.2</td><td>最强氧化剂，能氧化水</td></tr><tr><td>P680*/P680</td><td>−0.6</td><td>激发态强还原剂</td></tr><tr><td><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">Q</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">A</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></td><td>约 −0.1</td><td>初级醌受体</td></tr><tr><td>PQ/PQH₂</td><td>约 +0.05</td><td>膜内移动载体</td></tr><tr><td>cyt f</td><td>约 +0.35</td><td>b6f 的出口</td></tr><tr><td>PC</td><td>约 +0.37</td><td>含铜载体</td></tr><tr><td>P700⁺/P700</td><td>+0.48</td><td>PSI 反应中心</td></tr><tr><td>P700*/P700</td><td>约 −1.2</td><td>激发态，能还原 Fd</td></tr><tr><td>Fd</td><td>约 −0.42</td><td>铁硫蛋白</td></tr><tr><td>NADP⁺/NADPH</td><td>−0.32</td><td>最终电子受体</td></tr></tbody></table>
+<blockquote>
+<p>两个光系统串联，电子先被 P680 抬到很高，再被 P700 抬得更高，形成”Z”形；每放 1 个 O₂ 需要 4 个电子、约 8 个光子。</p>
+</blockquote>
+<hr/>
+<h2 id="3-暗反应calvinbenson-循环">3. 暗反应：Calvin–Benson 循环<a aria-hidden="true" tabindex="-1" href="#3-暗反应calvinbenson-循环" class="internal"></a></h2>
+<h3 id="31-三个阶段">3.1 三个阶段<a aria-hidden="true" tabindex="-1" href="#31-三个阶段" class="internal"></a></h3>
+<pre><code class="mermaid">flowchart LR
+  subgraph FIX[&quot;① 羧化&quot;]
+    RU[&quot;RuBP&quot;] -->|&quot;Rubisco&lt;br/>CO2 + H2O&quot;| PGA[&quot;2 PGA&quot;]
+  end
+  subgraph RED[&quot;② 还原&quot;]
+    PGA -->|&quot;PGK&lt;br/>ATP→ADP&quot;| BPGA[&quot;BPGA&quot;]
+    BPGA -->|&quot;GAPDH&lt;br/>NADPH→NADP+&quot;| G3P[&quot;G3P&quot;]
+  end
+  subgraph REG[&quot;③ 再生&quot;]
+    G3P -->|&quot;isomerase / epimerase&quot;| RU5P[&quot;Ru5P&quot;]
+    RU5P -->|&quot;PRK&lt;br/>ATP→ADP&quot;| RU
+    G3P -->|&quot;transketolase&lt;br/>TPP&quot;| XU5P[&quot;Xu5P&quot;]
+    XU5P -->|&quot;transketolase&quot;| R5P[&quot;R5P&quot;]
+    R5P -->|&quot;transaldolase&quot;| E4P[&quot;E4P&quot;]
+    E4P -->|&quot;aldolase&quot;| S7P[&quot;S7P&quot;]
+    S7P -->|&quot;SBPase&quot;| RU5P
+  end
+  classDef fix fill:#EAF7EF,stroke:#1E8449,color:#12492A
+  classDef red fill:#FDECEA,stroke:#C0392B,color:#6B1F16
+  classDef reg fill:#E8F1FB,stroke:#2F6FBF,color:#123B57
+  class RU,PGA fix
+  class BPGA,G3P red
+  class RU5P,XU5P,R5P,E4P,S7P reg
+</code></pre>
+<h3 id="32-分步反应mhchem">3.2 分步反应（mhchem）<a aria-hidden="true" tabindex="-1" href="#32-分步反应mhchem" class="internal"></a></h3>
+<p><strong>① 羧化</strong>（Rubisco）：</p>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord text"><span class="mord">RuBP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">CO</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">2</span><span class="mord text"><span class="mord">PGA</span></span></span></span></span></span></span></p>
+<ul>
+<li>Rubisco 需要 Mg²⁺，活性依赖 <strong>carbamylation</strong>（Lys 与 CO₂ 形成氨基甲酸酯）；<strong>Rubisco activase</strong> 用 ATP 移除抑制性糖磷酸。</li>
+<li>Rubisco 也可催化加氧反应（光呼吸），这是 C3 植物的主要损失来源。</li>
+</ul>
+<p><strong>② 还原</strong>：</p>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord text"><span class="mord">PGA</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">ATP</span></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">BPGA</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">ADP</span></span></span></span></span></span></span></p>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord text"><span class="mord">BPGA</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">NADPH</span></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">G3P</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">NADP+</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></span></p>
+<p><strong>③ 再生</strong>（简化）：</p>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord">5</span><span class="mord text"><span class="mord">G3P</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">3</span><span class="mord text"><span class="mord">ATP</span></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">3</span><span class="mord text"><span class="mord">RuBP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">3</span><span class="mord text"><span class="mord">ADP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></span></p>
+<p><strong>每固定 3 个 CO₂ 的净账</strong>：</p>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord">3</span><span class="mord mathnormal" style="margin-right:0.02778em;">CO</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">9</span><span class="mord text"><span class="mord">ATP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">6</span><span class="mord text"><span class="mord">NADPH</span></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">G3P</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">9</span><span class="mord text"><span class="mord">ADP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">6</span><span class="mord text"><span class="mord">NADP+</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">8</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></span></p>
+<blockquote>
+<p>水与 H⁺ 未在此式配平；若写成完整式，还需计入羧化与 ATP 水解消耗的水。</p>
+</blockquote>
+<h3 id="33-化学计量">3.3 化学计量<a aria-hidden="true" tabindex="-1" href="#33-化学计量" class="internal"></a></h3>
+<ul>
+<li>3 CO₂ → 1 G3P（三碳糖）。</li>
+<li>6 CO₂ → 2 G3P → 1 葡萄糖：共 <strong>18 ATP + 12 NADPH</strong>。</li>
+<li>每固定 1 个 CO₂：<strong>3 ATP + 2 NADPH</strong>。</li>
+</ul>
+<h3 id="34-调控">3.4 调控<a aria-hidden="true" tabindex="-1" href="#34-调控" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>机制</th><th>作用</th></tr></thead><tbody><tr><td>光/暗切换</td><td>光照下 pH 升高、Mg²⁺ 外流，激活 Rubisco 与 FBPase/SBPase</td></tr><tr><td>硫氧还蛋白</td><td>还原态激活 FBPase、SBPase、PRK、GAPDH</td></tr><tr><td>Rubisco activase</td><td>移除糖磷酸抑制，维持 Rubisco 活性</td></tr><tr><td>CA（碳酸酐酶）</td><td>把 CO₂ 快速转化为 HCO₃⁻，供 Rubisco/PEPC 使用</td></tr><tr><td>代谢物</td><td>糖磷酸、NADPH/NADP⁺ 比例反馈调节</td></tr></tbody></table>
+<h3 id="35-光呼吸">3.5 光呼吸<a aria-hidden="true" tabindex="-1" href="#35-光呼吸" class="internal"></a></h3>
+<ul>
+<li>Rubisco 加氧：RuBP + O₂ → 1 个 PGA + 1 个 <strong>2-PG</strong>。</li>
+<li>2-PG 经叶绿体—过氧化物酶体—线粒体的 C2 循环回收，释放 CO₂ 与 NH₃，消耗 ATP。</li>
+<li>在 25 °C、当前大气 CO₂ 下，C3 植物可损失约 20–30% 的光合碳；高温、低 CO₂ 时更严重。</li>
+</ul>
+<hr/>
+<h2 id="4-c3-途径">4. C3 途径<a aria-hidden="true" tabindex="-1" href="#4-c3-途径" class="internal"></a></h2>
+<ul>
+<li>直接进行 Calvin 循环，第一个稳定产物是 <strong>3-PGA</strong>（三碳），故名 C3。</li>
+<li>大多数植物（水稻、小麦、大豆、拟南芥）属于此类。</li>
+<li>优点：路径简单，每 CO₂ 只耗 3 ATP + 2 NADPH。</li>
+<li>缺点：气孔开放导致水分散失；Rubisco 在高 O₂/CO₂ 比下加氧活性高，光呼吸损失大；高温下更明显。</li>
+</ul>
+<hr/>
+<h2 id="5-c4-途径">5. C4 途径<a aria-hidden="true" tabindex="-1" href="#5-c4-途径" class="internal"></a></h2>
+<h3 id="51-解剖基础kranz-结构">5.1 解剖基础：Kranz 结构<a aria-hidden="true" tabindex="-1" href="#51-解剖基础kranz-结构" class="internal"></a></h3>
+<ul>
+<li><strong>叶肉细胞（mesophyll）</strong>：固定 CO₂，生成四碳酸。</li>
+<li><strong>维管束鞘细胞（bundle sheath）</strong>：脱羧释放 CO₂，进行 Calvin 循环。</li>
+<li>两层细胞之间通过胞间连丝与维管束紧密排列，形成”花环”（Kranz）。</li>
+</ul>
+<h3 id="52-四步">5.2 四步<a aria-hidden="true" tabindex="-1" href="#52-四步" class="internal"></a></h3>
+<pre><code class="mermaid">flowchart LR
+  subgraph MC[&quot;叶肉细胞&quot;]
+    CO2[&quot;CO2&quot;] -->|&quot;CA&quot;| HCO3[&quot;HCO3-&quot;]
+    HCO3 -->|&quot;PEPC&quot;| OAA[&quot;OAA&quot;]
+    OAA -->|&quot;MDH&lt;br/>NADPH→NADP+&quot;| MAL[&quot;MAL&quot;]
+    PYR[&quot;PYR&quot;] -->|&quot;PPDK&lt;br/>ATP→AMP+PPi&quot;| PEP[&quot;PEP&quot;]
+    PEP -->|&quot;PEPC +HCO3-&quot;| OAA
+  end
+  subgraph BS[&quot;维管束鞘细胞&quot;]
+    MAL -->|&quot;NADP-ME&lt;br/>-CO2 +NADPH&quot;| CO2B[&quot;CO2&quot;]
+    CO2B -->|&quot;Rubisco&quot;| PGA[&quot;PGA → Calvin&quot;]
+  end
+  classDef mc fill:#E8F1FB,stroke:#2F6FBF,color:#123B57
+  classDef bs fill:#EAF7EF,stroke:#1E8449,color:#12492A
+  class CO2,HCO3,OAA,MAL,PYR,PEP mc
+  class CO2B,PGA bs
+</code></pre>
+<p><strong>mhchem 版</strong>：</p>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord text"><span class="mord">PEP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.08125em;">H</span><span class="mord mathnormal" style="margin-right:0.02778em;">CO</span><span class="mord">3</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">OAA</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></span></p>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord text"><span class="mord">OAA</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">NADPH</span></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">MAL</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">NADP+</span></span></span></span></span></span></span></p>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord text"><span class="mord">MAL</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">NADP+</span></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">PYR</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">CO</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">NADPH</span></span></span></span></span></span></span></p>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord text" style="color:#cc0000;"><span class="mord" style="color:#cc0000;">\ce</span></span><span class="mord"><span class="mord text"><span class="mord">PYR</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">ATP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">−</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">PEP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">AMP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></span></p>
+<h3 id="53-三种亚型">5.3 三种亚型<a aria-hidden="true" tabindex="-1" href="#53-三种亚型" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>亚型</th><th>脱羧酶</th><th>代表植物</th></tr></thead><tbody><tr><td>NADP-ME</td><td>NADP-苹果酸酶</td><td>玉米、甘蔗、高粱</td></tr><tr><td>NAD-ME</td><td>NAD-苹果酸酶</td><td>粟、苋菜</td></tr><tr><td>PCK</td><td>PEP 羧激酶</td><td>部分禾草</td></tr></tbody></table>
+<h3 id="54-代价与收益">5.4 代价与收益<a aria-hidden="true" tabindex="-1" href="#54-代价与收益" class="internal"></a></h3>
+<ul>
+<li>每固定 1 个 CO₂ 额外消耗 <strong>2 ATP</strong>（PEP 再生），总计 <strong>5 ATP + 2 NADPH</strong>。</li>
+<li>但维管束鞘中的 CO₂ 浓度可达大气的 10–20 倍，Rubisco 几乎只做羧化，光呼吸被压制。</li>
+<li>结果：高温、强光、干旱条件下 C4 效率更高；水分利用效率约为 C3 的 2–3 倍。</li>
+<li>C4 在演化上独立出现 60 次以上，是趋同演化的经典案例。</li>
+</ul>
+<hr/>
+<h2 id="6-cam-途径">6. CAM 途径<a aria-hidden="true" tabindex="-1" href="#6-cam-途径" class="internal"></a></h2>
+<h3 id="61-时间分离">6.1 时间分离<a aria-hidden="true" tabindex="-1" href="#61-时间分离" class="internal"></a></h3>
+<ul>
+<li><strong>夜间</strong>：气孔开放，CO₂ 进入叶肉细胞 → HCO₃⁻ → PEPC 固定成 OAA → 还原为 MAL，储存在液泡。</li>
+<li><strong>白天</strong>：气孔关闭，MAL 出液泡 → 脱羧释放 CO₂ → 供 Calvin 循环；PEP 再生。</li>
+</ul>
+<pre><code class="mermaid">flowchart LR
+  subgraph NIGHT[&quot;夜间（气孔开）&quot;]
+    CO2[&quot;CO2&quot;] -->|&quot;CA&quot;| HCO3[&quot;HCO3-&quot;]
+    HCO3 -->|&quot;PEPC&quot;| OAA[&quot;OAA&quot;]
+    OAA -->|&quot;MDH&quot;| MAL[&quot;MAL&quot;]
+    MAL -->|&quot;储存&quot;| VAC[&quot;液泡（苹果酸）&quot;]
+  end
+  subgraph DAY[&quot;白天（气孔闭）&quot;]
+    VAC -->|&quot;出液泡&quot;| MAL2[&quot;MAL&quot;]
+    MAL2 -->|&quot;ME / PEPCK&lt;br/>-CO2&quot;| CO2B[&quot;CO2&quot;]
+    CO2B -->|&quot;Rubisco&quot;| PGA[&quot;PGA → Calvin&quot;]
+  end
+  classDef night fill:#E8EEF9,stroke:#34495E,color:#1B2631
+  classDef day fill:#FFF9DB,stroke:#B7950B,color:#5C4A00
+  class CO2,HCO3,OAA,MAL,VAC night
+  class MAL2,CO2B,PGA day
+</code></pre>
+<h3 id="62-特点">6.2 特点<a aria-hidden="true" tabindex="-1" href="#62-特点" class="internal"></a></h3>
+<ul>
+<li><strong>水分利用效率极高</strong>：白天不开气孔，几乎不蒸腾；适合沙漠与附生环境。</li>
+<li>代表植物：仙人掌、龙舌兰、菠萝、兰花、景天。</li>
+<li>代价：液泡储酸能力有限；夜间固定需要额外酶与转运；生长速度通常较慢。</li>
+<li><strong>兼性 CAM</strong>：某些植物在干旱时切换为 CAM，水分充足时仍行 C3（如 <em>Mesembryanthemum</em>）。</li>
+</ul>
+<hr/>
+<h2 id="7-c3--c4--cam-对比">7. C3 / C4 / CAM 对比<a aria-hidden="true" tabindex="-1" href="#7-c3--c4--cam-对比" class="internal"></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>维度</th><th>C3</th><th>C4</th><th>CAM</th></tr></thead><tbody><tr><td>空间/时间安排</td><td>无分离</td><td>空间分离（叶肉/维管束鞘）</td><td>时间分离（夜/昼）</td></tr><tr><td>第一个产物</td><td>PGA（C3）</td><td>OAA（C4）</td><td>OAA（夜间）</td></tr><tr><td>固定酶</td><td>Rubisco</td><td>PEPC + Rubisco</td><td>PEPC + Rubisco</td></tr><tr><td>每 CO₂ 消耗</td><td>3 ATP + 2 NADPH</td><td>5 ATP + 2 NADPH</td><td>3 ATP + 2 NADPH（+储存成本）</td></tr><tr><td>光呼吸</td><td>明显</td><td>很弱</td><td>很弱</td></tr><tr><td>水分利用效率</td><td>低</td><td>高</td><td>最高</td></tr><tr><td>代表</td><td>水稻、小麦、大豆</td><td>玉米、甘蔗、高粱</td><td>仙人掌、菠萝、龙舌兰</td></tr><tr><td>适宜环境</td><td>温带、湿润</td><td>高温、强光</td><td>干旱、沙漠</td></tr></tbody></table>
+<hr/>
+<h2 id="8-能量与物质总账">8. 能量与物质总账<a aria-hidden="true" tabindex="-1" href="#8-能量与物质总账" class="internal"></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>过程</th><th>输入</th><th>输出</th></tr></thead><tbody><tr><td>光反应（线性）</td><td>8 光子 / O₂，2 H₂O，2 NADP⁺，约 3 ADP</td><td>O₂，2 NADPH，约 3 ATP</td></tr><tr><td>Calvin（1 CO₂）</td><td>3 ATP，2 NADPH，CO₂</td><td>1/3 G3P</td></tr><tr><td>Calvin（1 葡萄糖）</td><td>18 ATP，12 NADPH，6 CO₂</td><td>1 GLC</td></tr><tr><td>C4（1 CO₂）</td><td>5 ATP，2 NADPH</td><td>1/3 G3P</td></tr><tr><td>CAM（1 CO₂）</td><td>3 ATP，2 NADPH + 储酸成本</td><td>1/3 G3P</td></tr></tbody></table>
+<hr/>
+<h2 id="9-常见误区">9. 常见误区<a aria-hidden="true" tabindex="-1" href="#9-常见误区" class="internal"></a></h2>
+<ol>
+<li><strong>“暗反应不需要光”</strong>：它不直接需要光子，但依赖光反应提供的 ATP/NADPH，且多个酶受光通过硫氧还蛋白激活。</li>
+<li><strong>“光反应只产 ATP”</strong>：还产 NADPH 与 O₂；O₂ 来自水，不来自 CO₂。</li>
+<li><strong>“PSII 先于 PSI 工作”</strong>：按电子流向是 PSII → PSI，但两者协同，不能简单说”先后”。</li>
+<li><strong>“C4 植物不进行 Calvin 循环”</strong>：C4 只是预浓缩 CO₂，Calvin 循环照常进行。</li>
+<li><strong>“CAM 与 C4 是同一回事”</strong>：C4 是空间分离，CAM 是时间分离。</li>
+<li><strong>“Rubisco 只催化羧化”</strong>：它也催化加氧，导致光呼吸。</li>
+<li><strong>“C4 更省能量”</strong>：C4 每 CO₂ 多耗 2 ATP，但在高温强光下净收益更高。</li>
+<li><strong>“光呼吸完全是浪费”</strong>：它回收部分碳与氮，并有光保护作用，只是净效率低。</li>
+<li><strong>“循环电子传递产 NADPH”</strong>：它只产 ΔpH/ATP，不产 NADPH。</li>
+<li><strong>“O₂ 来自 CO₂”</strong>：同位素标记证明 O₂ 来自 H₂O。</li>
+</ol>
+<hr/>
+<h2 id="10-一页速记">10. 一页速记<a aria-hidden="true" tabindex="-1" href="#10-一页速记" class="internal"></a></h2>
+<ul>
+<li><strong>光反应</strong>：H₂O → PSII → PQ → b6f → PC → PSI → Fd → FNR → NADPH；H⁺ 进腔 → ATP 合酶。</li>
+<li><strong>Z 方案</strong>：P680⁺ 氧化水，P700* 还原 Fd；8 光子 / O₂。</li>
+<li><strong>Calvin 三步</strong>：羧化（Rubisco）→ 还原（PGK、GAPDH）→ 再生（PRK、SBPase、转酮/转醛）。</li>
+<li><strong>账</strong>：1 CO₂ = 3 ATP + 2 NADPH；1 GLC = 18 ATP + 12 NADPH。</li>
+<li><strong>光呼吸</strong>：Rubisco 加氧 → 2-PG → C2 循环，损失碳与氮。</li>
+<li><strong>C4</strong>：叶肉 PEPC 固定 → 维管束鞘脱羧 → Calvin；多花 2 ATP/CO₂。</li>
+<li><strong>CAM</strong>：夜间固碳储苹果酸，白天闭气孔释放 CO₂；水分利用效率最高。</li>
+</ul></article></div><div class="right sidebar"><div class="graph"><h3>双向链接图谱</h3><svg class="zoom-btn" id="global-graph-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大图谱"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div class="graph-outer"><div id="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.7,&quot;repelForce&quot;:0.7,&quot;centerForce&quot;:0.4,&quot;linkDistance&quot;:18,&quot;fontSize&quot;:0.5,&quot;opacityScale&quot;:1.5}"></div></div><div class="zoom-overlay" id="global-graph-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:1,&quot;repelForce&quot;:0.7,&quot;centerForce&quot;:0.35,&quot;linkDistance&quot;:45,&quot;fontSize&quot;:0.7,&quot;opacityScale&quot;:1.5}"></div></div></div></div><div class="markmap-wrapper"><h3>思维导图</h3><svg class="zoom-btn" id="markmap-zoom-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大思维导图"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div id="markmap-container" class="markmap-container"></div><div class="zoom-overlay" id="markmap-zoom-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="markmap-zoom-body"></div></div></div></div></div></div><footer><hr/><p>Powered by GLM-5.2, Kimi 2.6 and Seed 2.1</p><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.0.8</a>, © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer><div class="timer-float"><div class="timer-ball">25:00</div><div class="timer-panel"><div class="timer-header"><span class="timer-title">⏱️ 计时器</span><button class="timer-close">×</button></div><div class="timer-progress"><div class="timer-progress-bar"></div></div><div class="timer-display"><div class="timer-time">25:00</div><div class="timer-mode">专注模式</div></div><div class="timer-modes"><button class="timer-mode-btn active" data-mode="pomodoro">专注</button><button class="timer-mode-btn" data-mode="shortBreak">短休息</button><button class="timer-mode-btn" data-mode="longBreak">长休息</button><button class="timer-mode-btn" data-mode="custom">自定义</button></div><div class="timer-custom"><label>自定义时长（分钟）</label><input type="number" value="25" min="1" max="120"/></div><div class="timer-controls"><button class="timer-btn start">开始</button><button class="timer-btn reset">重置</button></div></div></div><div class="todo-float" data-spa-preserve="true" id="todo-component"><div class="todo-ball">待办</div><div class="todo-panel"><div class="todo-header"><span class="todo-title">待办事项</span><button class="todo-close">×</button></div><div class="todo-input-container"><input type="text" class="todo-input" placeholder="添加待办..."/><button class="todo-add-btn">添加</button></div><div class="todo-list"></div></div></div></div></body><script type="application/javascript">// quartz/components/scripts/quartz/components/scripts/callout.inline.ts
+function toggleCallout() {
+  const outerBlock = this.parentElement;
+  outerBlock.classList.toggle(`is-collapsed`);
+  const collapsed = outerBlock.classList.contains(`is-collapsed`);
+  const height = collapsed ? this.scrollHeight : outerBlock.scrollHeight;
+  outerBlock.style.maxHeight = height + `px`;
+  let current = outerBlock;
+  let parent = outerBlock.parentElement;
+  while (parent) {
+    if (!parent.classList.contains(`callout`)) {
+      return;
+    }
+    const collapsed2 = parent.classList.contains(`is-collapsed`);
+    const height2 = collapsed2 ? parent.scrollHeight : parent.scrollHeight + current.scrollHeight;
+    parent.style.maxHeight = height2 + `px`;
+    current = parent;
+    parent = parent.parentElement;
+  }
+}
+function setupCallout() {
+  const collapsible = document.getElementsByClassName(
+    `callout is-collapsible`
+  );
+  for (const div of collapsible) {
+    const title = div.firstElementChild;
+    if (title) {
+      title.removeEventListener(`click`, toggleCallout);
+      title.addEventListener(`click`, toggleCallout);
+      const collapsed = div.classList.contains(`is-collapsed`);
+      const height = collapsed ? title.scrollHeight : div.scrollHeight;
+      div.style.maxHeight = height + `px`;
+    }
+  }
+}
+document.addEventListener(`nav`, setupCallout);
+window.addEventListener(`resize`, setupCallout);
+</script><script type="module">
+// ===== 科学示意图渲染（Mermaid + SMILES）=====
+// 由 quartz/plugins/transformers/scienceDiagrams.ts 注入。
+// 约定：渲染失败时**不要**动原始文本，用户至少还能读到内容。
+
+const DIAGRAM_MERMAID_URLS = [
+  'https://cdn.jsdelivr.net/npm/mermaid@11.12.0/dist/mermaid.esm.min.mjs',
+  'https://unpkg.com/mermaid@11.12.0/dist/mermaid.esm.min.mjs',
+  'https://esm.sh/mermaid@11.12.0',
+]
+
+const DIAGRAM_SMILES_URLS = [
+  'https://cdn.jsdelivr.net/npm/smiles-drawer@2.1.7/dist/smiles-drawer.min.js',
+  'https://unpkg.com/smiles-drawer@2.1.7/dist/smiles-drawer.min.js',
+]
+
+function diagramIsDark() {
+  return document.documentElement.getAttribute('saved-theme') === 'dark'
+}
+
+function diagramTheme() {
+  return diagramIsDark() ? 'dark' : 'light'
+}
+
+// ---------- Mermaid ----------
+
+let mermaidPromise = null
+let mermaidInitedTheme = null
+
+function loadMermaid() {
+  if (mermaidPromise) return mermaidPromise
+  mermaidPromise = (async () => {
+    for (const url of DIAGRAM_MERMAID_URLS) {
+      try {
+        const mod = await import(url)
+        return mod.default ?? mod
+      } catch (err) {
+        console.warn('[mermaid] CDN 失败，换下一个源：', url, err)
+      }
+    }
+    console.warn('[mermaid] 所有 CDN 都没加载成功')
+    return null
+  })()
+  return mermaidPromise
+}
+
+async function renderMermaid() {
+  const nodes = Array.from(document.querySelectorAll('code.mermaid'))
+  if (nodes.length === 0) return
+
+  const mermaid = await loadMermaid()
+  if (!mermaid) {
+    nodes.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramTheme()
+  if (mermaidInitedTheme !== theme) {
+    const dark = theme === 'dark'
+    // 透明底 + 透明节点：不画白框，切换主题时不会出现“白底白字”。
+    // 文字/连线的颜色按当前主题给，主题切换时由下面的 MutationObserver 重渲染。
+    mermaid.initialize({
+      startOnLoad: false,
+      securityLevel: 'loose',
+      theme: 'base',
+      themeVariables: {
+        darkMode: dark,
+        background: 'transparent',
+        primaryColor: 'transparent',
+        mainBkg: 'transparent',
+        secondaryColor: 'transparent',
+        tertiaryColor: 'transparent',
+        primaryTextColor: dark ? '#f8fafc' : '#0f172a',
+        textColor: dark ? '#f8fafc' : '#0f172a',
+        primaryBorderColor: dark ? '#cbd5e1' : '#334155',
+        nodeBorder: dark ? '#cbd5e1' : '#334155',
+        lineColor: dark ? '#cbd5e1' : '#334155',
+        clusterBkg: 'transparent',
+        clusterBorder: dark ? '#64748b' : '#cbd5e1',
+        edgeLabelBackground: 'transparent',
+        fontSize: '16px',
+      },
+      fontFamily: 'var(--bodyFont)',
+    })
+    mermaidInitedTheme = theme
+  }
+
+  for (const el of nodes) {
+    // 首次渲染从文本里取源码；之后（换主题）从 dataset 取，
+    // 因为渲染完 innerHTML 已经被换成 SVG 了。
+    const src = el.dataset.diagramSrc || el.textContent || ''
+    el.dataset.diagramSrc = src
+    if (el.dataset.renderedTheme === theme) {
+      if (el.querySelector('svg')) continue
+    }
+
+    try {
+      const id = 'mmd-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+      const result = await mermaid.render(id, src)
+      el.innerHTML = result.svg
+      el.dataset.renderedTheme = theme
+      el.classList.remove('diagram-failed')
+      normalizeMermaid(el.querySelector('svg'))
+    } catch (err) {
+      console.warn('[mermaid] 渲染失败，保留源码：', err)
+      el.textContent = src
+      el.dataset.renderedTheme = ''
+      el.classList.add('diagram-failed')
+    }
+  }
+}
+
+// ---------- SMILES（Obsidian Chem 语法）----------
+
+let smilesPromise = null
+
+function loadScriptOnce(url) {
+  return new Promise((resolve) => {
+    const s = document.createElement('script')
+    s.src = url
+    s.async = true
+    s.onload = () => resolve(true)
+    s.onerror = () => resolve(false)
+    document.head.appendChild(s)
+  })
+}
+
+function loadSmilesDrawer() {
+  if (window.SmilesDrawer) {
+    if (window.SmilesDrawer.Drawer) return Promise.resolve(window.SmilesDrawer)
+  }
+  if (smilesPromise) return smilesPromise
+  smilesPromise = (async () => {
+    for (const url of DIAGRAM_SMILES_URLS) {
+      const ok = await loadScriptOnce(url)
+      if (ok) {
+        if (window.SmilesDrawer) {
+          if (window.SmilesDrawer.Drawer) return window.SmilesDrawer
+        }
+      }
+    }
+    console.warn('[smiles] SmilesDrawer 加载失败')
+    return null
+  })()
+  return smilesPromise
+}
+
+function drawSmilesLine(SD, line, host, theme, width, height, onError) {
+  SD.parse(
+    line,
+    (tree) => {
+      try {
+        // ⚠️ 2.1.7 的 UMD 包有 bug：Drawer.drawCanvas 内部引用不存在的 this.svgDrawer，
+        // 走 canvas 必炸（drawCanvas is not a function / 读 undefined 的 draw）。
+        // 能用的是 SvgDrawer.draw(tree, svg, theme, null, false) —— 注意第 4 个参数
+        // 必须是 null（weights），传 false 会让内部的 svgWrapper 不初始化。
+        // 直接画成 SVG 也更清晰：矢量图，缩放不糊，还能继承主题配色。
+        const drawer = new SD.SvgDrawer({
+          width: width,
+          height: height,
+          bondThickness: 1.1,
+          padding: 12,
+          terminalCarbons: true,
+        })
+        const NS = 'http://www.w3.org/2000/svg'
+        const svg = document.createElementNS(NS, 'svg')
+        svg.setAttribute('xmlns', NS)
+        svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height)
+        svg.setAttribute('width', '100%')
+        svg.setAttribute('height', String(height))
+        drawer.draw(tree, svg, theme, null, false)
+        svg.style.maxWidth = '100%'
+        svg.style.height = 'auto'
+        host.appendChild(svg)
+      } catch (err) {
+        onError(err)
+      }
+    },
+    onError,
+  )
+}
+
+async function renderSmiles() {
+  const blocks = Array.from(document.querySelectorAll('code.smiles-diagram'))
+  if (blocks.length === 0) return
+
+  const SD = await loadSmilesDrawer()
+  if (!SD) {
+    blocks.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramIsDark() ? 'dark' : 'light'
+
+  for (const code of blocks) {
+    const pre = code.parentElement
+    if (!pre) continue
+
+    const src = code.dataset.diagramSrc || code.textContent || ''
+    code.dataset.diagramSrc = src
+    const lines = src
+      .split('\n')
+      .map((s) => s.trim())
+      .filter((s) => !(!s.length || s.startsWith('#')))
+
+    let wrap = pre.nextElementSibling
+    if (!wrap) {
+      wrap = document.createElement('div')
+      wrap.className = 'smiles-diagram-wrap'
+      pre.after(wrap)
+      pre.hidden = true
+    }
+    if (!wrap.classList.contains('smiles-diagram-wrap')) {
+      wrap = document.createElement('div')
+      wrap.className = 'smiles-diagram-wrap'
+      pre.after(wrap)
+      pre.hidden = true
+    }
+    wrap.innerHTML = ''
+
+    lines.forEach((line) => {
+      const fig = document.createElement('figure')
+      fig.className = 'smiles-item'
+      fig.title = line
+      wrap.appendChild(fig)
+      drawSmilesLine(SD, line, fig, theme, 240, 240, (err) => {
+        console.warn('[smiles] 解析失败：', line, err)
+        fig.classList.add('diagram-failed')
+        fig.textContent = line
+      })
+    })
+  }
+}
+
+// ---------- 行内 $smiles=...（Obsidian Chem 的行内语法）----------
+
+const INLINE_SMILES_RE = /\$smiles=([^\s,;，。；、]+)/g
+
+function expandInlineSmiles() {
+  const host = document.querySelector('.markdown-preview-view') || document.body
+  if (!host) return
+
+  const walker = document.createTreeWalker(host, NodeFilter.SHOW_TEXT, null)
+  const nodes = []
+  while (walker.nextNode()) {
+    const node = walker.currentNode
+    const text = node.nodeValue
+    if (!text) continue
+    if (text.indexOf('$smiles=') === -1) continue
+    const parent = node.parentElement
+    if (!parent) continue
+    if (parent.closest('pre, code, .katex, script, style')) continue
+    nodes.push(node)
+  }
+
+  nodes.forEach((node) => {
+    const text = node.nodeValue || ''
+    const frag = document.createDocumentFragment()
+    let last = 0
+    text.replace(INLINE_SMILES_RE, (match, smiles, index) => {
+      if (index > last) frag.appendChild(document.createTextNode(text.slice(last, index)))
+      const span = document.createElement('span')
+      span.className = 'smiles-inline'
+      span.dataset.smiles = smiles
+      span.title = smiles
+      frag.appendChild(span)
+      last = index + match.length
+      return match
+    })
+    if (last === 0) return
+    if (last !== text.length) frag.appendChild(document.createTextNode(text.slice(last)))
+    if (node.parentNode) node.parentNode.replaceChild(frag, node)
+  })
+}
+
+async function renderInlineSmiles() {
+  const spans = Array.from(document.querySelectorAll('span.smiles-inline'))
+  if (spans.length === 0) return
+
+  const SD = await loadSmilesDrawer()
+  if (!SD) {
+    spans.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramIsDark() ? 'dark' : 'light'
+  for (const span of spans) {
+    if (span.dataset.renderedTheme === theme) {
+      if (span.querySelector('svg')) continue
+    }
+    const smiles = span.dataset.smiles || ''
+    if (!smiles) continue
+
+    span.innerHTML = ''
+    drawSmilesLine(SD, smiles, span, theme, 110, 110, (err) => {
+      console.warn('[smiles] 行内解析失败：', smiles, err)
+      span.classList.add('diagram-failed')
+      span.textContent = smiles
+    })
+    span.dataset.renderedTheme = theme
+  }
+}
+
+// ---------- 入口与主题联动 ----------
+
+function renderAllDiagrams() {
+  expandInlineSmiles()
+  wrapInlineSvgs()
+  normalizeSvgCards()
+  renderMermaid().catch((err) => console.warn('[diagrams] mermaid 渲染异常', err))
+  renderSmiles().catch((err) => console.warn('[diagrams] smiles 渲染异常', err))
+  renderInlineSmiles().catch((err) => console.warn('[diagrams] 行内 smiles 渲染异常', err))
+}
+
+// ---------- 统一处理正文里的内联 SVG（用户手写 / ASCII 改造产生的）----------
+// ![[x.svg]] 由 localSvg.ts 在构建期内联并包好 .svg-figure；
+// 这里负责 md 里直接写的 svg：套白卡片、强制深色墨水，
+// 否则暗色模式下 currentColor 变白、压在图里的浅色块上会看不见。
+
+function colorLum(value) {
+  if (!value) return null
+  // 注意：这段脚本整体写在模板字符串里，正则里的 ( 和 ) 会被吃掉，
+  // 所以不要用带括号的正则，直接抽数字。
+  const nums = String(value).replace(/[^0-9.,]/g, '')
+  if (!nums) return null
+  const parts = nums.split(',').map((v) => parseFloat(v))
+  if (!parts.length) return null
+  if (parts.length > 3) {
+    if (parts[3] === 0) return null
+  }
+  const r = parts[0] || 0
+  const g = parts[1] || 0
+  const b = parts[2] || 0
+  return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255
+}
+
+// 一张 SVG 卡片的对比度修复：
+// 1) 整张图自带深色底 → 卡片换深底、文字转浅色；
+// 2) 否则一律白底：把浅色文字（白/浅灰）改成深墨，把浅色描边改成深灰，
+//    这样不会出现“白底白字/浅灰字看不清/整张图像空的”。
+function normalizeSvgCard(svg, card) {
+  if (!svg) return
+  if (svg.dataset.contrastFixed === '1') return
+  svg.dataset.contrastFixed = '1'
+
+  let vb = null
+  if (svg.viewBox) vb = svg.viewBox.baseVal
+  let vw = 0
+  let vh = 0
+  if (vb) {
+    if (vb.width) vw = vb.width
+    if (vb.height) vh = vb.height
+  }
+
+  let darkBg = false
+  const rects = Array.from(svg.querySelectorAll('rect'))
+  for (const rect of rects) {
+    const w = parseFloat(rect.getAttribute('width') || '0')
+    const h = parseFloat(rect.getAttribute('height') || '0')
+    if (!vw || !vh) continue
+    if (vw * 0.85 > w) continue
+    if (vh * 0.85 > h) continue
+    const lum = colorLum(getComputedStyle(rect).fill)
+    if (lum !== null) {
+      if (0.45 > lum) darkBg = true
+    }
+  }
+
+  const ink = darkBg ? '#f8fafc' : '#1f2937'
+  const line = darkBg ? '#cbd5e1' : '#334155'
+  card.classList.toggle('is-dark', darkBg)
+
+  for (const text of Array.from(svg.querySelectorAll('text, tspan'))) {
+    const lum = colorLum(getComputedStyle(text).fill)
+    if (lum === null) continue
+    if (darkBg) {
+      if (0.55 > lum) text.style.fill = ink
+    } else {
+      if (lum > 0.55) text.style.fill = ink
+      if (text.style.stroke) {
+        const sl = colorLum(getComputedStyle(text).stroke)
+        if (sl !== null) {
+          if (sl > 0.8) text.style.stroke = 'none'
+        }
+      }
+    }
+  }
+
+  for (const shape of Array.from(svg.querySelectorAll('line, path, polyline, polygon, circle, ellipse, rect'))) {
+    const stroke = getComputedStyle(shape).stroke
+    const lum = colorLum(stroke)
+    if (lum !== null) {
+      if (lum > 0.85) shape.style.stroke = line
+    }
+    if (darkBg) continue
+    const fill = colorLum(getComputedStyle(shape).fill)
+    if (fill === null) continue
+    if (fill > 0.96) {
+      // 纯白填充在白卡上等于隐形：箭头、方框、分隔条都可能这样。
+      // 背景大矩形除外（它就是画布本身）。
+      const rect = shape.getBoundingClientRect()
+      const cardRect = card.getBoundingClientRect()
+      if (rect.width > cardRect.width * 0.92) continue
+      if (rect.height > cardRect.height * 0.92) continue
+      shape.style.fill = '#e5e7eb'
+    }
+  }
+}
+
+function normalizeSvgCards() {
+  const nodes = document.querySelectorAll('figure.svg-figure svg, span.svg-card svg')
+  for (const svg of Array.from(nodes)) {
+    const card = svg.closest('figure.svg-figure') || svg.closest('span.svg-card')
+    if (card) normalizeSvgCard(svg, card)
+  }
+}
+
+// Mermaid 也统一：节点填充全部透明（保留描边区分分组），
+// 文字按主题上色；高度超过 78vh 的图缩到可读尺寸（点击仍可放大）。
+function normalizeMermaid(svg) {
+  if (!svg) return
+  const dark = diagramIsDark()
+  const ink = dark ? '#f8fafc' : '#0f172a'
+  const line = dark ? '#cbd5e1' : '#334155'
+  const shapes = svg.querySelectorAll('.node rect, .node polygon, .node circle, .node ellipse, .node path')
+  for (const el of Array.from(shapes)) {
+    el.style.setProperty('fill', 'transparent', 'important')
+    if (el.style.stroke) el.style.setProperty('stroke', line, 'important')
+  }
+  for (const el of Array.from(svg.querySelectorAll('.nodeLabel, .edgeLabel, .label, text'))) {
+    // classDef 的 color 写在 mermaid 注入的 style 标签里，必须 !important 才盖得住
+    el.style.setProperty('fill', ink, 'important')
+    el.style.setProperty('color', ink, 'important')
+  }
+  // 尺寸策略（不放大、不过度缩小）：
+  // - 小图保持原始尺寸，不再被拉伸到满行（否则字会突然变巨大）；
+  // - 超宽图缩到容器宽度，但最多缩到 0.7 倍（约 11px 正文），再宽就横向滚动；
+  // - 超高由 CSS 的 max-height + overflow 处理。
+  // 注意：这段脚本在模板字符串里，不能出现 &amp;&amp; 和小于号。
+  let vb = null
+  if (svg.viewBox) vb = svg.viewBox.baseVal
+  const host = svg.parentElement
+  if (vb) {
+    if (vb.width > 0) {
+      if (host) {
+        const avail = host.clientWidth || Math.min(750, window.innerWidth * 0.7)
+        let target = vb.width
+        if (target > avail) {
+          const minW = vb.width * 0.7
+          target = avail > minW ? avail : minW
+        }
+        svg.style.setProperty('width', Math.round(target) + 'px', 'important')
+        svg.style.setProperty('max-width', 'none', 'important')
+        svg.style.setProperty('height', 'auto', 'important')
+      }
+    }
+  }
+}
+
+function wrapInlineSvgs() {
+  const article = document.querySelector('article') || document.body
+  if (!article) return
+  const svgs = Array.from(article.querySelectorAll('svg'))
+  for (const svg of svgs) {
+    if (svg.closest('code.mermaid')) continue
+    if (svg.closest('.svg-figure')) continue
+    if (svg.closest('span.svg-card')) continue
+    if (svg.closest('.callout')) continue
+    if (svg.closest('.graph')) continue
+    if (svg.closest('.markmap-wrapper')) continue
+    if (svg.closest('.molecule-wrapper')) continue
+    // KaTeX 会插一个 width=&quot;400em&quot;、height≈0 的 SVG 撑高排版，别包成图卡片。
+    if (svg.closest('.katex')) continue
+    if (svg.closest('.katex-display')) continue
+    if (svg.getAttribute('width') === '400em') continue
+    if (svg.closest('a')) continue
+    if (svg.closest('button')) continue
+    const card = document.createElement('span')
+    card.className = 'svg-card'
+    svg.parentNode.insertBefore(card, svg)
+    card.appendChild(svg)
+    svg.classList.add('inlined-svg')
+  }
+}
+
+// ---------- 点击放大（Mermaid + 内联 SVG 共用）----------
+
+let diagramZoomEl = null
+
+function diagramZoomOverlay() {
+  if (diagramZoomEl) return diagramZoomEl
+  const overlay = document.createElement('div')
+  overlay.className = 'diagram-zoom-overlay'
+  const body = document.createElement('div')
+  body.className = 'diagram-zoom-body'
+  const close = document.createElement('button')
+  close.className = 'diagram-zoom-close'
+  close.setAttribute('aria-label', '关闭')
+  close.textContent = '×'
+  overlay.appendChild(body)
+  overlay.appendChild(close)
+  document.body.appendChild(overlay)
+  diagramZoomEl = overlay
+
+  const hide = () => {
+    overlay.classList.remove('is-open')
+    body.innerHTML = ''
+    document.body.classList.remove('diagram-zoom-lock')
+  }
+  overlay.addEventListener('click', (event) => {
+    if (event.target === overlay) hide()
+  })
+  close.addEventListener('click', hide)
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') hide()
+  })
+  return overlay
+}
+
+function openDiagramZoom(svg) {
+  const overlay = diagramZoomOverlay()
+  const body = overlay.querySelector('.diagram-zoom-body')
+  if (!body) return
+  body.innerHTML = ''
+  const clone = svg.cloneNode(true)
+  clone.removeAttribute('width')
+  clone.removeAttribute('height')
+  clone.style.width = '100%'
+  // 高图在浮层里也保持原始纵横比，超出部分滚动查看，不压扁。
+  clone.style.height = 'auto'
+  clone.style.maxWidth = '100%'
+  clone.style.maxHeight = 'none'
+  body.appendChild(clone)
+  overlay.classList.add('is-open')
+  document.body.classList.add('diagram-zoom-lock')
+}
+
+document.addEventListener('click', (event) => {
+  const target = event.target
+  if (!target) return
+  if (!target.closest) return
+  const svg = target.closest('code.mermaid svg, figure.svg-figure svg, span.svg-card svg')
+  if (!svg) return
+  openDiagramZoom(svg)
+})
+
+document.addEventListener('nav', renderAllDiagrams)
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', renderAllDiagrams)
+} else {
+  renderAllDiagrams()
+}
+
+// 站点主题切换只改 html 上的 saved-theme 属性，没有自定义事件，
+// 只能盯着这个属性（MEMORY.md 里记过这条）。
+let diagramThemeTimer = undefined
+new MutationObserver(() => {
+  if (diagramThemeTimer) clearTimeout(diagramThemeTimer)
+  diagramThemeTimer = setTimeout(renderAllDiagrams, 200)
+}).observe(document.documentElement, { attributes: true, attributeFilter: ['saved-theme'] })
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../../../postscript.js" type="module"></script></html>

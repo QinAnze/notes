@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html><head><title>base</title><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta property="og:title" content="base"/><meta property="og:description" content="细胞中的常见碱基 相关笔记：翻译、基本类型、糖分解 0. 一句话概括 核酸里的碱基只有两大类骨架：嘌呤（purine，双环，9 个原子 4 个 N） 与 嘧啶（pyrimidine，单环，6 个原子 2 个 N）。DNA 用 A、G、C、T，RNA 用 A、G、C、U；此外还有一批氧化产物（次黄嘌呤、黄嘌呤、尿酸）与修饰碱基（m⁶A、5mC、Ψ、D、I 等），它们决定配对、识别、稳定性与代谢命运。 1."/><meta property="og:image" content="https://qinanze.github.io/notes/static/og-image.png"/><meta property="og:width" content="1200"/><meta property="og:height" content="675"/><link rel="icon" href="../../../static/icon.png"/><meta name="description" content="细胞中的常见碱基 相关笔记：翻译、基本类型、糖分解 0. 一句话概括 核酸里的碱基只有两大类骨架：嘌呤（purine，双环，9 个原子 4 个 N） 与 嘧啶（pyrimidine，单环，6 个原子 2 个 N）。DNA 用 A、G、C、T，RNA 用 A、G、C、U；此外还有一批氧化产物（次黄嘌呤、黄嘌呤、尿酸）与修饰碱基（m⁶A、5mC、Ψ、D、I 等），它们决定配对、识别、稳定性与代谢命运。 1."/><meta name="generator" content="Quartz"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link href="../../../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://fonts.googleapis.com/css2?family=IBM Plex Mono&amp;family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;display=swap" rel="stylesheet" type="text/css" spa-preserve/><script src="../../../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch(`../../../static/contentIndex.json`).then(data => data.json())</script></head><body data-slug="原稿/生物化学/知识点/base"><div id="quartz-root" class="page"><div class="bg-stack" aria-hidden="true"><div class="bg-layer bg-image-light"></div><div class="bg-layer bg-image-dark"></div><div class="bg-tint"></div></div><div id="quartz-body"><div class="left sidebar"><h1 class="page-title"><a href="https://qinanze.github.io/notes/" data-router-ignore="true">🪴 Quartz 4.0</a><a href="#" class="page-back" id="page-back-btn" title="返回上一级" aria-label="返回上一级"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="20" y1="12" x2="5" y2="12"></line><polyline points="11,18 5,12 11,6"></polyline></svg></a></h1><div class="spacer mobile-only"></div><div class="search"><div id="search-icon"><p>Search</p><div></div><svg tabIndex="0" aria-labelledby="title desc" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title id="title">Search</title><desc id="desc">Search</desc><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg></div><div id="search-container"><div id="search-space"><input autocomplete="off" id="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div id="results-container"></div></div></div></div><div class="darkmode"><input class="toggle" id="darkmode-toggle" type="checkbox" tabIndex="-1"/><label id="toggle-label-light" for="darkmode-toggle" tabIndex="-1"><svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" id="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35;" xmlSpace="preserve"><title>Light mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg></label><label id="toggle-label-dark" for="darkmode-toggle" tabIndex="-1"><svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" id="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background='new 0 0 100 100'" xmlSpace="preserve"><title>Dark mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></label></div><div class="toc desktop-only"><button type="button" id="toc"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="toc-content"><ul class="overflow"><li class="depth-0"><a href="#细胞中的常见碱基" data-for="细胞中的常见碱基">细胞中的常见碱基</a></li><li class="depth-1"><a href="#0-一句话概括" data-for="0-一句话概括">0. 一句话概括</a></li><li class="depth-1"><a href="#1-三个层次碱基--核苷--核苷酸" data-for="1-三个层次碱基--核苷--核苷酸">1. 三个层次：碱基 → 核苷 → 核苷酸</a></li><li class="depth-1"><a href="#2-五种基本碱基总表" data-for="2-五种基本碱基总表">2. 五种基本碱基总表</a></li><li class="depth-1"><a href="#3-逐个碱基与-smiles" data-for="3-逐个碱基与-smiles">3. 逐个碱基与 SMILES</a></li><li class="depth-2"><a href="#31-腺嘌呤-adeninea" data-for="31-腺嘌呤-adeninea">3.1 腺嘌呤 adenine（A）</a></li><li class="depth-2"><a href="#32-鸟嘌呤-guanineg" data-for="32-鸟嘌呤-guanineg">3.2 鸟嘌呤 guanine（G）</a></li><li class="depth-2"><a href="#33-胞嘧啶-cytosinec" data-for="33-胞嘧啶-cytosinec">3.3 胞嘧啶 cytosine（C）</a></li><li class="depth-2"><a href="#34-胸腺嘧啶-thyminet" data-for="34-胸腺嘧啶-thyminet">3.4 胸腺嘧啶 thymine（T）</a></li><li class="depth-2"><a href="#35-尿嘧啶-uracilu" data-for="35-尿嘧啶-uracilu">3.5 尿嘧啶 uracil（U）</a></li><li class="depth-1"><a href="#4-嘌呤的氧化产物次黄嘌呤黄嘌呤尿酸" data-for="4-嘌呤的氧化产物次黄嘌呤黄嘌呤尿酸">4. 嘌呤的氧化产物：次黄嘌呤、黄嘌呤、尿酸</a></li><li class="depth-2"><a href="#41-次黄嘌呤-hypoxanthine" data-for="41-次黄嘌呤-hypoxanthine">4.1 次黄嘌呤 hypoxanthine</a></li><li class="depth-2"><a href="#42-黄嘌呤-xanthine" data-for="42-黄嘌呤-xanthine">4.2 黄嘌呤 xanthine</a></li><li class="depth-2"><a href="#43-尿酸-uric-acid" data-for="43-尿酸-uric-acid">4.3 尿酸 uric acid</a></li><li class="depth-2"><a href="#44-咖啡因茶碱可可碱" data-for="44-咖啡因茶碱可可碱">4.4 咖啡因、茶碱、可可碱</a></li><li class="depth-1"><a href="#5-修饰碱基与稀有碱基" data-for="5-修饰碱基与稀有碱基">5. 修饰碱基与稀有碱基</a></li><li class="depth-2"><a href="#51-dna-修饰" data-for="51-dna-修饰">5.1 DNA 修饰</a></li><li class="depth-2"><a href="#52-rna-修饰" data-for="52-rna-修饰">5.2 RNA 修饰</a></li><li class="depth-2"><a href="#53-黄嘌呤核苷与肌苷" data-for="53-黄嘌呤核苷与肌苷">5.3 黄嘌呤核苷与肌苷</a></li><li class="depth-1"><a href="#6-碱基配对与-chargaff-法则" data-for="6-碱基配对与-chargaff-法则">6. 碱基配对与 Chargaff 法则</a></li><li class="depth-1"><a href="#7-合成补救与降解" data-for="7-合成补救与降解">7. 合成、补救与降解</a></li><li class="depth-1"><a href="#8-临床与药物" data-for="8-临床与药物">8. 临床与药物</a></li><li class="depth-1"><a href="#9-常见误区" data-for="9-常见误区">9. 常见误区</a></li><li class="depth-1"><a href="#10-一页速记" data-for="10-一页速记">10. 一页速记</a></li></ul></div></div><div class="molecule-wrapper desktop-only" id="molecule-wrapper" style="display:none;"><h3>结构演示</h3><svg class="zoom-btn is-hidden" id="molecule-zoom-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大结构式"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div class="molecule-head"><span class="molecule-title" id="molecule-title">结构演示</span><span class="molecule-group" id="molecule-group"></span></div><div class="molecule-view" id="molecule-view"><div class="molecule-hint" id="molecule-hint">正在加载渲染器…</div></div><div class="molecule-meta" id="molecule-meta"></div><div class="molecule-ctrl"><button class="molecule-btn" id="molecule-prev" title="上一个结构" aria-label="上一个">◀</button><span class="molecule-index" id="molecule-index">0 / 0</span><button class="molecule-btn" id="molecule-next" title="下一个结构" aria-label="下一个">▶</button><button class="molecule-btn molecule-btn-mode" id="molecule-mode" title="切换 2D / 3D">看 3D</button></div><div class="molecule-tip" id="molecule-tip"></div><div class="zoom-overlay" id="molecule-zoom-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="molecule-zoom-body"></div></div></div></div></div><div class="center"><div class="page-header"><div class="popover-hint"><h1 class="article-title">base</h1><p class="content-meta">Dec 26, 2026, 14 min read</p></div></div><article class="popover-hint"><h1 id="细胞中的常见碱基">细胞中的常见碱基<a aria-hidden="true" tabindex="-1" href="#细胞中的常见碱基" class="internal"></a></h1>
+<blockquote>
+<p>相关笔记：<a href="../../../细胞生物学/知识点/翻译" class="internal">翻译</a>、<a href="../../../原稿/生物化学/知识点/基本类型" class="internal">基本类型</a>、<a href="../../../原稿/生物化学/知识点/糖分解" class="internal">糖分解</a></p>
+</blockquote>
+<h2 id="0-一句话概括">0. 一句话概括<a aria-hidden="true" tabindex="-1" href="#0-一句话概括" class="internal"></a></h2>
+<p>核酸里的碱基只有两大类骨架：<strong>嘌呤（purine，双环，9 个原子 4 个 N）</strong> 与 <strong>嘧啶（pyrimidine，单环，6 个原子 2 个 N）</strong>。DNA 用 A、G、C、T，RNA 用 A、G、C、U；此外还有一批<strong>氧化产物</strong>（次黄嘌呤、黄嘌呤、尿酸）与<strong>修饰碱基</strong>（m⁶A、5mC、Ψ、D、I 等），它们决定配对、识别、稳定性与代谢命运。</p>
+<hr/>
+<h2 id="1-三个层次碱基--核苷--核苷酸">1. 三个层次：碱基 → 核苷 → 核苷酸<a aria-hidden="true" tabindex="-1" href="#1-三个层次碱基--核苷--核苷酸" class="internal"></a></h2>
+<pre><code class="mermaid">flowchart LR
+  B[&quot;碱基 base&lt;br/>A G C T U&quot;] -->|&quot;N-糖苷键&lt;br/>嘌呤 N9 / 嘧啶 N1&quot;| N[&quot;核苷 nucleoside&lt;br/>base + ribose/deoxyribose&quot;]
+  N -->|&quot;5'-OH 磷酸化&quot;| NT[&quot;核苷酸 nucleotide&lt;br/>NMP → NDP → NTP&quot;]
+  NT -->|&quot;3',5'-磷酸二酯键&quot;| NA[&quot;核酸 DNA / RNA&quot;]
+  NT -->|&quot;环化&quot;| CAMP[&quot;cAMP / cGMP&quot;]
+  classDef b fill:#E8F1FB,stroke:#2F6FBF,color:#123B57
+  classDef n fill:#FFF3E6,stroke:#B5651D,color:#5A3A12
+  classDef t fill:#EAF7EF,stroke:#1E8449,color:#12492A
+  class B b
+  class N,NT n
+  class NA,CAMP t
+</code></pre>
+<p>命名规则：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>层次</th><th>嘌呤</th><th>嘧啶</th></tr></thead><tbody><tr><td>碱基</td><td>adenine、guanine</td><td>cytosine、thymine、uracil</td></tr><tr><td>核苷（-osine / -idine）</td><td>adenosine、guanosine</td><td>cytidine、uridine、thymidine</td></tr><tr><td>脱氧核苷</td><td>deoxyadenosine</td><td>deoxycytidine、thymidine（本身即脱氧）</td></tr><tr><td>核苷酸</td><td>AMP/ADP/ATP、GMP…</td><td>CMP、UMP、dTMP</td></tr></tbody></table>
+<p>【易错】thymidine 已是脱氧核苷，<strong>没有”ribothymidine”作为常规单体</strong>；RNA 中的 T 是转录后甲基化产物（ribothymidine，见 §5）。</p>
+<hr/>
+<h2 id="2-五种基本碱基总表">2. 五种基本碱基总表<a aria-hidden="true" tabindex="-1" href="#2-五种基本碱基总表" class="internal"></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>碱基</th><th>英文全名</th><th>缩写</th><th>类型</th><th>分子式</th><th>配对</th><th>存在</th></tr></thead><tbody><tr><td>腺嘌呤</td><td>adenine</td><td>A / Ade</td><td>嘌呤</td><td>C₅H₅N₅</td><td>T（DNA）/ U（RNA）</td><td>DNA、RNA</td></tr><tr><td>鸟嘌呤</td><td>guanine</td><td>G / Gua</td><td>嘌呤</td><td>C₅H₅N₅O</td><td>C</td><td>DNA、RNA</td></tr><tr><td>胞嘧啶</td><td>cytosine</td><td>C / Cyt</td><td>嘧啶</td><td>C₄H₅N₃O</td><td>G</td><td>DNA、RNA</td></tr><tr><td>胸腺嘧啶</td><td>thymine</td><td>T / Thy</td><td>嘧啶</td><td>C₅H₆N₂O₂</td><td>A</td><td>DNA</td></tr><tr><td>尿嘧啶</td><td>uracil</td><td>U / Ura</td><td>嘧啶</td><td>C₄H₄N₂O₂</td><td>A</td><td>RNA</td></tr></tbody></table>
+<p><strong>结构要点</strong>：</p>
+<ul>
+<li>嘌呤 = 嘧啶环 + 咪唑环稠合；编号 1–9，N9 连糖。</li>
+<li>嘧啶编号 1–6，N1 连糖。</li>
+<li>T = <strong>5-甲基尿嘧啶</strong>；U 没有 5-甲基，这是 DNA/RNA 化学差异的关键之一。</li>
+<li>碱基共轭双键强，紫外吸收峰在 <strong>260 nm</strong>；变性时增色（hyperchromic effect），这是 A260 定量与熔解曲线的基础。</li>
+</ul>
+<hr/>
+<h2 id="3-逐个碱基与-smiles">3. 逐个碱基与 SMILES<a aria-hidden="true" tabindex="-1" href="#3-逐个碱基与-smiles" class="internal"></a></h2>
+<h3 id="31-腺嘌呤-adeninea">3.1 腺嘌呤 adenine（A）<a aria-hidden="true" tabindex="-1" href="#31-腺嘌呤-adeninea" class="internal"></a></h3>
+<p>6-氨基嘌呤。DNA 与 RNA 共有；也是 ATP、cAMP、NAD⁺、FAD、SAM 的核心结构。</p>
+<pre><code class="smiles-diagram">Nc1ncnc2[nH]cnc12
+</code></pre>
+<ul>
+<li>配对：与 T 形成 <strong>2 个氢键</strong>（N1–H···O4、N6–H···O4 方向的供体/受体组合）。</li>
+<li>修饰位点：N6 甲基化（m⁶A）、N1 甲基化（m¹A）。</li>
+<li>脱氨产物：<strong>次黄嘌呤</strong>（见 §4）。</li>
+</ul>
+<h3 id="32-鸟嘌呤-guanineg">3.2 鸟嘌呤 guanine（G）<a aria-hidden="true" tabindex="-1" href="#32-鸟嘌呤-guanineg" class="internal"></a></h3>
+<p>2-氨基-6-氧嘌呤。G ≡ C 三个氢键，是 GC 含量高 → Tm 高的化学基础。</p>
+<pre><code class="smiles-diagram">Nc1nc2[nH]cnc2c(=O)[nH]1
+</code></pre>
+<ul>
+<li>配对：与 C 形成 <strong>3 个氢键</strong>。</li>
+<li>修饰位点：N7 甲基化（m⁷G，mRNA 帽子）、O6 甲基化（m⁶G，烷化剂损伤）。</li>
+<li>氧化损伤：8-oxo-G（8-OHdG）是氧化应激标志物，会与 A 错配。</li>
+</ul>
+<h3 id="33-胞嘧啶-cytosinec">3.3 胞嘧啶 cytosine（C）<a aria-hidden="true" tabindex="-1" href="#33-胞嘧啶-cytosinec" class="internal"></a></h3>
+<p>4-氨基-2-氧嘧啶。</p>
+<pre><code class="smiles-diagram">Nc1cc[nH]c(=O)n1
+</code></pre>
+<ul>
+<li>配对：与 G 形成 3 个氢键。</li>
+<li>脱氨产物：<strong>尿嘧啶</strong>（C→U），由 <strong>UNG</strong> 碱基切除修复识别；若发生在 CpG 岛，就是 C→T 转换突变的来源。</li>
+<li>修饰：5mC、5hmC、5fC、5caC（见 §5）。</li>
+</ul>
+<h3 id="34-胸腺嘧啶-thyminet">3.4 胸腺嘧啶 thymine（T）<a aria-hidden="true" tabindex="-1" href="#34-胸腺嘧啶-thyminet" class="internal"></a></h3>
+<p>5-甲基尿嘧啶。</p>
+<pre><code class="smiles-diagram">Cc1c[nH]c(=O)[nH]c1=O
+</code></pre>
+<ul>
+<li>配对：与 A 形成 2 个氢键。</li>
+<li>合成：dUMP 经 <strong>thymidylate synthase</strong> 甲基化（供体 5,10-亚甲基-THF）；这是 5-FU 的靶点。</li>
+<li>紫外损伤：相邻 T 形成 <strong>环丁烷嘧啶二聚体（CPD）</strong> 与 6-4 光产物，是紫外线致突变的核心。</li>
+</ul>
+<h3 id="35-尿嘧啶-uracilu">3.5 尿嘧啶 uracil（U）<a aria-hidden="true" tabindex="-1" href="#35-尿嘧啶-uracilu" class="internal"></a></h3>
+<p>RNA 特有（DNA 中只作为 C 脱氨的”错误”出现）。</p>
+<pre><code class="smiles-diagram">O=c1cc[nH]c(=O)[nH]1
+</code></pre>
+<ul>
+<li>配对：与 A 形成 2 个氢键。</li>
+<li>为什么 DNA 用 T 不用 U：① T 的 5-甲基便于修复系统区分”合法 U”与”C 脱氨产生的 U”；② 5-甲基增加堆积作用与双螺旋稳定性。</li>
+</ul>
+<hr/>
+<h2 id="4-嘌呤的氧化产物次黄嘌呤黄嘌呤尿酸">4. 嘌呤的氧化产物：次黄嘌呤、黄嘌呤、尿酸<a aria-hidden="true" tabindex="-1" href="#4-嘌呤的氧化产物次黄嘌呤黄嘌呤尿酸" class="internal"></a></h2>
+<pre><code class="mermaid">flowchart LR
+  AMP[&quot;AMP / adenosine&quot;] -->|&quot;脱氨&lt;br/>ADA / AMPDA&quot;| IMP[&quot;IMP / inosine&lt;br/>次黄嘌呤核苷&quot;]
+  GMP[&quot;GMP / guanosine&quot;] -->|&quot;脱氨&quot;| XMP[&quot;XMP / xanthosine&lt;br/>黄嘌呤核苷&quot;]
+  IMP -->|&quot;NP（嘌呤核苷磷酸化酶）&quot;| HX[&quot;hypoxanthine&lt;br/>次黄嘌呤&quot;]
+  XMP -->|&quot;NP&quot;| XA[&quot;xanthine&lt;br/>黄嘌呤&quot;]
+  HX -->|&quot;xanthine oxidase&lt;br/>XO，产 H2O2&quot;| XA
+  XA -->|&quot;xanthine oxidase&quot;| UA[&quot;uric acid&lt;br/>尿酸&quot;]
+  classDef pur fill:#E8F1FB,stroke:#2F6FBF,color:#123B57
+  classDef ox fill:#FDECEA,stroke:#C0392B,color:#6B1F16
+  class AMP,GMP,IMP,XMP,HX,XA pur
+  class UA ox
+</code></pre>
+<h3 id="41-次黄嘌呤-hypoxanthine">4.1 次黄嘌呤 hypoxanthine<a aria-hidden="true" tabindex="-1" href="#41-次黄嘌呤-hypoxanthine" class="internal"></a></h3>
+<p>腺嘌呤的 6-位脱氨产物（C6=O，保留 N1-H）。</p>
+<pre><code class="smiles-diagram">O=c1[nH]cnc2[nH]cnc12
+</code></pre>
+<ul>
+<li>对应的核苷叫 <strong>inosine（I，肌苷）</strong>，对应核苷酸 <strong>IMP</strong>，是嘌呤从头合成的第一个核苷酸。</li>
+<li>tRNA 反密码子第 1 位（摆动位）常为 <strong>I</strong>，可同时与 U/C/A 配对——“摆动假说”的化学基础，见 <a href="../../../细胞生物学/知识点/翻译" class="internal">翻译</a>。</li>
+<li>临床上测 <strong>次黄嘌呤</strong> 可反映缺血—再灌注时 ATP 降解程度。</li>
+</ul>
+<h3 id="42-黄嘌呤-xanthine">4.2 黄嘌呤 xanthine<a aria-hidden="true" tabindex="-1" href="#42-黄嘌呤-xanthine" class="internal"></a></h3>
+<p>2,6-二氧嘌呤。</p>
+<pre><code class="smiles-diagram">O=c1[nH]c(=O)[nH]c2[nH]cnc12
+</code></pre>
+<ul>
+<li>次黄嘌呤氧化而来；也是咖啡因、茶碱、可可碱的母核（<strong>甲基黄嘌呤</strong>）。</li>
+<li>溶解度低，是尿酸的前体；<strong>别嘌醇（allopurinol）</strong> 是次黄嘌呤的异构体，抑制黄嘌呤氧化酶，降低尿酸生成。</li>
+</ul>
+<h3 id="43-尿酸-uric-acid">4.3 尿酸 uric acid<a aria-hidden="true" tabindex="-1" href="#43-尿酸-uric-acid" class="internal"></a></h3>
+<p>2,6,8-三氧嘌呤。</p>
+<pre><code class="smiles-diagram">O=c1[nH]c(=O)[nH]c2[nH]c(=O)[nH]c12
+</code></pre>
+<ul>
+<li>人是<strong>尿酸酶（uricase）</strong> 失活的动物，尿酸是嘌呤代谢的终产物；其他哺乳动物可继续分解为尿囊素。</li>
+<li>血尿酸 > 420 μmol/L（男）或 > 360 μmol/L（女）为高尿酸血症；尿酸盐结晶沉积 → 痛风。</li>
+<li>尿酸也是强抗氧化剂，血浆中约一半的抗氧化能力来自它——“低尿酸未必更好”。</li>
+</ul>
+<h3 id="44-咖啡因茶碱可可碱">4.4 咖啡因、茶碱、可可碱<a aria-hidden="true" tabindex="-1" href="#44-咖啡因茶碱可可碱" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>化合物</th><th>结构</th><th>主要作用</th></tr></thead><tbody><tr><td>咖啡因 caffeine</td><td>1,3,7-三甲基黄嘌呤</td><td>拮抗腺苷 A₁/A₂A 受体</td></tr><tr><td>茶碱 theophylline</td><td>1,3-二甲基黄嘌呤</td><td>抑制 PDE、舒张支气管</td></tr><tr><td>可可碱 theobromine</td><td>3,7-二甲基黄嘌呤</td><td>温和利尿、扩张血管</td></tr></tbody></table>
+<pre><code class="smiles-diagram">Cn1cnc2c1c(=O)n(C)c(=O)n2C
+</code></pre>
+<blockquote>
+<p>上面这条是咖啡因的 SMILES；把三个 N-甲基逐一去掉，就得到茶碱、可可碱与黄嘌呤。</p>
+</blockquote>
+<hr/>
+<h2 id="5-修饰碱基与稀有碱基">5. 修饰碱基与稀有碱基<a aria-hidden="true" tabindex="-1" href="#5-修饰碱基与稀有碱基" class="internal"></a></h2>
+<h3 id="51-dna-修饰">5.1 DNA 修饰<a aria-hidden="true" tabindex="-1" href="#51-dna-修饰" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>修饰</th><th>缩写</th><th>写入酶</th><th>擦除酶</th><th>功能</th></tr></thead><tbody><tr><td>5-甲基胞嘧啶</td><td>5mC</td><td>DNMT1/3A/3B</td><td>TET</td><td>基因沉默、印记、X 失活</td></tr><tr><td>5-羟甲基胞嘧啶</td><td>5hmC</td><td>TET1/2/3</td><td>—</td><td>去甲基化中间体，神经元富集</td></tr><tr><td>5-甲酰胞嘧啶</td><td>5fC</td><td>TET</td><td>TDG 修复</td><td>主动去甲基化</td></tr><tr><td>5-羧基胞嘧啶</td><td>5caC</td><td>TET</td><td>TDG 修复</td><td>主动去甲基化</td></tr><tr><td>N6-甲基腺嘌呤</td><td>m⁶A</td><td>METTL3/14</td><td>FTO、ALKBH5</td><td>RNA 为主，DNA 中少见</td></tr></tbody></table>
+<pre><code class="smiles-diagram">Cc1cnc(=O)[nH]c1N
+</code></pre>
+<pre><code class="smiles-diagram">OCc1cnc(=O)[nH]c1N
+</code></pre>
+<blockquote>
+<p>第一条是 5mC，第二条是 5hmC；差别只在 5-位是 CH₃ 还是 CH₂OH。</p>
+</blockquote>
+<h3 id="52-rna-修饰">5.2 RNA 修饰<a aria-hidden="true" tabindex="-1" href="#52-rna-修饰" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>修饰</th><th>缩写</th><th>位置</th><th>意义</th></tr></thead><tbody><tr><td>N6-甲基腺苷</td><td>m⁶A</td><td>mRNA、lncRNA 的 DRACH motif</td><td>稳定性、剪接、翻译效率；肥胖与 FTO 相关</td></tr><tr><td>5-甲基胞苷</td><td>m⁵C</td><td>tRNA、rRNA、mRNA</td><td>稳定性、密码子识别</td></tr><tr><td>假尿苷</td><td>Ψ</td><td>tRNA、rRNA、snRNA</td><td>C5-糖苷键异构体，增强结构刚性；mRNA 疫苗用 m¹Ψ</td></tr><tr><td>二氢尿苷</td><td>D</td><td>tRNA D 环</td><td>维持 L 形折叠</td></tr><tr><td>核糖胸苷</td><td>rT</td><td>tRNA TΨC 环</td><td>与 m⁵C、Ψ 共同稳定</td></tr><tr><td>1-甲基腺苷</td><td>m¹A</td><td>tRNA、rRNA</td><td>影响翻译保真度</td></tr><tr><td>7-甲基鸟苷</td><td>m⁷G</td><td>mRNA 5′ 帽子</td><td>帽结合蛋白识别、抗外切酶</td></tr><tr><td>肌苷</td><td>I</td><td>tRNA 摆动位</td><td>与 U/C/A 均可配对</td></tr></tbody></table>
+<ul>
+<li><strong>Ψ（pseudouridine）</strong>：尿嘧啶的 C5 与核糖 C1′ 直接相连（C–C 糖苷键），不是 N1；这使碱基更”灵活”，能稳定 RNA 结构。</li>
+<li><strong>m¹Ψ</strong>：N1-甲基假尿苷，是 SARS-CoV-2 mRNA 疫苗的关键修饰，可降低先天免疫激活、提高翻译效率。</li>
+</ul>
+<h3 id="53-黄嘌呤核苷与肌苷">5.3 黄嘌呤核苷与肌苷<a aria-hidden="true" tabindex="-1" href="#53-黄嘌呤核苷与肌苷" class="internal"></a></h3>
+<ul>
+<li><strong>inosine（I）</strong> = 次黄嘌呤 + 核糖，是 <strong>IMP</strong> 的核苷形式。</li>
+<li><strong>xanthosine（X）</strong> = 黄嘌呤 + 核糖，是 <strong>XMP</strong> 的核苷形式。</li>
+<li>二者都不是常规核酸单体，而是代谢中间物。</li>
+</ul>
+<hr/>
+<h2 id="6-碱基配对与-chargaff-法则">6. 碱基配对与 Chargaff 法则<a aria-hidden="true" tabindex="-1" href="#6-碱基配对与-chargaff-法则" class="internal"></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>配对</th><th>氢键数</th><th>几何</th></tr></thead><tbody><tr><td>A = T</td><td>2</td><td>标准 Watson-Crick</td></tr><tr><td>A = U</td><td>2</td><td>RNA 双链区</td></tr><tr><td>G ≡ C</td><td>3</td><td>标准 Watson-Crick</td></tr><tr><td>G ≡ U</td><td>2</td><td>RNA 摆动/非标准</td></tr><tr><td>I = U/C/A</td><td>2</td><td>tRNA 摆动位</td></tr></tbody></table>
+<ul>
+<li><strong>Chargaff 法则</strong>：双链 DNA 中 <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span></span></span></span></span>、<span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">G</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span></span></span></span></span>，因此 <span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">G</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mclose">)</span></span></span></span></span>。</li>
+<li><strong>GC 含量</strong> 越高，双链越稳定、Tm 越高：<span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">m</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mopen">(</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">T</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">4</span><span class="mopen">(</span><span class="mord mathnormal">G</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mclose">)</span></span></span></span></span>（短探针经验式，°C）。</li>
+<li>碱基堆积力（π-π）对稳定性的贡献大于氢键；氢键主要提供<strong>特异性</strong>。</li>
+<li>大沟/小沟的氢键供体-受体模式不同，是蛋白识别特定序列的化学基础。</li>
+</ul>
+<hr/>
+<h2 id="7-合成补救与降解">7. 合成、补救与降解<a aria-hidden="true" tabindex="-1" href="#7-合成补救与降解" class="internal"></a></h2>
+<pre><code class="mermaid">flowchart LR
+  subgraph DN[&quot;从头合成 de novo&quot;]
+    PRPP[&quot;PRPP&quot;] --> IMP2[&quot;IMP（第一个嘌呤核苷酸）&quot;]
+    IMP2 --> AMP2[&quot;AMP&quot;]
+    IMP2 --> GMP2[&quot;GMP&quot;]
+    ORO[&quot;orotate&quot;] --> UMP2[&quot;UMP&quot;]
+    UMP2 --> CTP2[&quot;CTP&quot;]
+    UMP2 -->|&quot;TS + THF&quot;| DTMP[&quot;dTMP&quot;]
+  end
+  subgraph SV[&quot;补救 salvage&quot;]
+    HX2[&quot;hypoxanthine&quot;] -->|&quot;HGPRT&quot;| IMP3[&quot;IMP&quot;]
+    G2[&quot;guanine&quot;] -->|&quot;HGPRT&quot;| GMP3[&quot;GMP&quot;]
+    A2[&quot;adenine&quot;] -->|&quot;APRT&quot;| AMP3[&quot;AMP&quot;]
+    T2[&quot;thymidine&quot;] -->|&quot;TK&quot;| DTMP2[&quot;dTMP&quot;]
+  end
+  classDef dn fill:#E8F1FB,stroke:#2F6FBF,color:#123B57
+  classDef sv fill:#EAF7EF,stroke:#1E8449,color:#12492A
+  class PRPP,IMP2,AMP2,GMP2,ORO,UMP2,CTP2,DTMP dn
+  class HX2,G2,A2,T2,IMP3,GMP3,AMP3,DTMP2 sv
+</code></pre>
+<ul>
+<li><strong>PRPP</strong> 来自戊糖磷酸途径（见 <a href="../../../原稿/生物化学/知识点/糖分解" class="internal">糖分解</a>），是嘌呤与嘧啶合成的共同起点。</li>
+<li>嘌呤从头合成在 <strong>IMP</strong> 分叉：AMP 需 GTP，GMP 需 ATP——互相”借能量”。</li>
+<li>嘧啶从头合成先成 <strong>UMP</strong>（乳清酸为中间物），再转 CTP、dTMP。</li>
+<li>补救途径比从头合成省能，<strong>HGPRT</strong> 缺陷 → Lesch-Nyhan 综合征；<strong>APRT</strong> 缺陷 → 2,8-二羟基腺嘌呤结石。</li>
+<li>降解：嘌呤 → 次黄嘌呤 → 黄嘌呤 → <strong>尿酸</strong>；嘧啶 → C/U 走 β-丙氨酸，T 走 β-氨基异丁酸。</li>
+</ul>
+<hr/>
+<h2 id="8-临床与药物">8. 临床与药物<a aria-hidden="true" tabindex="-1" href="#8-临床与药物" class="internal"></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>药物/疾病</th><th>靶点</th><th>机制</th></tr></thead><tbody><tr><td>别嘌醇 allopurinol</td><td>xanthine oxidase</td><td>降低尿酸，治痛风</td></tr><tr><td>非布司他 febuxostat</td><td>xanthine oxidase</td><td>非嘌呤类抑制剂</td></tr><tr><td>6-巯基嘌呤 6-MP</td><td>HGPRT 依赖活化</td><td>掺入 DNA，抗白血病/免疫抑制</td></tr><tr><td>硫唑嘌呤 azathioprine</td><td>6-MP 前药</td><td>器官移植抗排异</td></tr><tr><td>5-氟尿嘧啶 5-FU</td><td>thymidylate synthase</td><td>抑制 dTMP 合成</td></tr><tr><td>阿糖胞苷 Ara-C</td><td>DNA polymerase</td><td>掺入 DNA 终止延伸</td></tr><tr><td>阿昔洛韦 acyclovir</td><td>病毒胸苷激酶</td><td>鸟苷类似物，选择性活化</td></tr><tr><td>Lesch-Nyhan</td><td>HGPRT 缺陷</td><td>高尿酸 + 自伤行为 + 舞蹈症</td></tr><tr><td>ADA-SCID</td><td>adenosine deaminase</td><td>脱氧腺苷堆积，淋巴细胞毒性</td></tr><tr><td>痛风</td><td>尿酸盐结晶</td><td>NLRP3 炎症、关节痛</td></tr></tbody></table>
+<ul>
+<li><strong>肿瘤化疗的共性</strong>：嘌呤/嘧啶类似物多为<strong>抗代谢物</strong>，干扰核苷酸合成或掺入核酸。</li>
+<li><strong>A260/A280</strong>：纯 DNA 约 1.8，纯 RNA 约 2.0；蛋白污染会降低比值。</li>
+</ul>
+<hr/>
+<h2 id="9-常见误区">9. 常见误区<a aria-hidden="true" tabindex="-1" href="#9-常见误区" class="internal"></a></h2>
+<ol>
+<li><strong>“T 只存在于 DNA”</strong>：tRNA 中有核糖胸苷（rT），是转录后修饰产物。</li>
+<li><strong>“U 只存在于 RNA”</strong>：DNA 中可出现 U（C 脱氨），由 UNG 修复。</li>
+<li><strong>“碱基就是核苷酸”</strong>：碱基无糖无磷酸；核苷 = 碱基 + 糖；核苷酸 = 再加磷酸。</li>
+<li><strong>“A-T 三个氢键”</strong>：A=T 是 2 个，G≡C 是 3 个。</li>
+<li><strong>“GC 含量高只因为氢键多”</strong>：堆积力贡献更大，氢键主要决定特异性。</li>
+<li><strong>“尿酸是废物”</strong>：尿酸是强抗氧化剂，过低与神经退行性疾病相关。</li>
+<li><strong>“次黄嘌呤是异常产物”</strong>：它是 IMP 的碱基、tRNA 摆动位的 I，也是正常代谢中间物。</li>
+<li><strong>“嘌呤和嘧啶都是双环”</strong>：嘌呤双环，嘧啶单环。</li>
+<li><strong>“5mC 是突变”</strong>：它是正常的表观遗传标记；C→T 转换才是突变。</li>
+<li><strong>“m⁶A 只存在于 DNA”</strong>：m⁶A 在 mRNA 中最丰富，DNA 中也有但少见。</li>
+<li><strong>“咖啡因是嘌呤碱基”</strong>：它是甲基黄嘌呤，属黄嘌呤衍生物，不是核酸碱基。</li>
+<li><strong>“SMILES 只有一种写法”</strong>：同一分子可有多种合法 SMILES（互变异构、芳香/凯库勒式），需先用 RDKit 规范化再比较。</li>
+</ol>
+<hr/>
+<h2 id="10-一页速记">10. 一页速记<a aria-hidden="true" tabindex="-1" href="#10-一页速记" class="internal"></a></h2>
+<ul>
+<li><strong>五个碱基</strong>：A（C₅H₅N₅）、G（C₅H₅N₅O）、C（C₄H₅N₃O）、T（C₅H₆N₂O₂）、U（C₄H₄N₂O₂）。</li>
+<li><strong>配对</strong>：A=T（2 键）、G≡C（3 键）；RNA 中 A=U。</li>
+<li><strong>层次</strong>：base → nucleoside（+糖）→ nucleotide（+磷酸）→ 核酸。</li>
+<li><strong>氧化产物</strong>：hypoxanthine → xanthine → uric acid（xanthine oxidase）。</li>
+<li><strong>修饰</strong>：DNA 的 5mC/5hmC；RNA 的 m⁶A、m⁵C、Ψ、D、m⁷G、I。</li>
+<li><strong>临床</strong>：痛风（尿酸）、Lesch-Nyhan（HGPRT）、ADA-SCID、5-FU/6-MP/Ara-C。</li>
+<li><strong>SMILES 记忆</strong>：<code>Nc1ncnc2[nH]cnc12</code>（A）、<code>Nc1nc2[nH]cnc2c(=O)[nH]1</code>（G）、<code>Nc1cc[nH]c(=O)n1</code>（C）、<code>Cc1c[nH]c(=O)[nH]c1=O</code>（T）、<code>O=c1cc[nH]c(=O)[nH]1</code>（U）。</li>
+</ul></article></div><div class="right sidebar"><div class="graph"><h3>双向链接图谱</h3><svg class="zoom-btn" id="global-graph-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大图谱"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div class="graph-outer"><div id="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.7,&quot;repelForce&quot;:0.7,&quot;centerForce&quot;:0.4,&quot;linkDistance&quot;:18,&quot;fontSize&quot;:0.5,&quot;opacityScale&quot;:1.5}"></div></div><div class="zoom-overlay" id="global-graph-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:1,&quot;repelForce&quot;:0.7,&quot;centerForce&quot;:0.35,&quot;linkDistance&quot;:45,&quot;fontSize&quot;:0.7,&quot;opacityScale&quot;:1.5}"></div></div></div></div><div class="markmap-wrapper"><h3>思维导图</h3><svg class="zoom-btn" id="markmap-zoom-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大思维导图"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div id="markmap-container" class="markmap-container"></div><div class="zoom-overlay" id="markmap-zoom-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="markmap-zoom-body"></div></div></div></div></div></div><footer><hr/><p>Powered by GLM-5.2, Kimi 2.6 and Seed 2.1</p><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.0.8</a>, © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer><div class="timer-float"><div class="timer-ball">25:00</div><div class="timer-panel"><div class="timer-header"><span class="timer-title">⏱️ 计时器</span><button class="timer-close">×</button></div><div class="timer-progress"><div class="timer-progress-bar"></div></div><div class="timer-display"><div class="timer-time">25:00</div><div class="timer-mode">专注模式</div></div><div class="timer-modes"><button class="timer-mode-btn active" data-mode="pomodoro">专注</button><button class="timer-mode-btn" data-mode="shortBreak">短休息</button><button class="timer-mode-btn" data-mode="longBreak">长休息</button><button class="timer-mode-btn" data-mode="custom">自定义</button></div><div class="timer-custom"><label>自定义时长（分钟）</label><input type="number" value="25" min="1" max="120"/></div><div class="timer-controls"><button class="timer-btn start">开始</button><button class="timer-btn reset">重置</button></div></div></div><div class="todo-float" data-spa-preserve="true" id="todo-component"><div class="todo-ball">待办</div><div class="todo-panel"><div class="todo-header"><span class="todo-title">待办事项</span><button class="todo-close">×</button></div><div class="todo-input-container"><input type="text" class="todo-input" placeholder="添加待办..."/><button class="todo-add-btn">添加</button></div><div class="todo-list"></div></div></div></div></body><script type="application/javascript">// quartz/components/scripts/quartz/components/scripts/callout.inline.ts
+function toggleCallout() {
+  const outerBlock = this.parentElement;
+  outerBlock.classList.toggle(`is-collapsed`);
+  const collapsed = outerBlock.classList.contains(`is-collapsed`);
+  const height = collapsed ? this.scrollHeight : outerBlock.scrollHeight;
+  outerBlock.style.maxHeight = height + `px`;
+  let current = outerBlock;
+  let parent = outerBlock.parentElement;
+  while (parent) {
+    if (!parent.classList.contains(`callout`)) {
+      return;
+    }
+    const collapsed2 = parent.classList.contains(`is-collapsed`);
+    const height2 = collapsed2 ? parent.scrollHeight : parent.scrollHeight + current.scrollHeight;
+    parent.style.maxHeight = height2 + `px`;
+    current = parent;
+    parent = parent.parentElement;
+  }
+}
+function setupCallout() {
+  const collapsible = document.getElementsByClassName(
+    `callout is-collapsible`
+  );
+  for (const div of collapsible) {
+    const title = div.firstElementChild;
+    if (title) {
+      title.removeEventListener(`click`, toggleCallout);
+      title.addEventListener(`click`, toggleCallout);
+      const collapsed = div.classList.contains(`is-collapsed`);
+      const height = collapsed ? title.scrollHeight : div.scrollHeight;
+      div.style.maxHeight = height + `px`;
+    }
+  }
+}
+document.addEventListener(`nav`, setupCallout);
+window.addEventListener(`resize`, setupCallout);
+</script><script type="module">
+// ===== 科学示意图渲染（Mermaid + SMILES）=====
+// 由 quartz/plugins/transformers/scienceDiagrams.ts 注入。
+// 约定：渲染失败时**不要**动原始文本，用户至少还能读到内容。
+
+const DIAGRAM_MERMAID_URLS = [
+  'https://cdn.jsdelivr.net/npm/mermaid@11.12.0/dist/mermaid.esm.min.mjs',
+  'https://unpkg.com/mermaid@11.12.0/dist/mermaid.esm.min.mjs',
+  'https://esm.sh/mermaid@11.12.0',
+]
+
+const DIAGRAM_SMILES_URLS = [
+  'https://cdn.jsdelivr.net/npm/smiles-drawer@2.1.7/dist/smiles-drawer.min.js',
+  'https://unpkg.com/smiles-drawer@2.1.7/dist/smiles-drawer.min.js',
+]
+
+function diagramIsDark() {
+  return document.documentElement.getAttribute('saved-theme') === 'dark'
+}
+
+function diagramTheme() {
+  return diagramIsDark() ? 'dark' : 'light'
+}
+
+// ---------- Mermaid ----------
+
+let mermaidPromise = null
+let mermaidInitedTheme = null
+
+function loadMermaid() {
+  if (mermaidPromise) return mermaidPromise
+  mermaidPromise = (async () => {
+    for (const url of DIAGRAM_MERMAID_URLS) {
+      try {
+        const mod = await import(url)
+        return mod.default ?? mod
+      } catch (err) {
+        console.warn('[mermaid] CDN 失败，换下一个源：', url, err)
+      }
+    }
+    console.warn('[mermaid] 所有 CDN 都没加载成功')
+    return null
+  })()
+  return mermaidPromise
+}
+
+async function renderMermaid() {
+  const nodes = Array.from(document.querySelectorAll('code.mermaid'))
+  if (nodes.length === 0) return
+
+  const mermaid = await loadMermaid()
+  if (!mermaid) {
+    nodes.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramTheme()
+  if (mermaidInitedTheme !== theme) {
+    const dark = theme === 'dark'
+    // 透明底 + 透明节点：不画白框，切换主题时不会出现“白底白字”。
+    // 文字/连线的颜色按当前主题给，主题切换时由下面的 MutationObserver 重渲染。
+    mermaid.initialize({
+      startOnLoad: false,
+      securityLevel: 'loose',
+      theme: 'base',
+      themeVariables: {
+        darkMode: dark,
+        background: 'transparent',
+        primaryColor: 'transparent',
+        mainBkg: 'transparent',
+        secondaryColor: 'transparent',
+        tertiaryColor: 'transparent',
+        primaryTextColor: dark ? '#f8fafc' : '#0f172a',
+        textColor: dark ? '#f8fafc' : '#0f172a',
+        primaryBorderColor: dark ? '#cbd5e1' : '#334155',
+        nodeBorder: dark ? '#cbd5e1' : '#334155',
+        lineColor: dark ? '#cbd5e1' : '#334155',
+        clusterBkg: 'transparent',
+        clusterBorder: dark ? '#64748b' : '#cbd5e1',
+        edgeLabelBackground: 'transparent',
+        fontSize: '16px',
+      },
+      fontFamily: 'var(--bodyFont)',
+    })
+    mermaidInitedTheme = theme
+  }
+
+  for (const el of nodes) {
+    // 首次渲染从文本里取源码；之后（换主题）从 dataset 取，
+    // 因为渲染完 innerHTML 已经被换成 SVG 了。
+    const src = el.dataset.diagramSrc || el.textContent || ''
+    el.dataset.diagramSrc = src
+    if (el.dataset.renderedTheme === theme) {
+      if (el.querySelector('svg')) continue
+    }
+
+    try {
+      const id = 'mmd-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+      const result = await mermaid.render(id, src)
+      el.innerHTML = result.svg
+      el.dataset.renderedTheme = theme
+      el.classList.remove('diagram-failed')
+      normalizeMermaid(el.querySelector('svg'))
+    } catch (err) {
+      console.warn('[mermaid] 渲染失败，保留源码：', err)
+      el.textContent = src
+      el.dataset.renderedTheme = ''
+      el.classList.add('diagram-failed')
+    }
+  }
+}
+
+// ---------- SMILES（Obsidian Chem 语法）----------
+
+let smilesPromise = null
+
+function loadScriptOnce(url) {
+  return new Promise((resolve) => {
+    const s = document.createElement('script')
+    s.src = url
+    s.async = true
+    s.onload = () => resolve(true)
+    s.onerror = () => resolve(false)
+    document.head.appendChild(s)
+  })
+}
+
+function loadSmilesDrawer() {
+  if (window.SmilesDrawer) {
+    if (window.SmilesDrawer.Drawer) return Promise.resolve(window.SmilesDrawer)
+  }
+  if (smilesPromise) return smilesPromise
+  smilesPromise = (async () => {
+    for (const url of DIAGRAM_SMILES_URLS) {
+      const ok = await loadScriptOnce(url)
+      if (ok) {
+        if (window.SmilesDrawer) {
+          if (window.SmilesDrawer.Drawer) return window.SmilesDrawer
+        }
+      }
+    }
+    console.warn('[smiles] SmilesDrawer 加载失败')
+    return null
+  })()
+  return smilesPromise
+}
+
+function drawSmilesLine(SD, line, host, theme, width, height, onError) {
+  SD.parse(
+    line,
+    (tree) => {
+      try {
+        // ⚠️ 2.1.7 的 UMD 包有 bug：Drawer.drawCanvas 内部引用不存在的 this.svgDrawer，
+        // 走 canvas 必炸（drawCanvas is not a function / 读 undefined 的 draw）。
+        // 能用的是 SvgDrawer.draw(tree, svg, theme, null, false) —— 注意第 4 个参数
+        // 必须是 null（weights），传 false 会让内部的 svgWrapper 不初始化。
+        // 直接画成 SVG 也更清晰：矢量图，缩放不糊，还能继承主题配色。
+        const drawer = new SD.SvgDrawer({
+          width: width,
+          height: height,
+          bondThickness: 1.1,
+          padding: 12,
+          terminalCarbons: true,
+        })
+        const NS = 'http://www.w3.org/2000/svg'
+        const svg = document.createElementNS(NS, 'svg')
+        svg.setAttribute('xmlns', NS)
+        svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height)
+        svg.setAttribute('width', '100%')
+        svg.setAttribute('height', String(height))
+        drawer.draw(tree, svg, theme, null, false)
+        svg.style.maxWidth = '100%'
+        svg.style.height = 'auto'
+        host.appendChild(svg)
+      } catch (err) {
+        onError(err)
+      }
+    },
+    onError,
+  )
+}
+
+async function renderSmiles() {
+  const blocks = Array.from(document.querySelectorAll('code.smiles-diagram'))
+  if (blocks.length === 0) return
+
+  const SD = await loadSmilesDrawer()
+  if (!SD) {
+    blocks.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramIsDark() ? 'dark' : 'light'
+
+  for (const code of blocks) {
+    const pre = code.parentElement
+    if (!pre) continue
+
+    const src = code.dataset.diagramSrc || code.textContent || ''
+    code.dataset.diagramSrc = src
+    const lines = src
+      .split('\n')
+      .map((s) => s.trim())
+      .filter((s) => !(!s.length || s.startsWith('#')))
+
+    let wrap = pre.nextElementSibling
+    if (!wrap) {
+      wrap = document.createElement('div')
+      wrap.className = 'smiles-diagram-wrap'
+      pre.after(wrap)
+      pre.hidden = true
+    }
+    if (!wrap.classList.contains('smiles-diagram-wrap')) {
+      wrap = document.createElement('div')
+      wrap.className = 'smiles-diagram-wrap'
+      pre.after(wrap)
+      pre.hidden = true
+    }
+    wrap.innerHTML = ''
+
+    lines.forEach((line) => {
+      const fig = document.createElement('figure')
+      fig.className = 'smiles-item'
+      fig.title = line
+      wrap.appendChild(fig)
+      drawSmilesLine(SD, line, fig, theme, 240, 240, (err) => {
+        console.warn('[smiles] 解析失败：', line, err)
+        fig.classList.add('diagram-failed')
+        fig.textContent = line
+      })
+    })
+  }
+}
+
+// ---------- 行内 $smiles=...（Obsidian Chem 的行内语法）----------
+
+const INLINE_SMILES_RE = /\$smiles=([^\s,;，。；、]+)/g
+
+function expandInlineSmiles() {
+  const host = document.querySelector('.markdown-preview-view') || document.body
+  if (!host) return
+
+  const walker = document.createTreeWalker(host, NodeFilter.SHOW_TEXT, null)
+  const nodes = []
+  while (walker.nextNode()) {
+    const node = walker.currentNode
+    const text = node.nodeValue
+    if (!text) continue
+    if (text.indexOf('$smiles=') === -1) continue
+    const parent = node.parentElement
+    if (!parent) continue
+    if (parent.closest('pre, code, .katex, script, style')) continue
+    nodes.push(node)
+  }
+
+  nodes.forEach((node) => {
+    const text = node.nodeValue || ''
+    const frag = document.createDocumentFragment()
+    let last = 0
+    text.replace(INLINE_SMILES_RE, (match, smiles, index) => {
+      if (index > last) frag.appendChild(document.createTextNode(text.slice(last, index)))
+      const span = document.createElement('span')
+      span.className = 'smiles-inline'
+      span.dataset.smiles = smiles
+      span.title = smiles
+      frag.appendChild(span)
+      last = index + match.length
+      return match
+    })
+    if (last === 0) return
+    if (last !== text.length) frag.appendChild(document.createTextNode(text.slice(last)))
+    if (node.parentNode) node.parentNode.replaceChild(frag, node)
+  })
+}
+
+async function renderInlineSmiles() {
+  const spans = Array.from(document.querySelectorAll('span.smiles-inline'))
+  if (spans.length === 0) return
+
+  const SD = await loadSmilesDrawer()
+  if (!SD) {
+    spans.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramIsDark() ? 'dark' : 'light'
+  for (const span of spans) {
+    if (span.dataset.renderedTheme === theme) {
+      if (span.querySelector('svg')) continue
+    }
+    const smiles = span.dataset.smiles || ''
+    if (!smiles) continue
+
+    span.innerHTML = ''
+    drawSmilesLine(SD, smiles, span, theme, 110, 110, (err) => {
+      console.warn('[smiles] 行内解析失败：', smiles, err)
+      span.classList.add('diagram-failed')
+      span.textContent = smiles
+    })
+    span.dataset.renderedTheme = theme
+  }
+}
+
+// ---------- 入口与主题联动 ----------
+
+function renderAllDiagrams() {
+  expandInlineSmiles()
+  wrapInlineSvgs()
+  normalizeSvgCards()
+  renderMermaid().catch((err) => console.warn('[diagrams] mermaid 渲染异常', err))
+  renderSmiles().catch((err) => console.warn('[diagrams] smiles 渲染异常', err))
+  renderInlineSmiles().catch((err) => console.warn('[diagrams] 行内 smiles 渲染异常', err))
+}
+
+// ---------- 统一处理正文里的内联 SVG（用户手写 / ASCII 改造产生的）----------
+// ![[x.svg]] 由 localSvg.ts 在构建期内联并包好 .svg-figure；
+// 这里负责 md 里直接写的 svg：套白卡片、强制深色墨水，
+// 否则暗色模式下 currentColor 变白、压在图里的浅色块上会看不见。
+
+function colorLum(value) {
+  if (!value) return null
+  // 注意：这段脚本整体写在模板字符串里，正则里的 ( 和 ) 会被吃掉，
+  // 所以不要用带括号的正则，直接抽数字。
+  const nums = String(value).replace(/[^0-9.,]/g, '')
+  if (!nums) return null
+  const parts = nums.split(',').map((v) => parseFloat(v))
+  if (!parts.length) return null
+  if (parts.length > 3) {
+    if (parts[3] === 0) return null
+  }
+  const r = parts[0] || 0
+  const g = parts[1] || 0
+  const b = parts[2] || 0
+  return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255
+}
+
+// 一张 SVG 卡片的对比度修复：
+// 1) 整张图自带深色底 → 卡片换深底、文字转浅色；
+// 2) 否则一律白底：把浅色文字（白/浅灰）改成深墨，把浅色描边改成深灰，
+//    这样不会出现“白底白字/浅灰字看不清/整张图像空的”。
+function normalizeSvgCard(svg, card) {
+  if (!svg) return
+  if (svg.dataset.contrastFixed === '1') return
+  svg.dataset.contrastFixed = '1'
+
+  let vb = null
+  if (svg.viewBox) vb = svg.viewBox.baseVal
+  let vw = 0
+  let vh = 0
+  if (vb) {
+    if (vb.width) vw = vb.width
+    if (vb.height) vh = vb.height
+  }
+
+  let darkBg = false
+  const rects = Array.from(svg.querySelectorAll('rect'))
+  for (const rect of rects) {
+    const w = parseFloat(rect.getAttribute('width') || '0')
+    const h = parseFloat(rect.getAttribute('height') || '0')
+    if (!vw || !vh) continue
+    if (vw * 0.85 > w) continue
+    if (vh * 0.85 > h) continue
+    const lum = colorLum(getComputedStyle(rect).fill)
+    if (lum !== null) {
+      if (0.45 > lum) darkBg = true
+    }
+  }
+
+  const ink = darkBg ? '#f8fafc' : '#1f2937'
+  const line = darkBg ? '#cbd5e1' : '#334155'
+  card.classList.toggle('is-dark', darkBg)
+
+  for (const text of Array.from(svg.querySelectorAll('text, tspan'))) {
+    const lum = colorLum(getComputedStyle(text).fill)
+    if (lum === null) continue
+    if (darkBg) {
+      if (0.55 > lum) text.style.fill = ink
+    } else {
+      if (lum > 0.55) text.style.fill = ink
+      if (text.style.stroke) {
+        const sl = colorLum(getComputedStyle(text).stroke)
+        if (sl !== null) {
+          if (sl > 0.8) text.style.stroke = 'none'
+        }
+      }
+    }
+  }
+
+  for (const shape of Array.from(svg.querySelectorAll('line, path, polyline, polygon, circle, ellipse, rect'))) {
+    const stroke = getComputedStyle(shape).stroke
+    const lum = colorLum(stroke)
+    if (lum !== null) {
+      if (lum > 0.85) shape.style.stroke = line
+    }
+    if (darkBg) continue
+    const fill = colorLum(getComputedStyle(shape).fill)
+    if (fill === null) continue
+    if (fill > 0.96) {
+      // 纯白填充在白卡上等于隐形：箭头、方框、分隔条都可能这样。
+      // 背景大矩形除外（它就是画布本身）。
+      const rect = shape.getBoundingClientRect()
+      const cardRect = card.getBoundingClientRect()
+      if (rect.width > cardRect.width * 0.92) continue
+      if (rect.height > cardRect.height * 0.92) continue
+      shape.style.fill = '#e5e7eb'
+    }
+  }
+}
+
+function normalizeSvgCards() {
+  const nodes = document.querySelectorAll('figure.svg-figure svg, span.svg-card svg')
+  for (const svg of Array.from(nodes)) {
+    const card = svg.closest('figure.svg-figure') || svg.closest('span.svg-card')
+    if (card) normalizeSvgCard(svg, card)
+  }
+}
+
+// Mermaid 也统一：节点填充全部透明（保留描边区分分组），
+// 文字按主题上色；高度超过 78vh 的图缩到可读尺寸（点击仍可放大）。
+function normalizeMermaid(svg) {
+  if (!svg) return
+  const dark = diagramIsDark()
+  const ink = dark ? '#f8fafc' : '#0f172a'
+  const line = dark ? '#cbd5e1' : '#334155'
+  const shapes = svg.querySelectorAll('.node rect, .node polygon, .node circle, .node ellipse, .node path')
+  for (const el of Array.from(shapes)) {
+    el.style.setProperty('fill', 'transparent', 'important')
+    if (el.style.stroke) el.style.setProperty('stroke', line, 'important')
+  }
+  for (const el of Array.from(svg.querySelectorAll('.nodeLabel, .edgeLabel, .label, text'))) {
+    // classDef 的 color 写在 mermaid 注入的 style 标签里，必须 !important 才盖得住
+    el.style.setProperty('fill', ink, 'important')
+    el.style.setProperty('color', ink, 'important')
+  }
+  // 尺寸策略（不放大、不过度缩小）：
+  // - 小图保持原始尺寸，不再被拉伸到满行（否则字会突然变巨大）；
+  // - 超宽图缩到容器宽度，但最多缩到 0.7 倍（约 11px 正文），再宽就横向滚动；
+  // - 超高由 CSS 的 max-height + overflow 处理。
+  // 注意：这段脚本在模板字符串里，不能出现 &amp;&amp; 和小于号。
+  let vb = null
+  if (svg.viewBox) vb = svg.viewBox.baseVal
+  const host = svg.parentElement
+  if (vb) {
+    if (vb.width > 0) {
+      if (host) {
+        const avail = host.clientWidth || Math.min(750, window.innerWidth * 0.7)
+        let target = vb.width
+        if (target > avail) {
+          const minW = vb.width * 0.7
+          target = avail > minW ? avail : minW
+        }
+        svg.style.setProperty('width', Math.round(target) + 'px', 'important')
+        svg.style.setProperty('max-width', 'none', 'important')
+        svg.style.setProperty('height', 'auto', 'important')
+      }
+    }
+  }
+}
+
+function wrapInlineSvgs() {
+  const article = document.querySelector('article') || document.body
+  if (!article) return
+  const svgs = Array.from(article.querySelectorAll('svg'))
+  for (const svg of svgs) {
+    if (svg.closest('code.mermaid')) continue
+    if (svg.closest('.svg-figure')) continue
+    if (svg.closest('span.svg-card')) continue
+    if (svg.closest('.callout')) continue
+    if (svg.closest('.graph')) continue
+    if (svg.closest('.markmap-wrapper')) continue
+    if (svg.closest('.molecule-wrapper')) continue
+    // KaTeX 会插一个 width=&quot;400em&quot;、height≈0 的 SVG 撑高排版，别包成图卡片。
+    if (svg.closest('.katex')) continue
+    if (svg.closest('.katex-display')) continue
+    if (svg.getAttribute('width') === '400em') continue
+    if (svg.closest('a')) continue
+    if (svg.closest('button')) continue
+    const card = document.createElement('span')
+    card.className = 'svg-card'
+    svg.parentNode.insertBefore(card, svg)
+    card.appendChild(svg)
+    svg.classList.add('inlined-svg')
+  }
+}
+
+// ---------- 点击放大（Mermaid + 内联 SVG 共用）----------
+
+let diagramZoomEl = null
+
+function diagramZoomOverlay() {
+  if (diagramZoomEl) return diagramZoomEl
+  const overlay = document.createElement('div')
+  overlay.className = 'diagram-zoom-overlay'
+  const body = document.createElement('div')
+  body.className = 'diagram-zoom-body'
+  const close = document.createElement('button')
+  close.className = 'diagram-zoom-close'
+  close.setAttribute('aria-label', '关闭')
+  close.textContent = '×'
+  overlay.appendChild(body)
+  overlay.appendChild(close)
+  document.body.appendChild(overlay)
+  diagramZoomEl = overlay
+
+  const hide = () => {
+    overlay.classList.remove('is-open')
+    body.innerHTML = ''
+    document.body.classList.remove('diagram-zoom-lock')
+  }
+  overlay.addEventListener('click', (event) => {
+    if (event.target === overlay) hide()
+  })
+  close.addEventListener('click', hide)
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') hide()
+  })
+  return overlay
+}
+
+function openDiagramZoom(svg) {
+  const overlay = diagramZoomOverlay()
+  const body = overlay.querySelector('.diagram-zoom-body')
+  if (!body) return
+  body.innerHTML = ''
+  const clone = svg.cloneNode(true)
+  clone.removeAttribute('width')
+  clone.removeAttribute('height')
+  clone.style.width = '100%'
+  // 高图在浮层里也保持原始纵横比，超出部分滚动查看，不压扁。
+  clone.style.height = 'auto'
+  clone.style.maxWidth = '100%'
+  clone.style.maxHeight = 'none'
+  body.appendChild(clone)
+  overlay.classList.add('is-open')
+  document.body.classList.add('diagram-zoom-lock')
+}
+
+document.addEventListener('click', (event) => {
+  const target = event.target
+  if (!target) return
+  if (!target.closest) return
+  const svg = target.closest('code.mermaid svg, figure.svg-figure svg, span.svg-card svg')
+  if (!svg) return
+  openDiagramZoom(svg)
+})
+
+document.addEventListener('nav', renderAllDiagrams)
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', renderAllDiagrams)
+} else {
+  renderAllDiagrams()
+}
+
+// 站点主题切换只改 html 上的 saved-theme 属性，没有自定义事件，
+// 只能盯着这个属性（MEMORY.md 里记过这条）。
+let diagramThemeTimer = undefined
+new MutationObserver(() => {
+  if (diagramThemeTimer) clearTimeout(diagramThemeTimer)
+  diagramThemeTimer = setTimeout(renderAllDiagrams, 200)
+}).observe(document.documentElement, { attributes: true, attributeFilter: ['saved-theme'] })
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../../../postscript.js" type="module"></script></html>

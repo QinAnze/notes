@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html><head><title>两种DNA氢键</title><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta property="og:title" content="两种DNA氢键"/><meta property="og:description" content="两种 DNA 氢键：Watson–Crick 与 Hoogsteen 一句话：两者不是”同一种氢键的强弱版本”，而是同一对碱基用不同的”面”、在不同构象下形成的两套互补氢键网络。 Watson–Crick（WC）用嘌呤的 WC 面（A：N1、N6；G：N1、N2、O6）去配嘧啶的 WC 面，嘌呤保持 anti； Hoogsteen 用嘌呤的 Hoogsteen 面（A：N7、N6；G：N7、O6），嘌呤翻成 syn。 一、对照表（先看结论） 项目Watson–CrickHoogsteen嘌呤糖苷二面角anti（χ ≈ −120°）syn（χ ≈ +60°）嘌呤用的面WC 面：N1、N6/N2、O6Hoogsteen 面：N7、N6/O6嘧啶用的面WC 面：N3、O2、O4/N4仍是同一个 WC 面A·T 氢键数2 条2 条（只把受体 N1 换成 N7）G·C 氢键数3 条2 条（且常需 C 质子化成 C⁺）C1′–C1′≈ 10."/><meta property="og:image" content="https://qinanze.github.io/notes/static/og-image.png"/><meta property="og:width" content="1200"/><meta property="og:height" content="675"/><link rel="icon" href="../../../static/icon.png"/><meta name="description" content="两种 DNA 氢键：Watson–Crick 与 Hoogsteen 一句话：两者不是”同一种氢键的强弱版本”，而是同一对碱基用不同的”面”、在不同构象下形成的两套互补氢键网络。 Watson–Crick（WC）用嘌呤的 WC 面（A：N1、N6；G：N1、N2、O6）去配嘧啶的 WC 面，嘌呤保持 anti； Hoogsteen 用嘌呤的 Hoogsteen 面（A：N7、N6；G：N7、O6），嘌呤翻成 syn。 一、对照表（先看结论） 项目Watson–CrickHoogsteen嘌呤糖苷二面角anti（χ ≈ −120°）syn（χ ≈ +60°）嘌呤用的面WC 面：N1、N6/N2、O6Hoogsteen 面：N7、N6/O6嘧啶用的面WC 面：N3、O2、O4/N4仍是同一个 WC 面A·T 氢键数2 条2 条（只把受体 N1 换成 N7）G·C 氢键数3 条2 条（且常需 C 质子化成 C⁺）C1′–C1′≈ 10."/><meta name="generator" content="Quartz"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link href="../../../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://fonts.googleapis.com/css2?family=IBM Plex Mono&amp;family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;display=swap" rel="stylesheet" type="text/css" spa-preserve/><script src="../../../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch(`../../../static/contentIndex.json`).then(data => data.json())</script></head><body data-slug="原稿/生物化学/知识点/两种DNA氢键"><div id="quartz-root" class="page"><div class="bg-stack" aria-hidden="true"><div class="bg-layer bg-image-light"></div><div class="bg-layer bg-image-dark"></div><div class="bg-tint"></div></div><div id="quartz-body"><div class="left sidebar"><h1 class="page-title"><a href="https://qinanze.github.io/notes/" data-router-ignore="true">🪴 Quartz 4.0</a><a href="#" class="page-back" id="page-back-btn" title="返回上一级" aria-label="返回上一级"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="20" y1="12" x2="5" y2="12"></line><polyline points="11,18 5,12 11,6"></polyline></svg></a></h1><div class="spacer mobile-only"></div><div class="search"><div id="search-icon"><p>Search</p><div></div><svg tabIndex="0" aria-labelledby="title desc" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title id="title">Search</title><desc id="desc">Search</desc><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg></div><div id="search-container"><div id="search-space"><input autocomplete="off" id="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div id="results-container"></div></div></div></div><div class="darkmode"><input class="toggle" id="darkmode-toggle" type="checkbox" tabIndex="-1"/><label id="toggle-label-light" for="darkmode-toggle" tabIndex="-1"><svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" id="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35;" xmlSpace="preserve"><title>Light mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg></label><label id="toggle-label-dark" for="darkmode-toggle" tabIndex="-1"><svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" id="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background='new 0 0 100 100'" xmlSpace="preserve"><title>Dark mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></label></div><div class="toc desktop-only"><button type="button" id="toc"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="toc-content"><ul class="overflow"><li class="depth-0"><a href="#两种-dna-氢键watsoncrick-与-hoogsteen" data-for="两种-dna-氢键watsoncrick-与-hoogsteen">两种 DNA 氢键：Watson–Crick 与 Hoogsteen</a></li><li class="depth-1"><a href="#一对照表先看结论" data-for="一对照表先看结论">一、对照表（先看结论）</a></li><li class="depth-1"><a href="#二watsoncrick-配对的形成特点" data-for="二watsoncrick-配对的形成特点">二、Watson–Crick 配对的形成特点</a></li><li class="depth-1"><a href="#三hoogsteen-配对的形成特点" data-for="三hoogsteen-配对的形成特点">三、Hoogsteen 配对的形成特点</a></li><li class="depth-1"><a href="#四图示" data-for="四图示">四、图示</a></li><li class="depth-2"><a href="#图-1四种配对的氢键与几何对比" data-for="图-1四种配对的氢键与几何对比">图 1　四种配对的氢键与几何对比</a></li><li class="depth-2"><a href="#图-2嘌呤-anti--syn-翻转配对面的切换" data-for="图-2嘌呤-anti--syn-翻转配对面的切换">图 2　嘌呤 anti → syn 翻转：配对&quot;面&quot;的切换</a></li><li class="depth-1"><a href="#五两者最关键的区别记忆版" data-for="五两者最关键的区别记忆版">五、两者最关键的区别（记忆版）</a></li><li class="depth-1"><a href="#六在哪里会遇到-hoogsteen-氢键" data-for="六在哪里会遇到-hoogsteen-氢键">六、在哪里会遇到 Hoogsteen 氢键</a></li><li class="depth-1"><a href="#七自测" data-for="七自测">七、自测</a></li><li class="depth-1"><a href="#相关" data-for="相关">相关</a></li><li class="depth-1"><a href="#参考" data-for="参考">参考</a></li></ul></div></div><div class="molecule-wrapper desktop-only" id="molecule-wrapper" style="display:none;"><h3>结构演示</h3><svg class="zoom-btn is-hidden" id="molecule-zoom-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大结构式"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div class="molecule-head"><span class="molecule-title" id="molecule-title">结构演示</span><span class="molecule-group" id="molecule-group"></span></div><div class="molecule-view" id="molecule-view"><div class="molecule-hint" id="molecule-hint">正在加载渲染器…</div></div><div class="molecule-meta" id="molecule-meta"></div><div class="molecule-ctrl"><button class="molecule-btn" id="molecule-prev" title="上一个结构" aria-label="上一个">◀</button><span class="molecule-index" id="molecule-index">0 / 0</span><button class="molecule-btn" id="molecule-next" title="下一个结构" aria-label="下一个">▶</button><button class="molecule-btn molecule-btn-mode" id="molecule-mode" title="切换 2D / 3D">看 3D</button></div><div class="molecule-tip" id="molecule-tip"></div><div class="zoom-overlay" id="molecule-zoom-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="molecule-zoom-body"></div></div></div></div></div><div class="center"><div class="page-header"><div class="popover-hint"><h1 class="article-title">两种DNA氢键</h1><p class="content-meta">Dec 26, 2026, 10 min read</p></div></div><article class="popover-hint"><h1 id="两种-dna-氢键watsoncrick-与-hoogsteen">两种 DNA 氢键：Watson–Crick 与 Hoogsteen<a aria-hidden="true" tabindex="-1" href="#两种-dna-氢键watsoncrick-与-hoogsteen" class="internal"></a></h1>
+<blockquote>
+<p><strong>一句话</strong>：两者不是”同一种氢键的强弱版本”，而是同一对碱基<strong>用不同的”面”、在不同构象下</strong>形成的两套互补氢键网络。
+Watson–Crick（WC）用嘌呤的 <strong>WC 面</strong>（A：N1、N6；G：N1、N2、O6）去配嘧啶的 WC 面，嘌呤保持 <strong>anti</strong>；
+Hoogsteen 用嘌呤的 <strong>Hoogsteen 面</strong>（A：N7、N6；G：N7、O6），嘌呤翻成 <strong>syn</strong>。</p>
+</blockquote>
+<hr/>
+<h2 id="一对照表先看结论">一、对照表（先看结论）<a aria-hidden="true" tabindex="-1" href="#一对照表先看结论" class="internal"></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>项目</th><th>Watson–Crick</th><th>Hoogsteen</th></tr></thead><tbody><tr><td>嘌呤糖苷二面角</td><td>anti（χ ≈ −120°）</td><td>syn（χ ≈ +60°）</td></tr><tr><td>嘌呤用的面</td><td>WC 面：N1、N6/N2、O6</td><td>Hoogsteen 面：N7、N6/O6</td></tr><tr><td>嘧啶用的面</td><td>WC 面：N3、O2、O4/N4</td><td>仍是同一个 WC 面</td></tr><tr><td>A·T 氢键数</td><td>2 条</td><td>2 条（只把受体 N1 换成 N7）</td></tr><tr><td>G·C 氢键数</td><td>3 条</td><td>2 条（且常需 C 质子化成 C⁺）</td></tr><tr><td>C1′–C1′</td><td>≈ 10.5 Å</td><td>≈ 8.6 Å（更短）</td></tr><tr><td>糖苷键夹角</td><td>较小，碱基对位于螺旋轴附近</td><td>≈ 80°，碱基对偏向<strong>大沟</strong></td></tr><tr><td>稳定性</td><td>常规、最稳定</td><td>高能态；A*T 可瞬态存在，G*C 更依赖 C⁺ 或特殊环境</td></tr><tr><td>常见场合</td><td>B-DNA 双螺旋、复制转录</td><td>三链第三股、G-四链体、蛋白–DNA、损伤/错配、瞬态平衡</td></tr><tr><td>记号</td><td>A–T、G≡C</td><td>A*T、G*C⁺</td></tr></tbody></table>
+<blockquote>
+<p>记号说明：IUPAC 建议用”•“表示任意非共价配对；文献中常用”*“专指 Hoogsteen，用”–“或”□“指 WC。读文献时要看上下文。</p>
+</blockquote>
+<hr/>
+<h2 id="二watsoncrick-配对的形成特点">二、Watson–Crick 配对的形成特点<a aria-hidden="true" tabindex="-1" href="#二watsoncrick-配对的形成特点" class="internal"></a></h2>
+<ol>
+<li><strong>构象前提</strong>：两个碱基共平面，嘌呤保持 anti，两条糖苷键位于同一侧（都朝小沟），C1′–C1′ ≈ 10.5 Å，碱基对横跨螺旋轴。</li>
+<li><strong>面互补</strong>：嘌呤的 WC 面（A：N1 受体、N6–H 供体；G：O6 受体、N1–H 与 N2–H 供体）正对嘧啶的 WC 面（T：N3–H 供体、O4 受体；C：N4–H₂ 供体、N3 与 O2 受体）。</li>
+<li><strong>氢键几何</strong>：供体–受体距离约 2.8–3.0 Å，接近直线，方向性好，所以键能利用效率高。</li>
+<li><strong>结果</strong>：A·T 两条氢键，G·C 三条氢键；G·C 更稳定。大沟侧露出嘌呤 N7/O6（A 为 N6）和嘧啶 N4/O4，小沟侧露出嘌呤 N2/N3 与嘧啶 O2——这决定了蛋白如何”读”碱基序列。</li>
+<li><strong>整体稳定</strong>：横向靠氢键，纵向靠碱基堆积力；堆积力是双螺旋稳定的主要因素。</li>
+</ol>
+<hr/>
+<h2 id="三hoogsteen-配对的形成特点">三、Hoogsteen 配对的形成特点<a aria-hidden="true" tabindex="-1" href="#三hoogsteen-配对的形成特点" class="internal"></a></h2>
+<ol>
+<li><strong>构象前提</strong>：嘌呤绕 N9–C1′ 糖苷键翻转约 180°（anti → syn），把五元环一侧的 <strong>N7</strong>（连同 C6 上的 N6–H 或 O6）送到原来大沟一侧的配对位置；嘧啶保持 anti。</li>
+<li><strong>面互补</strong>：嘌呤 Hoogsteen 面 × 嘧啶 WC 面（若嘧啶也翻成 syn、改用其 N3/C2 面，则称 reverse Hoogsteen）。</li>
+<li><strong>氢键构成</strong>：
+<ul>
+<li><strong>A*T</strong>：A N7 接受 T N3–H；A N6–H 仍供给 T O4。仍是 2 条，只是把受体由 N1 换成了 N7，A 的 N1 因此”闲置”（可质子化或被识别）。</li>
+<li><strong>G*C</strong>：翻转后 G 只有 O6、N7 两个受体可用（N1–H、N2–H 转向骨架一侧），最多只能形成 2 条氢键；中性 C 由 N4–H₂ 供氢，若 C 的 N3 被质子化（C⁺，pKa ≈ 4.2），则由 N3–H⁺ 向 O6 供氢、N4–H 向 N7 供氢，键更强——这就是三链中 <strong>C⁺·G·C</strong> 只在酸性条件下稳定的原因。</li>
+</ul>
+</li>
+<li><strong>几何后果</strong>：C1′–C1′ 缩短到 ≈ 8.6 Å，糖苷键夹角增大到 ≈ 80°，碱基对整体移向大沟，局部骨架被”挤压”，需要双链局部变形才能容纳。</li>
+<li><strong>能量学</strong>：syn 构象本身有能量代价，加上骨架变形，Hoogsteen 态是<strong>高能态</strong>。A*T 与 WC 氢键数相同，代价相对小，所以能在 CA、TA 等步中与 WC 瞬态平衡（占据约 0.1%–1%，毫秒量级，可用 NMR 弛豫离散检测）；G*C 少一条氢键，更少见、更依赖 C⁺ 质子化或蛋白/配体稳定。</li>
+</ol>
+<hr/>
+<h2 id="四图示">四、图示<a aria-hidden="true" tabindex="-1" href="#四图示" class="internal"></a></h2>
+<h3 id="图-1四种配对的氢键与几何对比">图 1　四种配对的氢键与几何对比<a aria-hidden="true" tabindex="-1" href="#图-1四种配对的氢键与几何对比" class="internal"></a></h3>
+<p>（虚线 = 氢键；彩色边 = 嘌呤实际参与配对的面；黑点 = C1′）</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 720" width="1120" height="720" style="max-width:100%;height:auto;">
+<rect x="0" y="0" width="1120" height="720" fill="#ffffff"></rect>
+<rect x="10" y="10" width="544" height="344" rx="18" fill="#fcfdff" stroke="#dfe6f0" stroke-width="1.5"></rect>
+<text x="282.0" y="42.0" font-family="Noto Sans CJK SC" font-size="19" fill="#1f3b57" text-anchor="middle" font-weight="bold">① Watson–Crick　A·T</text>
+<text x="282.0" y="64.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#6b7d92" text-anchor="middle" font-weight="normal">嘌呤 anti ｜ 嘧啶 anti ｜ C1′–C1′ ≈ 10.5 Å ｜ 碱基对位于螺旋轴心</text>
+<polygon points="133.2,150.0 94.0,136.0 74.0,173.0 94.0,210.0 133.2,196.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="2.5"></polygon>
+<polygon points="173.0,127.0 133.2,150.0 133.2,196.0 173.0,219.0 212.8,196.0 212.8,150.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="2.5"></polygon>
+<line x1="133.2" y1="150" x2="133.2" y2="196" stroke="#3f6b9e" stroke-width="2.5"></line>
+<line x1="212.8" y1="150" x2="212.8" y2="196" stroke="#2f6fb3" stroke-width="16" opacity="0.18" stroke-linecap="round"></line>
+<line x1="212.8" y1="150" x2="212.8" y2="196" stroke="#2f6fb3" stroke-width="6" stroke-linecap="round"></line>
+<text x="173.0" y="167.0" font-family="Noto Sans CJK SC" font-size="25" fill="#23405f" text-anchor="middle" font-weight="bold">A</text>
+<text x="173.0" y="243.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#6d7d90" text-anchor="middle" font-weight="bold">anti</text>
+<polygon points="473.0,147.0 428.0,121.0 383.0,147.0 383.0,199.0 428.0,225.0 473.0,199.0" fill="#fdeeee" stroke="#a55252" stroke-width="2.5"></polygon>
+<text x="428.0" y="182.0" font-family="Noto Sans CJK SC" font-size="22" fill="#7a2b2b" text-anchor="middle" font-weight="bold">T</text>
+<line x1="220.8" y1="143.0" x2="375.0" y2="143.0" stroke="#8a94a3" stroke-width="2.2" stroke-dasharray="8 5"></line>
+<circle cx="364.0" cy="143.0" r="2.8" fill="#8a94a3"></circle>
+<text x="223.8" y="135.0" font-family="Noto Sans CJK SC" font-size="12" fill="#23405f" text-anchor="start" font-weight="bold">N1</text>
+<text x="372.0" y="135.0" font-family="Noto Sans CJK SC" font-size="12" fill="#7a2b2b" text-anchor="end" font-weight="bold">N3–H</text>
+<line x1="220.8" y1="199.0" x2="375.0" y2="199.0" stroke="#8a94a3" stroke-width="2.2" stroke-dasharray="8 5"></line>
+<circle cx="231.8" cy="199.0" r="2.8" fill="#8a94a3"></circle>
+<text x="223.8" y="191.0" font-family="Noto Sans CJK SC" font-size="12" fill="#23405f" text-anchor="start" font-weight="bold">N6–H</text>
+<text x="372.0" y="191.0" font-family="Noto Sans CJK SC" font-size="12" fill="#7a2b2b" text-anchor="end" font-weight="bold">O4</text>
+<line x1="78" y1="185" x2="99" y2="257" stroke="#3b3b3b" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="99" cy="257" r="7" fill="#3b3b3b"></circle>
+<line x1="428" y1="225" x2="428" y2="257" stroke="#3b3b3b" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="428" cy="257" r="7" fill="#3b3b3b"></circle>
+<text x="85.0" y="262.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#3b3b3b" text-anchor="end" font-weight="normal">C1′</text>
+<text x="440.0" y="262.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#3b3b3b" text-anchor="start" font-weight="normal">C1′</text>
+<line x1="99" y1="285" x2="428" y2="285" stroke="#b3bcc9" stroke-width="1.5" stroke-dasharray="4 4"></line>
+<text x="263.5" y="302.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#5b6b7f" text-anchor="middle" font-weight="bold">C1′–C1′ ≈ 10.5 Å</text>
+<text x="169.0" y="109.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#2f6fb3" text-anchor="middle" font-weight="bold">配对面：嘌呤 WC 面</text>
+<rect x="566" y="10" width="544" height="344" rx="18" fill="#fcfdff" stroke="#dfe6f0" stroke-width="1.5"></rect>
+<text x="838.0" y="42.0" font-family="Noto Sans CJK SC" font-size="19" fill="#1f3b57" text-anchor="middle" font-weight="bold">② Hoogsteen　A*T</text>
+<text x="838.0" y="64.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#6b7d92" text-anchor="middle" font-weight="normal">嘌呤 syn ｜ 嘧啶 anti ｜ C1′–C1′ ≈ 8.6 Å ｜ 糖苷键夹角 θ ≈ 80°</text>
+<polygon points="768.8,150.0 808.0,136.0 828.0,173.0 808.0,210.0 768.8,196.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="2.5"></polygon>
+<polygon points="729.0,127.0 689.2,150.0 689.2,196.0 729.0,219.0 768.8,196.0 768.8,150.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="2.5"></polygon>
+<line x1="768.8" y1="150" x2="768.8" y2="196" stroke="#3f6b9e" stroke-width="2.5"></line>
+<polyline points="808,136 828,173 808,210" fill="none" stroke="#c9761b" stroke-width="16" opacity="0.18" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<polyline points="808,136 828,173 808,210" fill="none" stroke="#c9761b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<text x="729.0" y="167.0" font-family="Noto Sans CJK SC" font-size="25" fill="#23405f" text-anchor="middle" font-weight="bold">A</text>
+<text x="729.0" y="243.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#6d7d90" text-anchor="middle" font-weight="bold">syn</text>
+<polygon points="1029.0,147.0 984.0,121.0 939.0,147.0 939.0,199.0 984.0,225.0 1029.0,199.0" fill="#fdeeee" stroke="#a55252" stroke-width="2.5"></polygon>
+<text x="984.0" y="182.0" font-family="Noto Sans CJK SC" font-size="22" fill="#7a2b2b" text-anchor="middle" font-weight="bold">T</text>
+<line x1="836.0" y1="143.0" x2="931.0" y2="143.0" stroke="#8a94a3" stroke-width="2.2" stroke-dasharray="8 5"></line>
+<circle cx="920.0" cy="143.0" r="2.8" fill="#8a94a3"></circle>
+<text x="839.0" y="135.0" font-family="Noto Sans CJK SC" font-size="12" fill="#23405f" text-anchor="start" font-weight="bold">N7</text>
+<text x="928.0" y="135.0" font-family="Noto Sans CJK SC" font-size="12" fill="#7a2b2b" text-anchor="end" font-weight="bold">N3–H</text>
+<line x1="836.0" y1="199.0" x2="931.0" y2="199.0" stroke="#8a94a3" stroke-width="2.2" stroke-dasharray="8 5"></line>
+<circle cx="847.0" cy="199.0" r="2.8" fill="#8a94a3"></circle>
+<text x="839.0" y="191.0" font-family="Noto Sans CJK SC" font-size="12" fill="#23405f" text-anchor="start" font-weight="bold">N6–H</text>
+<text x="928.0" y="191.0" font-family="Noto Sans CJK SC" font-size="12" fill="#7a2b2b" text-anchor="end" font-weight="bold">O4</text>
+<line x1="824" y1="185" x2="841" y2="257" stroke="#3b3b3b" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="841" cy="257" r="7" fill="#3b3b3b"></circle>
+<line x1="984" y1="225" x2="984" y2="257" stroke="#3b3b3b" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="984" cy="257" r="7" fill="#3b3b3b"></circle>
+<text x="853.0" y="262.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#3b3b3b" text-anchor="start" font-weight="normal">C1′</text>
+<text x="996.0" y="262.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#3b3b3b" text-anchor="start" font-weight="normal">C1′</text>
+<line x1="841" y1="285" x2="984" y2="285" stroke="#b3bcc9" stroke-width="1.5" stroke-dasharray="4 4"></line>
+<text x="912.5" y="302.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#5b6b7f" text-anchor="middle" font-weight="bold">C1′–C1′ ≈ 8.6 Å</text>
+<text x="751.0" y="109.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#c9761b" text-anchor="middle" font-weight="bold">配对面：嘌呤 Hoogsteen 面</text>
+<rect x="10" y="366" width="544" height="344" rx="18" fill="#fcfdff" stroke="#dfe6f0" stroke-width="1.5"></rect>
+<text x="282.0" y="398.0" font-family="Noto Sans CJK SC" font-size="19" fill="#1f3b57" text-anchor="middle" font-weight="bold">③ Watson–Crick　G·C</text>
+<text x="282.0" y="420.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#6b7d92" text-anchor="middle" font-weight="normal">嘌呤 anti ｜ 嘧啶 anti ｜ 三条氢键 ｜ C1′–C1′ ≈ 10.5 Å</text>
+<polygon points="133.2,506.0 94.0,492.0 74.0,529.0 94.0,566.0 133.2,552.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="2.5"></polygon>
+<polygon points="173.0,483.0 133.2,506.0 133.2,552.0 173.0,575.0 212.8,552.0 212.8,506.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="2.5"></polygon>
+<line x1="133.2" y1="506" x2="133.2" y2="552" stroke="#3f6b9e" stroke-width="2.5"></line>
+<line x1="212.8" y1="506" x2="212.8" y2="552" stroke="#2f6fb3" stroke-width="16" opacity="0.18" stroke-linecap="round"></line>
+<line x1="212.8" y1="506" x2="212.8" y2="552" stroke="#2f6fb3" stroke-width="6" stroke-linecap="round"></line>
+<text x="173.0" y="523.0" font-family="Noto Sans CJK SC" font-size="25" fill="#23405f" text-anchor="middle" font-weight="bold">G</text>
+<text x="173.0" y="599.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#6d7d90" text-anchor="middle" font-weight="bold">anti</text>
+<polygon points="473.0,503.0 428.0,477.0 383.0,503.0 383.0,555.0 428.0,581.0 473.0,555.0" fill="#fdeeee" stroke="#a55252" stroke-width="2.5"></polygon>
+<text x="428.0" y="538.0" font-family="Noto Sans CJK SC" font-size="22" fill="#7a2b2b" text-anchor="middle" font-weight="bold">C</text>
+<line x1="220.8" y1="485.0" x2="375.0" y2="485.0" stroke="#8a94a3" stroke-width="2.2" stroke-dasharray="8 5"></line>
+<circle cx="364.0" cy="485.0" r="2.8" fill="#8a94a3"></circle>
+<text x="223.8" y="477.0" font-family="Noto Sans CJK SC" font-size="12" fill="#23405f" text-anchor="start" font-weight="bold">O6</text>
+<text x="372.0" y="477.0" font-family="Noto Sans CJK SC" font-size="12" fill="#7a2b2b" text-anchor="end" font-weight="bold">N4–H</text>
+<line x1="220.8" y1="529.0" x2="375.0" y2="529.0" stroke="#8a94a3" stroke-width="2.2" stroke-dasharray="8 5"></line>
+<circle cx="231.8" cy="529.0" r="2.8" fill="#8a94a3"></circle>
+<text x="223.8" y="521.0" font-family="Noto Sans CJK SC" font-size="12" fill="#23405f" text-anchor="start" font-weight="bold">N1–H</text>
+<text x="372.0" y="521.0" font-family="Noto Sans CJK SC" font-size="12" fill="#7a2b2b" text-anchor="end" font-weight="bold">N3</text>
+<line x1="220.8" y1="573.0" x2="375.0" y2="573.0" stroke="#8a94a3" stroke-width="2.2" stroke-dasharray="8 5"></line>
+<circle cx="231.8" cy="573.0" r="2.8" fill="#8a94a3"></circle>
+<text x="223.8" y="565.0" font-family="Noto Sans CJK SC" font-size="12" fill="#23405f" text-anchor="start" font-weight="bold">N2–H</text>
+<text x="372.0" y="565.0" font-family="Noto Sans CJK SC" font-size="12" fill="#7a2b2b" text-anchor="end" font-weight="bold">O2</text>
+<line x1="78" y1="541" x2="99" y2="613" stroke="#3b3b3b" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="99" cy="613" r="7" fill="#3b3b3b"></circle>
+<line x1="428" y1="581" x2="428" y2="613" stroke="#3b3b3b" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="428" cy="613" r="7" fill="#3b3b3b"></circle>
+<text x="85.0" y="618.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#3b3b3b" text-anchor="end" font-weight="normal">C1′</text>
+<text x="440.0" y="618.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#3b3b3b" text-anchor="start" font-weight="normal">C1′</text>
+<line x1="99" y1="641" x2="428" y2="641" stroke="#b3bcc9" stroke-width="1.5" stroke-dasharray="4 4"></line>
+<text x="263.5" y="658.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#5b6b7f" text-anchor="middle" font-weight="bold">C1′–C1′ ≈ 10.5 Å</text>
+<text x="169.0" y="465.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#2f6fb3" text-anchor="middle" font-weight="bold">配对面：嘌呤 WC 面</text>
+<rect x="566" y="366" width="544" height="344" rx="18" fill="#fcfdff" stroke="#dfe6f0" stroke-width="1.5"></rect>
+<text x="838.0" y="398.0" font-family="Noto Sans CJK SC" font-size="19" fill="#1f3b57" text-anchor="middle" font-weight="bold">④ Hoogsteen　G*C+</text>
+<text x="838.0" y="420.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#6b7d92" text-anchor="middle" font-weight="normal">嘌呤 syn ｜ 嘧啶 anti（N3 质子化）｜ 两条氢键 ｜ 三螺旋/酸性条件下的形式</text>
+<polygon points="768.8,506.0 808.0,492.0 828.0,529.0 808.0,566.0 768.8,552.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="2.5"></polygon>
+<polygon points="729.0,483.0 689.2,506.0 689.2,552.0 729.0,575.0 768.8,552.0 768.8,506.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="2.5"></polygon>
+<line x1="768.8" y1="506" x2="768.8" y2="552" stroke="#3f6b9e" stroke-width="2.5"></line>
+<polyline points="808,492 828,529 808,566" fill="none" stroke="#c9761b" stroke-width="16" opacity="0.18" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<polyline points="808,492 828,529 808,566" fill="none" stroke="#c9761b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></polyline>
+<text x="729.0" y="523.0" font-family="Noto Sans CJK SC" font-size="25" fill="#23405f" text-anchor="middle" font-weight="bold">G</text>
+<text x="729.0" y="599.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#6d7d90" text-anchor="middle" font-weight="bold">syn</text>
+<polygon points="1029.0,503.0 984.0,477.0 939.0,503.0 939.0,555.0 984.0,581.0 1029.0,555.0" fill="#fdeeee" stroke="#a55252" stroke-width="2.5"></polygon>
+<text x="984.0" y="538.0" font-family="Noto Sans CJK SC" font-size="22" fill="#7a2b2b" text-anchor="middle" font-weight="bold">C+</text>
+<line x1="836.0" y1="503.0" x2="931.0" y2="503.0" stroke="#8a94a3" stroke-width="2.2" stroke-dasharray="8 5"></line>
+<circle cx="920.0" cy="503.0" r="2.8" fill="#8a94a3"></circle>
+<text x="839.0" y="495.0" font-family="Noto Sans CJK SC" font-size="12" fill="#23405f" text-anchor="start" font-weight="bold">O6</text>
+<text x="928.0" y="495.0" font-family="Noto Sans CJK SC" font-size="12" fill="#7a2b2b" text-anchor="end" font-weight="bold">N3–H+</text>
+<line x1="836.0" y1="555.0" x2="931.0" y2="555.0" stroke="#8a94a3" stroke-width="2.2" stroke-dasharray="8 5"></line>
+<circle cx="920.0" cy="555.0" r="2.8" fill="#8a94a3"></circle>
+<text x="839.0" y="547.0" font-family="Noto Sans CJK SC" font-size="12" fill="#23405f" text-anchor="start" font-weight="bold">N7</text>
+<text x="928.0" y="547.0" font-family="Noto Sans CJK SC" font-size="12" fill="#7a2b2b" text-anchor="end" font-weight="bold">N4–H</text>
+<line x1="824" y1="541" x2="841" y2="613" stroke="#3b3b3b" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="841" cy="613" r="7" fill="#3b3b3b"></circle>
+<line x1="984" y1="581" x2="984" y2="613" stroke="#3b3b3b" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="984" cy="613" r="7" fill="#3b3b3b"></circle>
+<text x="853.0" y="618.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#3b3b3b" text-anchor="start" font-weight="normal">C1′</text>
+<text x="996.0" y="618.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#3b3b3b" text-anchor="start" font-weight="normal">C1′</text>
+<line x1="841" y1="641" x2="984" y2="641" stroke="#b3bcc9" stroke-width="1.5" stroke-dasharray="4 4"></line>
+<text x="912.5" y="658.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#5b6b7f" text-anchor="middle" font-weight="bold">C1′–C1′ ≈ 8.6 Å</text>
+<text x="751.0" y="465.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#c9761b" text-anchor="middle" font-weight="bold">配对面：嘌呤 Hoogsteen 面</text>
+<text x="30.0" y="706.0" font-family="Noto Sans CJK SC" font-size="12" fill="#7a8798" text-anchor="start" font-weight="normal">虚线 = 氢键（左端标签为嘌呤侧原子，右端为嘧啶侧原子）；黑点 = C1′；彩色边 = 嘌呤实际参与配对的面；示意图不按真实键长/投影比例</text>
+</svg>
+<h3 id="图-2嘌呤-anti--syn-翻转配对面的切换">图 2　嘌呤 anti → syn 翻转：配对”面”的切换<a aria-hidden="true" tabindex="-1" href="#图-2嘌呤-anti--syn-翻转配对面的切换" class="internal"></a></h3>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 480" width="980" height="480" style="max-width:100%;height:auto;">
+<rect x="0" y="0" width="980" height="480" fill="#ffffff"></rect>
+<text x="250.0" y="42.0" font-family="Noto Sans CJK SC" font-size="18" fill="#1f3b57" text-anchor="middle" font-weight="bold">anti（χ ≈ −120°）</text>
+<text x="250.0" y="68.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#5b6b7f" text-anchor="middle" font-weight="normal">六元环一侧朝向伙伴 → Watson–Crick 配对</text>
+<polygon points="194.6,173.0 140.0,154.0 112.0,205.0 140.0,256.0 194.6,237.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="3"></polygon><polygon points="250.0,141.0 194.6,173.0 194.6,237.0 250.0,269.0 305.4,237.0 305.4,173.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="3"></polygon><line x1="194.6" y1="173" x2="194.6" y2="237" stroke="#3f6b9e" stroke-width="3"></line><line x1="305.4" y1="173" x2="305.4" y2="237" stroke="#2f6fb3" stroke-width="20" opacity="0.16" stroke-linecap="round"></line><line x1="305.4" y1="173" x2="305.4" y2="237" stroke="#2f6fb3" stroke-width="7" stroke-linecap="round"></line><text x="232.0" y="213.0" font-family="Noto Sans CJK SC" font-size="24" fill="#23405f" text-anchor="middle" font-weight="bold">G/A</text>
+<line x1="112" y1="205" x2="112" y2="267" stroke="#3b3b3b" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="112" cy="267" r="7" fill="#3b3b3b"></circle>
+<text x="112.0" y="293.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#3b3b3b" text-anchor="middle" font-weight="normal">C1′（糖苷键）</text>
+<text x="250.0" y="356.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#2f6fb3" text-anchor="middle" font-weight="bold">WC 面：N1、N6/N2、O6</text>
+<text x="324.0" y="186.0" font-family="Noto Sans CJK SC" font-size="12" fill="#2f6fb3" text-anchor="middle" font-weight="bold">N1</text>
+<text x="700.0" y="42.0" font-family="Noto Sans CJK SC" font-size="18" fill="#1f3b57" text-anchor="middle" font-weight="bold">syn（χ ≈ +60°）</text>
+<text x="700.0" y="68.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#5b6b7f" text-anchor="middle" font-weight="normal">五元环一侧朝向伙伴 → Hoogsteen 配对</text>
+<polygon points="755.4,173.0 810.0,154.0 838.0,205.0 810.0,256.0 755.4,237.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="3"></polygon><polygon points="700.0,141.0 644.6,173.0 644.6,237.0 700.0,269.0 755.4,237.0 755.4,173.0" fill="#e9f1fb" stroke="#3f6b9e" stroke-width="3"></polygon><line x1="755.4" y1="173" x2="755.4" y2="237" stroke="#3f6b9e" stroke-width="3"></line><polyline points="810,154 838,205 810,256" fill="none" stroke="#c9761b" stroke-width="20" opacity="0.16" stroke-linecap="round" stroke-linejoin="round"></polyline><polyline points="810,154 838,205 810,256" fill="none" stroke="#c9761b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></polyline><text x="718.0" y="213.0" font-family="Noto Sans CJK SC" font-size="24" fill="#23405f" text-anchor="middle" font-weight="bold">G/A</text>
+<line x1="838" y1="205" x2="838" y2="267" stroke="#3b3b3b" stroke-width="6" stroke-linecap="round"></line>
+<circle cx="838" cy="267" r="7" fill="#3b3b3b"></circle>
+<text x="838.0" y="293.0" font-family="Noto Sans CJK SC" font-size="11.5" fill="#3b3b3b" text-anchor="middle" font-weight="normal">C1′（糖苷键）</text>
+<text x="700.0" y="356.0" font-family="Noto Sans CJK SC" font-size="12.5" fill="#c9761b" text-anchor="middle" font-weight="bold">Hoogsteen 面：N7、O6</text>
+<text x="792.0" y="161.0" font-family="Noto Sans CJK SC" font-size="12" fill="#c9761b" text-anchor="middle" font-weight="bold">N7</text>
+<path d="M 352 372 C 430 430, 520 430, 600 372" fill="none" stroke="#8a94a3" stroke-width="2.5"></path>
+<polygon points="600,372 585,372 592,386" fill="#8a94a3"></polygon>
+<text x="476.0" y="452.0" font-family="Noto Sans CJK SC" font-size="13" fill="#5b6b7f" text-anchor="middle" font-weight="bold">嘌呤绕 N9–C1′ 糖苷键翻转 ≈180°（anti → syn）</text>
+</svg>
+<hr/>
+<h2 id="五两者最关键的区别记忆版">五、两者最关键的区别（记忆版）<a aria-hidden="true" tabindex="-1" href="#五两者最关键的区别记忆版" class="internal"></a></h2>
+<ol>
+<li><strong>换的是”面”，不是”键”</strong>：A 用 N1 还是 N7 当受体；G 用 N1–H/N2–H 还是只用 O6/N7。</li>
+<li><strong>换的是构象</strong>：WC 是 anti/anti，Hoogsteen 是 syn/anti。这带来 C1′–C1′ 缩短、糖苷键夹角增大、碱基对偏向大沟。</li>
+<li><strong>氢键数</strong>：A·T 都是 2 条；G·C 由 3 条降为 2 条——这是 Hoogsteen G*C 更不稳定、常以 C⁺ 出现的根本原因。</li>
+<li><strong>稳定性与地位</strong>：WC 是遗传信息的”标准读法”；Hoogsteen 是同一碱基对的一种高能几何异构，提供另一种可被识别/利用的表面。</li>
+<li><strong>不是”同一条双链里两套配对并存”</strong>：同一个碱基对在 WC 与 Hoogsteen 两种构象之间平衡；三链中是”WC 双链 + 第三股走 Hoogsteen 面”，不是双链内部同时存在两种配对。</li>
+</ol>
+<hr/>
+<h2 id="六在哪里会遇到-hoogsteen-氢键">六、在哪里会遇到 Hoogsteen 氢键<a aria-hidden="true" tabindex="-1" href="#六在哪里会遇到-hoogsteen-氢键" class="internal"></a></h2>
+<ul>
+<li><strong>三链 DNA（H-DNA、TFO、PNA）</strong>：第三股寡核苷酸嵌入大沟，与 WC 双链中嘌呤剩余的 Hoogsteen 面成键，形成 <strong>T·A*T</strong>、<strong>C⁺·G·C</strong> 三碱基体；C⁺ 需要酸性条件（与 <a href="../../../原稿/生物化学/上课笔记/核酸化学#三螺旋和四螺旋" class="internal">三螺旋和四螺旋</a> 一致）。</li>
+<li><strong>G-四链体</strong>：四个 G 组成平面四分体，每个 G 的 N1–H、N2–H 分别向相邻 G 的 O6、N7 供氢（常统称 Hoogsteen 型氢键），由 K⁺/Na⁺ 稳定，见于端粒、启动子。</li>
+<li><strong>tRNA 与 RNA 三级结构</strong>：存在 reverse Hoogsteen 配对（如 T54–A58、U8–A14）。</li>
+<li><strong>蛋白–DNA 复合物</strong>：部分蛋白选择性稳定 Hoogsteen 构象，改变大沟的官能团展示，从而影响识别。</li>
+<li><strong>B-DNA 中的瞬态平衡</strong>：CA、TA 等步尤其容易，损伤碱基、错配附近也更容易出现。</li>
+</ul>
+<blockquote>
+<p>⚠️ 注意区分两个说法：</p>
+<ul>
+<li><strong>Hoogsteen 氢键</strong>：指利用嘌呤 Hoogsteen 面（N7/O6）形成的氢键——三链第三股就属于这种，此时<strong>嘌呤仍是 anti</strong>。</li>
+<li><strong>Hoogsteen 配对</strong>：指嘌呤翻成 <strong>syn</strong>、与一个嘧啶单独形成的完整配对（A*T、G*C⁺），如某些非标准双链结构或 B-DNA 瞬态。</li>
+</ul>
+</blockquote>
+<hr/>
+<h2 id="七自测">七、自测<a aria-hidden="true" tabindex="-1" href="#七自测" class="internal"></a></h2>
+<ol>
+<li>写出 A*T Hoogsteen 的两条氢键；它与 WC 的 A·T 相比，哪一个原子被替换了？</li>
+<li>为什么 G*C Hoogsteen 只有 2 条氢键？为什么三链中的 C 需要质子化？</li>
+<li>三链第三股结合的是嘌呤的哪个面？此时嘌呤需要变成 syn 吗？</li>
+<li>用 C1′–C1′ 距离和糖苷键夹角解释：为什么 Hoogsteen 配对会让碱基对偏向大沟？</li>
+</ol>
+<hr/>
+<h2 id="相关">相关<a aria-hidden="true" tabindex="-1" href="#相关" class="internal"></a></h2>
+<ul>
+<li><a href="../../../原稿/生物化学/上课笔记/核酸化学#双螺旋" class="internal">双螺旋</a></li>
+<li><a href="../../../原稿/生物化学/上课笔记/核酸化学#三螺旋和四螺旋" class="internal">三螺旋和四螺旋</a></li>
+</ul>
+<hr/>
+<h2 id="参考">参考<a aria-hidden="true" tabindex="-1" href="#参考" class="internal"></a></h2>
+<ul>
+<li>Hoogsteen base pair（几何参数：C1′–C1′ ≈ 8.6 Å、糖苷键夹角 ≈ 80°），Wikipedia。</li>
+<li>王镜岩等《生物化学》核酸章：三链、四链与碱基配对。</li>
+<li>Nikolova 等，Nature 2011：B-DNA 中瞬态 Hoogsteen 配对的 NMR 证据。</li>
+</ul></article></div><div class="right sidebar"><div class="graph"><h3>双向链接图谱</h3><svg class="zoom-btn" id="global-graph-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大图谱"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div class="graph-outer"><div id="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.7,&quot;repelForce&quot;:0.7,&quot;centerForce&quot;:0.4,&quot;linkDistance&quot;:18,&quot;fontSize&quot;:0.5,&quot;opacityScale&quot;:1.5}"></div></div><div class="zoom-overlay" id="global-graph-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:1,&quot;repelForce&quot;:0.7,&quot;centerForce&quot;:0.35,&quot;linkDistance&quot;:45,&quot;fontSize&quot;:0.7,&quot;opacityScale&quot;:1.5}"></div></div></div></div><div class="markmap-wrapper"><h3>思维导图</h3><svg class="zoom-btn" id="markmap-zoom-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大思维导图"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div id="markmap-container" class="markmap-container"></div><div class="zoom-overlay" id="markmap-zoom-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="markmap-zoom-body"></div></div></div></div></div></div><footer><hr/><p>Powered by GLM-5.2, Kimi 2.6 and Seed 2.1</p><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.0.8</a>, © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer><div class="timer-float"><div class="timer-ball">25:00</div><div class="timer-panel"><div class="timer-header"><span class="timer-title">⏱️ 计时器</span><button class="timer-close">×</button></div><div class="timer-progress"><div class="timer-progress-bar"></div></div><div class="timer-display"><div class="timer-time">25:00</div><div class="timer-mode">专注模式</div></div><div class="timer-modes"><button class="timer-mode-btn active" data-mode="pomodoro">专注</button><button class="timer-mode-btn" data-mode="shortBreak">短休息</button><button class="timer-mode-btn" data-mode="longBreak">长休息</button><button class="timer-mode-btn" data-mode="custom">自定义</button></div><div class="timer-custom"><label>自定义时长（分钟）</label><input type="number" value="25" min="1" max="120"/></div><div class="timer-controls"><button class="timer-btn start">开始</button><button class="timer-btn reset">重置</button></div></div></div><div class="todo-float" data-spa-preserve="true" id="todo-component"><div class="todo-ball">待办</div><div class="todo-panel"><div class="todo-header"><span class="todo-title">待办事项</span><button class="todo-close">×</button></div><div class="todo-input-container"><input type="text" class="todo-input" placeholder="添加待办..."/><button class="todo-add-btn">添加</button></div><div class="todo-list"></div></div></div></div></body><script type="application/javascript">// quartz/components/scripts/quartz/components/scripts/callout.inline.ts
+function toggleCallout() {
+  const outerBlock = this.parentElement;
+  outerBlock.classList.toggle(`is-collapsed`);
+  const collapsed = outerBlock.classList.contains(`is-collapsed`);
+  const height = collapsed ? this.scrollHeight : outerBlock.scrollHeight;
+  outerBlock.style.maxHeight = height + `px`;
+  let current = outerBlock;
+  let parent = outerBlock.parentElement;
+  while (parent) {
+    if (!parent.classList.contains(`callout`)) {
+      return;
+    }
+    const collapsed2 = parent.classList.contains(`is-collapsed`);
+    const height2 = collapsed2 ? parent.scrollHeight : parent.scrollHeight + current.scrollHeight;
+    parent.style.maxHeight = height2 + `px`;
+    current = parent;
+    parent = parent.parentElement;
+  }
+}
+function setupCallout() {
+  const collapsible = document.getElementsByClassName(
+    `callout is-collapsible`
+  );
+  for (const div of collapsible) {
+    const title = div.firstElementChild;
+    if (title) {
+      title.removeEventListener(`click`, toggleCallout);
+      title.addEventListener(`click`, toggleCallout);
+      const collapsed = div.classList.contains(`is-collapsed`);
+      const height = collapsed ? title.scrollHeight : div.scrollHeight;
+      div.style.maxHeight = height + `px`;
+    }
+  }
+}
+document.addEventListener(`nav`, setupCallout);
+window.addEventListener(`resize`, setupCallout);
+</script><script type="module">
+// ===== 科学示意图渲染（Mermaid + SMILES）=====
+// 由 quartz/plugins/transformers/scienceDiagrams.ts 注入。
+// 约定：渲染失败时**不要**动原始文本，用户至少还能读到内容。
+
+const DIAGRAM_MERMAID_URLS = [
+  'https://cdn.jsdelivr.net/npm/mermaid@11.12.0/dist/mermaid.esm.min.mjs',
+  'https://unpkg.com/mermaid@11.12.0/dist/mermaid.esm.min.mjs',
+  'https://esm.sh/mermaid@11.12.0',
+]
+
+const DIAGRAM_SMILES_URLS = [
+  'https://cdn.jsdelivr.net/npm/smiles-drawer@2.1.7/dist/smiles-drawer.min.js',
+  'https://unpkg.com/smiles-drawer@2.1.7/dist/smiles-drawer.min.js',
+]
+
+function diagramIsDark() {
+  return document.documentElement.getAttribute('saved-theme') === 'dark'
+}
+
+function diagramTheme() {
+  return diagramIsDark() ? 'dark' : 'light'
+}
+
+// ---------- Mermaid ----------
+
+let mermaidPromise = null
+let mermaidInitedTheme = null
+
+function loadMermaid() {
+  if (mermaidPromise) return mermaidPromise
+  mermaidPromise = (async () => {
+    for (const url of DIAGRAM_MERMAID_URLS) {
+      try {
+        const mod = await import(url)
+        return mod.default ?? mod
+      } catch (err) {
+        console.warn('[mermaid] CDN 失败，换下一个源：', url, err)
+      }
+    }
+    console.warn('[mermaid] 所有 CDN 都没加载成功')
+    return null
+  })()
+  return mermaidPromise
+}
+
+async function renderMermaid() {
+  const nodes = Array.from(document.querySelectorAll('code.mermaid'))
+  if (nodes.length === 0) return
+
+  const mermaid = await loadMermaid()
+  if (!mermaid) {
+    nodes.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramTheme()
+  if (mermaidInitedTheme !== theme) {
+    const dark = theme === 'dark'
+    // 透明底 + 透明节点：不画白框，切换主题时不会出现“白底白字”。
+    // 文字/连线的颜色按当前主题给，主题切换时由下面的 MutationObserver 重渲染。
+    mermaid.initialize({
+      startOnLoad: false,
+      securityLevel: 'loose',
+      theme: 'base',
+      themeVariables: {
+        darkMode: dark,
+        background: 'transparent',
+        primaryColor: 'transparent',
+        mainBkg: 'transparent',
+        secondaryColor: 'transparent',
+        tertiaryColor: 'transparent',
+        primaryTextColor: dark ? '#f8fafc' : '#0f172a',
+        textColor: dark ? '#f8fafc' : '#0f172a',
+        primaryBorderColor: dark ? '#cbd5e1' : '#334155',
+        nodeBorder: dark ? '#cbd5e1' : '#334155',
+        lineColor: dark ? '#cbd5e1' : '#334155',
+        clusterBkg: 'transparent',
+        clusterBorder: dark ? '#64748b' : '#cbd5e1',
+        edgeLabelBackground: 'transparent',
+        fontSize: '16px',
+      },
+      fontFamily: 'var(--bodyFont)',
+    })
+    mermaidInitedTheme = theme
+  }
+
+  for (const el of nodes) {
+    // 首次渲染从文本里取源码；之后（换主题）从 dataset 取，
+    // 因为渲染完 innerHTML 已经被换成 SVG 了。
+    const src = el.dataset.diagramSrc || el.textContent || ''
+    el.dataset.diagramSrc = src
+    if (el.dataset.renderedTheme === theme) {
+      if (el.querySelector('svg')) continue
+    }
+
+    try {
+      const id = 'mmd-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+      const result = await mermaid.render(id, src)
+      el.innerHTML = result.svg
+      el.dataset.renderedTheme = theme
+      el.classList.remove('diagram-failed')
+      normalizeMermaid(el.querySelector('svg'))
+    } catch (err) {
+      console.warn('[mermaid] 渲染失败，保留源码：', err)
+      el.textContent = src
+      el.dataset.renderedTheme = ''
+      el.classList.add('diagram-failed')
+    }
+  }
+}
+
+// ---------- SMILES（Obsidian Chem 语法）----------
+
+let smilesPromise = null
+
+function loadScriptOnce(url) {
+  return new Promise((resolve) => {
+    const s = document.createElement('script')
+    s.src = url
+    s.async = true
+    s.onload = () => resolve(true)
+    s.onerror = () => resolve(false)
+    document.head.appendChild(s)
+  })
+}
+
+function loadSmilesDrawer() {
+  if (window.SmilesDrawer) {
+    if (window.SmilesDrawer.Drawer) return Promise.resolve(window.SmilesDrawer)
+  }
+  if (smilesPromise) return smilesPromise
+  smilesPromise = (async () => {
+    for (const url of DIAGRAM_SMILES_URLS) {
+      const ok = await loadScriptOnce(url)
+      if (ok) {
+        if (window.SmilesDrawer) {
+          if (window.SmilesDrawer.Drawer) return window.SmilesDrawer
+        }
+      }
+    }
+    console.warn('[smiles] SmilesDrawer 加载失败')
+    return null
+  })()
+  return smilesPromise
+}
+
+function drawSmilesLine(SD, line, host, theme, width, height, onError) {
+  SD.parse(
+    line,
+    (tree) => {
+      try {
+        // ⚠️ 2.1.7 的 UMD 包有 bug：Drawer.drawCanvas 内部引用不存在的 this.svgDrawer，
+        // 走 canvas 必炸（drawCanvas is not a function / 读 undefined 的 draw）。
+        // 能用的是 SvgDrawer.draw(tree, svg, theme, null, false) —— 注意第 4 个参数
+        // 必须是 null（weights），传 false 会让内部的 svgWrapper 不初始化。
+        // 直接画成 SVG 也更清晰：矢量图，缩放不糊，还能继承主题配色。
+        const drawer = new SD.SvgDrawer({
+          width: width,
+          height: height,
+          bondThickness: 1.1,
+          padding: 12,
+          terminalCarbons: true,
+        })
+        const NS = 'http://www.w3.org/2000/svg'
+        const svg = document.createElementNS(NS, 'svg')
+        svg.setAttribute('xmlns', NS)
+        svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height)
+        svg.setAttribute('width', '100%')
+        svg.setAttribute('height', String(height))
+        drawer.draw(tree, svg, theme, null, false)
+        svg.style.maxWidth = '100%'
+        svg.style.height = 'auto'
+        host.appendChild(svg)
+      } catch (err) {
+        onError(err)
+      }
+    },
+    onError,
+  )
+}
+
+async function renderSmiles() {
+  const blocks = Array.from(document.querySelectorAll('code.smiles-diagram'))
+  if (blocks.length === 0) return
+
+  const SD = await loadSmilesDrawer()
+  if (!SD) {
+    blocks.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramIsDark() ? 'dark' : 'light'
+
+  for (const code of blocks) {
+    const pre = code.parentElement
+    if (!pre) continue
+
+    const src = code.dataset.diagramSrc || code.textContent || ''
+    code.dataset.diagramSrc = src
+    const lines = src
+      .split('\n')
+      .map((s) => s.trim())
+      .filter((s) => !(!s.length || s.startsWith('#')))
+
+    let wrap = pre.nextElementSibling
+    if (!wrap) {
+      wrap = document.createElement('div')
+      wrap.className = 'smiles-diagram-wrap'
+      pre.after(wrap)
+      pre.hidden = true
+    }
+    if (!wrap.classList.contains('smiles-diagram-wrap')) {
+      wrap = document.createElement('div')
+      wrap.className = 'smiles-diagram-wrap'
+      pre.after(wrap)
+      pre.hidden = true
+    }
+    wrap.innerHTML = ''
+
+    lines.forEach((line) => {
+      const fig = document.createElement('figure')
+      fig.className = 'smiles-item'
+      fig.title = line
+      wrap.appendChild(fig)
+      drawSmilesLine(SD, line, fig, theme, 240, 240, (err) => {
+        console.warn('[smiles] 解析失败：', line, err)
+        fig.classList.add('diagram-failed')
+        fig.textContent = line
+      })
+    })
+  }
+}
+
+// ---------- 行内 $smiles=...（Obsidian Chem 的行内语法）----------
+
+const INLINE_SMILES_RE = /\$smiles=([^\s,;，。；、]+)/g
+
+function expandInlineSmiles() {
+  const host = document.querySelector('.markdown-preview-view') || document.body
+  if (!host) return
+
+  const walker = document.createTreeWalker(host, NodeFilter.SHOW_TEXT, null)
+  const nodes = []
+  while (walker.nextNode()) {
+    const node = walker.currentNode
+    const text = node.nodeValue
+    if (!text) continue
+    if (text.indexOf('$smiles=') === -1) continue
+    const parent = node.parentElement
+    if (!parent) continue
+    if (parent.closest('pre, code, .katex, script, style')) continue
+    nodes.push(node)
+  }
+
+  nodes.forEach((node) => {
+    const text = node.nodeValue || ''
+    const frag = document.createDocumentFragment()
+    let last = 0
+    text.replace(INLINE_SMILES_RE, (match, smiles, index) => {
+      if (index > last) frag.appendChild(document.createTextNode(text.slice(last, index)))
+      const span = document.createElement('span')
+      span.className = 'smiles-inline'
+      span.dataset.smiles = smiles
+      span.title = smiles
+      frag.appendChild(span)
+      last = index + match.length
+      return match
+    })
+    if (last === 0) return
+    if (last !== text.length) frag.appendChild(document.createTextNode(text.slice(last)))
+    if (node.parentNode) node.parentNode.replaceChild(frag, node)
+  })
+}
+
+async function renderInlineSmiles() {
+  const spans = Array.from(document.querySelectorAll('span.smiles-inline'))
+  if (spans.length === 0) return
+
+  const SD = await loadSmilesDrawer()
+  if (!SD) {
+    spans.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramIsDark() ? 'dark' : 'light'
+  for (const span of spans) {
+    if (span.dataset.renderedTheme === theme) {
+      if (span.querySelector('svg')) continue
+    }
+    const smiles = span.dataset.smiles || ''
+    if (!smiles) continue
+
+    span.innerHTML = ''
+    drawSmilesLine(SD, smiles, span, theme, 110, 110, (err) => {
+      console.warn('[smiles] 行内解析失败：', smiles, err)
+      span.classList.add('diagram-failed')
+      span.textContent = smiles
+    })
+    span.dataset.renderedTheme = theme
+  }
+}
+
+// ---------- 入口与主题联动 ----------
+
+function renderAllDiagrams() {
+  expandInlineSmiles()
+  wrapInlineSvgs()
+  normalizeSvgCards()
+  renderMermaid().catch((err) => console.warn('[diagrams] mermaid 渲染异常', err))
+  renderSmiles().catch((err) => console.warn('[diagrams] smiles 渲染异常', err))
+  renderInlineSmiles().catch((err) => console.warn('[diagrams] 行内 smiles 渲染异常', err))
+}
+
+// ---------- 统一处理正文里的内联 SVG（用户手写 / ASCII 改造产生的）----------
+// ![[x.svg]] 由 localSvg.ts 在构建期内联并包好 .svg-figure；
+// 这里负责 md 里直接写的 svg：套白卡片、强制深色墨水，
+// 否则暗色模式下 currentColor 变白、压在图里的浅色块上会看不见。
+
+function colorLum(value) {
+  if (!value) return null
+  // 注意：这段脚本整体写在模板字符串里，正则里的 ( 和 ) 会被吃掉，
+  // 所以不要用带括号的正则，直接抽数字。
+  const nums = String(value).replace(/[^0-9.,]/g, '')
+  if (!nums) return null
+  const parts = nums.split(',').map((v) => parseFloat(v))
+  if (!parts.length) return null
+  if (parts.length > 3) {
+    if (parts[3] === 0) return null
+  }
+  const r = parts[0] || 0
+  const g = parts[1] || 0
+  const b = parts[2] || 0
+  return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255
+}
+
+// 一张 SVG 卡片的对比度修复：
+// 1) 整张图自带深色底 → 卡片换深底、文字转浅色；
+// 2) 否则一律白底：把浅色文字（白/浅灰）改成深墨，把浅色描边改成深灰，
+//    这样不会出现“白底白字/浅灰字看不清/整张图像空的”。
+function normalizeSvgCard(svg, card) {
+  if (!svg) return
+  if (svg.dataset.contrastFixed === '1') return
+  svg.dataset.contrastFixed = '1'
+
+  let vb = null
+  if (svg.viewBox) vb = svg.viewBox.baseVal
+  let vw = 0
+  let vh = 0
+  if (vb) {
+    if (vb.width) vw = vb.width
+    if (vb.height) vh = vb.height
+  }
+
+  let darkBg = false
+  const rects = Array.from(svg.querySelectorAll('rect'))
+  for (const rect of rects) {
+    const w = parseFloat(rect.getAttribute('width') || '0')
+    const h = parseFloat(rect.getAttribute('height') || '0')
+    if (!vw || !vh) continue
+    if (vw * 0.85 > w) continue
+    if (vh * 0.85 > h) continue
+    const lum = colorLum(getComputedStyle(rect).fill)
+    if (lum !== null) {
+      if (0.45 > lum) darkBg = true
+    }
+  }
+
+  const ink = darkBg ? '#f8fafc' : '#1f2937'
+  const line = darkBg ? '#cbd5e1' : '#334155'
+  card.classList.toggle('is-dark', darkBg)
+
+  for (const text of Array.from(svg.querySelectorAll('text, tspan'))) {
+    const lum = colorLum(getComputedStyle(text).fill)
+    if (lum === null) continue
+    if (darkBg) {
+      if (0.55 > lum) text.style.fill = ink
+    } else {
+      if (lum > 0.55) text.style.fill = ink
+      if (text.style.stroke) {
+        const sl = colorLum(getComputedStyle(text).stroke)
+        if (sl !== null) {
+          if (sl > 0.8) text.style.stroke = 'none'
+        }
+      }
+    }
+  }
+
+  for (const shape of Array.from(svg.querySelectorAll('line, path, polyline, polygon, circle, ellipse, rect'))) {
+    const stroke = getComputedStyle(shape).stroke
+    const lum = colorLum(stroke)
+    if (lum !== null) {
+      if (lum > 0.85) shape.style.stroke = line
+    }
+    if (darkBg) continue
+    const fill = colorLum(getComputedStyle(shape).fill)
+    if (fill === null) continue
+    if (fill > 0.96) {
+      // 纯白填充在白卡上等于隐形：箭头、方框、分隔条都可能这样。
+      // 背景大矩形除外（它就是画布本身）。
+      const rect = shape.getBoundingClientRect()
+      const cardRect = card.getBoundingClientRect()
+      if (rect.width > cardRect.width * 0.92) continue
+      if (rect.height > cardRect.height * 0.92) continue
+      shape.style.fill = '#e5e7eb'
+    }
+  }
+}
+
+function normalizeSvgCards() {
+  const nodes = document.querySelectorAll('figure.svg-figure svg, span.svg-card svg')
+  for (const svg of Array.from(nodes)) {
+    const card = svg.closest('figure.svg-figure') || svg.closest('span.svg-card')
+    if (card) normalizeSvgCard(svg, card)
+  }
+}
+
+// Mermaid 也统一：节点填充全部透明（保留描边区分分组），
+// 文字按主题上色；高度超过 78vh 的图缩到可读尺寸（点击仍可放大）。
+function normalizeMermaid(svg) {
+  if (!svg) return
+  const dark = diagramIsDark()
+  const ink = dark ? '#f8fafc' : '#0f172a'
+  const line = dark ? '#cbd5e1' : '#334155'
+  const shapes = svg.querySelectorAll('.node rect, .node polygon, .node circle, .node ellipse, .node path')
+  for (const el of Array.from(shapes)) {
+    el.style.setProperty('fill', 'transparent', 'important')
+    if (el.style.stroke) el.style.setProperty('stroke', line, 'important')
+  }
+  for (const el of Array.from(svg.querySelectorAll('.nodeLabel, .edgeLabel, .label, text'))) {
+    // classDef 的 color 写在 mermaid 注入的 style 标签里，必须 !important 才盖得住
+    el.style.setProperty('fill', ink, 'important')
+    el.style.setProperty('color', ink, 'important')
+  }
+  // 尺寸策略（不放大、不过度缩小）：
+  // - 小图保持原始尺寸，不再被拉伸到满行（否则字会突然变巨大）；
+  // - 超宽图缩到容器宽度，但最多缩到 0.7 倍（约 11px 正文），再宽就横向滚动；
+  // - 超高由 CSS 的 max-height + overflow 处理。
+  // 注意：这段脚本在模板字符串里，不能出现 &amp;&amp; 和小于号。
+  let vb = null
+  if (svg.viewBox) vb = svg.viewBox.baseVal
+  const host = svg.parentElement
+  if (vb) {
+    if (vb.width > 0) {
+      if (host) {
+        const avail = host.clientWidth || Math.min(750, window.innerWidth * 0.7)
+        let target = vb.width
+        if (target > avail) {
+          const minW = vb.width * 0.7
+          target = avail > minW ? avail : minW
+        }
+        svg.style.setProperty('width', Math.round(target) + 'px', 'important')
+        svg.style.setProperty('max-width', 'none', 'important')
+        svg.style.setProperty('height', 'auto', 'important')
+      }
+    }
+  }
+}
+
+function wrapInlineSvgs() {
+  const article = document.querySelector('article') || document.body
+  if (!article) return
+  const svgs = Array.from(article.querySelectorAll('svg'))
+  for (const svg of svgs) {
+    if (svg.closest('code.mermaid')) continue
+    if (svg.closest('.svg-figure')) continue
+    if (svg.closest('span.svg-card')) continue
+    if (svg.closest('.callout')) continue
+    if (svg.closest('.graph')) continue
+    if (svg.closest('.markmap-wrapper')) continue
+    if (svg.closest('.molecule-wrapper')) continue
+    // KaTeX 会插一个 width=&quot;400em&quot;、height≈0 的 SVG 撑高排版，别包成图卡片。
+    if (svg.closest('.katex')) continue
+    if (svg.closest('.katex-display')) continue
+    if (svg.getAttribute('width') === '400em') continue
+    if (svg.closest('a')) continue
+    if (svg.closest('button')) continue
+    const card = document.createElement('span')
+    card.className = 'svg-card'
+    svg.parentNode.insertBefore(card, svg)
+    card.appendChild(svg)
+    svg.classList.add('inlined-svg')
+  }
+}
+
+// ---------- 点击放大（Mermaid + 内联 SVG 共用）----------
+
+let diagramZoomEl = null
+
+function diagramZoomOverlay() {
+  if (diagramZoomEl) return diagramZoomEl
+  const overlay = document.createElement('div')
+  overlay.className = 'diagram-zoom-overlay'
+  const body = document.createElement('div')
+  body.className = 'diagram-zoom-body'
+  const close = document.createElement('button')
+  close.className = 'diagram-zoom-close'
+  close.setAttribute('aria-label', '关闭')
+  close.textContent = '×'
+  overlay.appendChild(body)
+  overlay.appendChild(close)
+  document.body.appendChild(overlay)
+  diagramZoomEl = overlay
+
+  const hide = () => {
+    overlay.classList.remove('is-open')
+    body.innerHTML = ''
+    document.body.classList.remove('diagram-zoom-lock')
+  }
+  overlay.addEventListener('click', (event) => {
+    if (event.target === overlay) hide()
+  })
+  close.addEventListener('click', hide)
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') hide()
+  })
+  return overlay
+}
+
+function openDiagramZoom(svg) {
+  const overlay = diagramZoomOverlay()
+  const body = overlay.querySelector('.diagram-zoom-body')
+  if (!body) return
+  body.innerHTML = ''
+  const clone = svg.cloneNode(true)
+  clone.removeAttribute('width')
+  clone.removeAttribute('height')
+  clone.style.width = '100%'
+  // 高图在浮层里也保持原始纵横比，超出部分滚动查看，不压扁。
+  clone.style.height = 'auto'
+  clone.style.maxWidth = '100%'
+  clone.style.maxHeight = 'none'
+  body.appendChild(clone)
+  overlay.classList.add('is-open')
+  document.body.classList.add('diagram-zoom-lock')
+}
+
+document.addEventListener('click', (event) => {
+  const target = event.target
+  if (!target) return
+  if (!target.closest) return
+  const svg = target.closest('code.mermaid svg, figure.svg-figure svg, span.svg-card svg')
+  if (!svg) return
+  openDiagramZoom(svg)
+})
+
+document.addEventListener('nav', renderAllDiagrams)
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', renderAllDiagrams)
+} else {
+  renderAllDiagrams()
+}
+
+// 站点主题切换只改 html 上的 saved-theme 属性，没有自定义事件，
+// 只能盯着这个属性（MEMORY.md 里记过这条）。
+let diagramThemeTimer = undefined
+new MutationObserver(() => {
+  if (diagramThemeTimer) clearTimeout(diagramThemeTimer)
+  diagramThemeTimer = setTimeout(renderAllDiagrams, 200)
+}).observe(document.documentElement, { attributes: true, attributeFilter: ['saved-theme'] })
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../../../postscript.js" type="module"></script></html>

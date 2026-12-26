@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html><head><title>denovo</title><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta property="og:title" content="denovo"/><meta property="og:description" content="嘌呤与嘧啶的从头合成 相关笔记：base、糖分解、翻译 0. 一句话概括 两条路线都在胞质里搭环，但顺序相反： 嘌呤：先把 PRPP 装上，再在磷酸核糖上”逐步搭”出双环，10 步到 IMP，再分叉成 AMP / GMP。 嘧啶：先把 氨甲酰磷酸 + 天冬氨酸 做成六元环（乳清酸），最后一步才装 PRPP，6 步到 UMP，再变 CTP / dTMP。 两条路共享两个分子：PRPP（都从戊糖磷酸途径来）与 Gln（都提供氮）。全部反应式按 KEGG 反应条目核对，结构式由 RDKit 绘制。 读图约定：R = 5-磷酸核糖基（核糖-5-磷酸，C1′ 连碱基）。PRPP 之后不再重复画戊糖环，只画碱基部分；Gln、Glu、Gly、Asp、延胡索酸、CO₂ 都画结构式，ATP/ADP、THF、NAD⁺ 等辅因子用缩写。 1."/><meta property="og:image" content="https://qinanze.github.io/notes/static/og-image.png"/><meta property="og:width" content="1200"/><meta property="og:height" content="675"/><link rel="icon" href="../../../static/icon.png"/><meta name="description" content="嘌呤与嘧啶的从头合成 相关笔记：base、糖分解、翻译 0. 一句话概括 两条路线都在胞质里搭环，但顺序相反： 嘌呤：先把 PRPP 装上，再在磷酸核糖上”逐步搭”出双环，10 步到 IMP，再分叉成 AMP / GMP。 嘧啶：先把 氨甲酰磷酸 + 天冬氨酸 做成六元环（乳清酸），最后一步才装 PRPP，6 步到 UMP，再变 CTP / dTMP。 两条路共享两个分子：PRPP（都从戊糖磷酸途径来）与 Gln（都提供氮）。全部反应式按 KEGG 反应条目核对，结构式由 RDKit 绘制。 读图约定：R = 5-磷酸核糖基（核糖-5-磷酸，C1′ 连碱基）。PRPP 之后不再重复画戊糖环，只画碱基部分；Gln、Glu、Gly、Asp、延胡索酸、CO₂ 都画结构式，ATP/ADP、THF、NAD⁺ 等辅因子用缩写。 1."/><meta name="generator" content="Quartz"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link href="../../../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://fonts.googleapis.com/css2?family=IBM Plex Mono&amp;family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;display=swap" rel="stylesheet" type="text/css" spa-preserve/><script src="../../../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch(`../../../static/contentIndex.json`).then(data => data.json())</script></head><body data-slug="原稿/生物化学/知识点/denovo"><div id="quartz-root" class="page"><div class="bg-stack" aria-hidden="true"><div class="bg-layer bg-image-light"></div><div class="bg-layer bg-image-dark"></div><div class="bg-tint"></div></div><div id="quartz-body"><div class="left sidebar"><h1 class="page-title"><a href="https://qinanze.github.io/notes/" data-router-ignore="true">🪴 Quartz 4.0</a><a href="#" class="page-back" id="page-back-btn" title="返回上一级" aria-label="返回上一级"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="20" y1="12" x2="5" y2="12"></line><polyline points="11,18 5,12 11,6"></polyline></svg></a></h1><div class="spacer mobile-only"></div><div class="search"><div id="search-icon"><p>Search</p><div></div><svg tabIndex="0" aria-labelledby="title desc" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title id="title">Search</title><desc id="desc">Search</desc><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg></div><div id="search-container"><div id="search-space"><input autocomplete="off" id="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div id="results-container"></div></div></div></div><div class="darkmode"><input class="toggle" id="darkmode-toggle" type="checkbox" tabIndex="-1"/><label id="toggle-label-light" for="darkmode-toggle" tabIndex="-1"><svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" id="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35;" xmlSpace="preserve"><title>Light mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg></label><label id="toggle-label-dark" for="darkmode-toggle" tabIndex="-1"><svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" id="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background='new 0 0 100 100'" xmlSpace="preserve"><title>Dark mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></label></div><div class="toc desktop-only"><button type="button" id="toc"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="toc-content"><ul class="overflow"><li class="depth-0"><a href="#嘌呤与嘧啶的从头合成" data-for="嘌呤与嘧啶的从头合成">嘌呤与嘧啶的从头合成</a></li><li class="depth-1"><a href="#0-一句话概括" data-for="0-一句话概括">0. 一句话概括</a></li><li class="depth-1"><a href="#1-嘌呤从头合成prpp--imp" data-for="1-嘌呤从头合成prpp--imp">1. 嘌呤从头合成：PRPP → IMP</a></li><li class="depth-2"><a href="#11-十步反应式结构--酶--辅因子" data-for="11-十步反应式结构--酶--辅因子">1.1 十步反应式（结构 + 酶 + 辅因子）</a></li><li class="depth-2"><a href="#12-逐步明细人源酶" data-for="12-逐步明细人源酶">1.2 逐步明细（人源酶）</a></li><li class="depth-2"><a href="#13-分子式核对" data-for="13-分子式核对">1.3 分子式核对</a></li><li class="depth-2"><a href="#14-环原子的来源" data-for="14-环原子的来源">1.4 环原子的来源</a></li><li class="depth-2"><a href="#15-能量账" data-for="15-能量账">1.5 能量账</a></li><li class="depth-2"><a href="#16-imp-的分叉amp-与-gmp" data-for="16-imp-的分叉amp-与-gmp">1.6 IMP 的分叉：AMP 与 GMP</a></li><li class="depth-1"><a href="#2-嘧啶从头合成gln--ump" data-for="2-嘧啶从头合成gln--ump">2. 嘧啶从头合成：Gln → UMP</a></li><li class="depth-2"><a href="#21-六步反应式结构--酶--辅因子" data-for="21-六步反应式结构--酶--辅因子">2.1 六步反应式（结构 + 酶 + 辅因子）</a></li><li class="depth-2"><a href="#22-逐步明细" data-for="22-逐步明细">2.2 逐步明细</a></li><li class="depth-2"><a href="#23-分子式核对" data-for="23-分子式核对">2.3 分子式核对</a></li><li class="depth-2"><a href="#24-环原子的来源" data-for="24-环原子的来源">2.4 环原子的来源</a></li><li class="depth-2"><a href="#25-能量账" data-for="25-能量账">2.5 能量账</a></li><li class="depth-1"><a href="#3-两条路线横向对照" data-for="3-两条路线横向对照">3. 两条路线横向对照</a></li><li class="depth-1"><a href="#4-调控" data-for="4-调控">4. 调控</a></li><li class="depth-1"><a href="#5-临床与药物" data-for="5-临床与药物">5. 临床与药物</a></li><li class="depth-2"><a href="#51-遗传病" data-for="51-遗传病">5.1 遗传病</a></li><li class="depth-2"><a href="#52-抗代谢药" data-for="52-抗代谢药">5.2 抗代谢药</a></li><li class="depth-1"><a href="#6-常见误区" data-for="6-常见误区">6. 常见误区</a></li><li class="depth-1"><a href="#7-一页速记" data-for="7-一页速记">7. 一页速记</a></li></ul></div></div><div class="molecule-wrapper desktop-only" id="molecule-wrapper" style="display:none;"><h3>结构演示</h3><svg class="zoom-btn is-hidden" id="molecule-zoom-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大结构式"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div class="molecule-head"><span class="molecule-title" id="molecule-title">结构演示</span><span class="molecule-group" id="molecule-group"></span></div><div class="molecule-view" id="molecule-view"><div class="molecule-hint" id="molecule-hint">正在加载渲染器…</div></div><div class="molecule-meta" id="molecule-meta"></div><div class="molecule-ctrl"><button class="molecule-btn" id="molecule-prev" title="上一个结构" aria-label="上一个">◀</button><span class="molecule-index" id="molecule-index">0 / 0</span><button class="molecule-btn" id="molecule-next" title="下一个结构" aria-label="下一个">▶</button><button class="molecule-btn molecule-btn-mode" id="molecule-mode" title="切换 2D / 3D">看 3D</button></div><div class="molecule-tip" id="molecule-tip"></div><div class="zoom-overlay" id="molecule-zoom-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="molecule-zoom-body"></div></div></div></div></div><div class="center"><div class="page-header"><div class="popover-hint"><h1 class="article-title">denovo</h1><p class="content-meta">Dec 26, 2026, 13 min read</p></div></div><article class="popover-hint"><h1 id="嘌呤与嘧啶的从头合成">嘌呤与嘧啶的从头合成<a aria-hidden="true" tabindex="-1" href="#嘌呤与嘧啶的从头合成" class="internal"></a></h1>
+<blockquote>
+<p>相关笔记：<a href="../../../原稿/生物化学/知识点/base" class="internal">base</a>、<a href="../../../原稿/生物化学/知识点/糖分解" class="internal">糖分解</a>、<a href="../../../细胞生物学/知识点/翻译" class="internal">翻译</a></p>
+</blockquote>
+<h2 id="0-一句话概括">0. 一句话概括<a aria-hidden="true" tabindex="-1" href="#0-一句话概括" class="internal"></a></h2>
+<p>两条路线都在<strong>胞质</strong>里搭环，但顺序相反：</p>
+<ul>
+<li><strong>嘌呤</strong>：先把 <strong>PRPP</strong> 装上，再在磷酸核糖上”逐步搭”出双环，10 步到 <strong>IMP</strong>，再分叉成 AMP / GMP。</li>
+<li><strong>嘧啶</strong>：先把 <strong>氨甲酰磷酸 + 天冬氨酸</strong> 做成六元环（乳清酸），<strong>最后一步才装 PRPP</strong>，6 步到 <strong>UMP</strong>，再变 CTP / dTMP。</li>
+</ul>
+<p>两条路共享两个分子：<strong>PRPP</strong>（都从戊糖磷酸途径来）与 <strong>Gln</strong>（都提供氮）。全部反应式按 KEGG 反应条目核对，结构式由 RDKit 绘制。</p>
+<p>读图约定：<strong>R = 5-磷酸核糖基</strong>（核糖-5-磷酸，C1′ 连碱基）。PRPP 之后不再重复画戊糖环，只画碱基部分；Gln、Glu、Gly、Asp、延胡索酸、CO₂ 都画结构式，ATP/ADP、THF、NAD⁺ 等辅因子用缩写。</p>
+<hr/>
+<h2 id="1-嘌呤从头合成prpp--imp">1. 嘌呤从头合成：PRPP → IMP<a aria-hidden="true" tabindex="-1" href="#1-嘌呤从头合成prpp--imp" class="internal"></a></h2>
+<h3 id="11-十步反应式结构--酶--辅因子">1.1 十步反应式（结构 + 酶 + 辅因子）<a aria-hidden="true" tabindex="-1" href="#11-十步反应式结构--酶--辅因子" class="internal"></a></h3>
+<p><a href="../../../原稿/生物化学/知识点/assets/purine-de-novo-scheme.png" target="_blank" class="internal"><img src="../../../原稿/生物化学/知识点/assets/purine-de-novo-scheme.png" width="auto" height="auto"/></a></p>
+<blockquote>
+<p>图注：R = 5-磷酸核糖基；① 与 ④ 的 Gln→Glu、② 的 Gly、⑦ 的 Asp、⑧ 的延胡索酸、⑥ 的 CO₂ 均以结构表示；ATP/ADP 与 10-CHO-THF 用缩写。</p>
+</blockquote>
+<h3 id="12-逐步明细人源酶">1.2 逐步明细（人源酶）<a aria-hidden="true" tabindex="-1" href="#12-逐步明细人源酶" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>步</th><th>反应</th><th>酶（人基因）</th><th>EC</th><th>辅因子/能量</th><th>释放的小分子</th></tr></thead><tbody><tr><td>①</td><td>PRPP + Gln → PRA</td><td>PPAT（GPAT）</td><td>2.4.2.14</td><td>[4Fe-4S] 簇</td><td>Glu、PPi（随即水解）</td></tr><tr><td>②</td><td>PRA + Gly + ATP → GAR</td><td>GARS（GART 的 N 端域）</td><td>6.3.4.13</td><td>ATP、Mg²⁺</td><td>ADP、Pi</td></tr><tr><td>③</td><td>GAR + 10-CHO-THF → FGAR</td><td>GART（C 端域）</td><td>2.1.2.2</td><td>10-甲酰-THF</td><td>THF</td></tr><tr><td>④</td><td>FGAR + Gln + ATP + H₂O → FGAM</td><td>PFAS（FGAMS）</td><td>6.3.5.3</td><td>ATP、[4Fe-4S] 簇</td><td>ADP、Pi、Glu</td></tr><tr><td>⑤</td><td>FGAM + ATP → AIR</td><td>AIRS（GART 的中段域）</td><td>6.3.3.1</td><td>ATP、Mg²⁺</td><td>ADP、Pi</td></tr><tr><td>⑥</td><td>AIR + CO₂ → CAIR</td><td>PAICS（AIR 羧化酶域）</td><td>4.1.1.21</td><td>CO₂（HCO₃⁻）、Mg²⁺</td><td>—</td></tr><tr><td>⑦</td><td>CAIR + Asp + ATP → SAICAR</td><td>PAICS（SAICAR 合成酶域）</td><td>6.3.2.6</td><td>ATP、Asp</td><td>ADP、Pi</td></tr><tr><td>⑧</td><td>SAICAR → AICAR + 延胡索酸</td><td>ADSL</td><td>4.3.2.2</td><td>—</td><td>延胡索酸</td></tr><tr><td>⑨</td><td>AICAR + 10-CHO-THF → FAICAR</td><td>ATIC（AICAR 转甲酰酶域）</td><td>2.1.2.3</td><td>10-甲酰-THF</td><td>THF</td></tr><tr><td>⑩</td><td>FAICAR + H₂O → IMP</td><td>ATIC（IMP 环水解酶域）</td><td>3.5.4.10</td><td>H₂O</td><td>—</td></tr></tbody></table>
+<blockquote>
+<p><strong>人源酶是”多合一”的</strong>：GART 一条肽链同时做 ②③⑤（GARS–AIRS–GART，位于 21q22.11，唐氏综合征区域）；PAICS 做 ⑥⑦；ATIC 做 ⑨⑩。细菌则常拆成独立蛋白，且部分菌用 PurT（甲酸 + ATP）替代 ③、用 PurK/PurE 经 N⁵-CAIR 完成 ⑥。<strong>人没有 N⁵-CAIR 中间体</strong>，答题时别混用。</p>
+</blockquote>
+<h3 id="13-分子式核对">1.3 分子式核对<a aria-hidden="true" tabindex="-1" href="#13-分子式核对" class="internal"></a></h3>
+<p>分子式核对：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>中间体</th><th>分子式</th><th>中间体</th><th>分子式</th></tr></thead><tbody><tr><td>PRPP</td><td>C₅H₁₃O₁₄P₃</td><td>CAIR</td><td>C₉H₁₄N₃O₉P</td></tr><tr><td>PRA</td><td>C₅H₁₂NO₇P</td><td>SAICAR</td><td>C₁₃H₁₉N₄O₁₂P</td></tr><tr><td>GAR</td><td>C₇H₁₅N₂O₈P</td><td>AICAR</td><td>C₉H₁₅N₄O₈P</td></tr><tr><td>FGAR</td><td>C₈H₁₅N₂O₉P</td><td>FAICAR</td><td>C₁₀H₁₅N₄O₉P</td></tr><tr><td>FGAM</td><td>C₈H₁₆N₃O₈P</td><td>IMP</td><td>C₁₀H₁₃N₄O₈P</td></tr><tr><td>AIR</td><td>C₈H₁₄N₃O₇P</td><td></td><td></td></tr></tbody></table>
+<p>反应式中可见的化学逻辑：</p>
+<ul>
+<li>从 PRA 到 FGAM，取代基在核糖 C1′ 上”加长”：NH₂ → NH–CO–CH₂–NH₂ → NH–CO–CH₂–NH–CHO → NH–C(=NH)–CH₂–NH–CHO。</li>
+<li>AIR 起出现咪唑环；CAIR 只是多了 4-COOH；SAICAR 把 Asp 接在这个羧基上；切掉延胡索酸即 AICAR；再甲酰化、闭环成 IMP。</li>
+</ul>
+<h3 id="14-环原子的来源">1.4 环原子的来源<a aria-hidden="true" tabindex="-1" href="#14-环原子的来源" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>原子</th><th>来源</th><th>原子</th><th>来源</th></tr></thead><tbody><tr><td>N1</td><td>Asp</td><td>C6</td><td>CO₂</td></tr><tr><td>C2</td><td>甲酸（10-CHO-THF）</td><td>N7</td><td>Gly</td></tr><tr><td>N3</td><td>Gln 酰胺氮</td><td>C8</td><td>甲酸（10-CHO-THF）</td></tr><tr><td>C4</td><td>Gly</td><td>N9</td><td>Gln 酰胺氮</td></tr><tr><td>C5</td><td>Gly</td><td></td><td></td></tr></tbody></table>
+<p>记忆：<strong>“Asp 给 N1，Gln 给 3 和 9，Gly 给 4、5、7，CO₂ 给 6，甲酸给 2 和 8。”</strong></p>
+<h3 id="15-能量账">1.5 能量账<a aria-hidden="true" tabindex="-1" href="#15-能量账" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>项目</th><th>消耗</th></tr></thead><tbody><tr><td>② GARS</td><td>1 ATP</td></tr><tr><td>④ PFAS</td><td>1 ATP</td></tr><tr><td>⑤ AIRS</td><td>1 ATP</td></tr><tr><td>⑦ SAICAR 合成酶</td><td>1 ATP</td></tr><tr><td>PRPP 合成（PRPS1/2）</td><td>1 ATP → AMP + PPi（2 个高能键）</td></tr><tr><td><strong>合计到 IMP</strong></td><td><strong>6 个 ATP 当量</strong></td></tr></tbody></table>
+<blockquote>
+<p>教材常说”嘌呤合成耗 6 ATP”，就是把这 4 个 ATP 与 PRPP 的 2 个高能键加在一起。</p>
+</blockquote>
+<h3 id="16-imp-的分叉amp-与-gmp">1.6 IMP 的分叉：AMP 与 GMP<a aria-hidden="true" tabindex="-1" href="#16-imp-的分叉amp-与-gmp" class="internal"></a></h3>
+<p><a href="../../../原稿/生物化学/知识点/assets/imp-branch-scheme.png" target="_blank" class="internal"><img src="../../../原稿/生物化学/知识点/assets/imp-branch-scheme.png" width="auto" height="auto"/></a></p>
+<blockquote>
+<p>图注：R = 5-磷酸核糖基；① 的 Asp、② 的延胡索酸、④ 的 Gln 画结构；GTP/GDP、NAD⁺、ATP 用缩写。</p>
+</blockquote>
+<ul>
+<li><strong>AMP</strong>：IMP + Asp + <strong>GTP</strong> → 腺苷酸代琥珀酸 + GDP + Pi（ADSS）；再切延胡索酸释放 AMP（ADSL，与 ⑧ 同一酶）。</li>
+<li><strong>GMP</strong>：IMP 先氧化成 XMP（IMPDH，NAD⁺ 为电子受体），再由 GMP 合成酶把 Gln 的酰胺氮接上，<strong>ATP → AMP + PPi</strong>（GMPS）。</li>
+<li>能量互补：<strong>AMP 支路用 GTP，GMP 支路用 ATP</strong>——保证两条支路互相牵制、平衡输出。</li>
+</ul>
+<hr/>
+<h2 id="2-嘧啶从头合成gln--ump">2. 嘧啶从头合成：Gln → UMP<a aria-hidden="true" tabindex="-1" href="#2-嘧啶从头合成gln--ump" class="internal"></a></h2>
+<h3 id="21-六步反应式结构--酶--辅因子">2.1 六步反应式（结构 + 酶 + 辅因子）<a aria-hidden="true" tabindex="-1" href="#21-六步反应式结构--酶--辅因子" class="internal"></a></h3>
+<p><a href="../../../原稿/生物化学/知识点/assets/pyrimidine-de-novo-scheme.png" target="_blank" class="internal"><img src="../../../原稿/生物化学/知识点/assets/pyrimidine-de-novo-scheme.png" width="auto" height="auto"/></a></p>
+<blockquote>
+<p>图注：① 的 Gln、CO₂ 与 ⑧ 的 Gln 画结构；② 的 Asp 画结构；ATP/ADP、PRPP、CoQ 用缩写。</p>
+</blockquote>
+<h3 id="22-逐步明细">2.2 逐步明细<a aria-hidden="true" tabindex="-1" href="#22-逐步明细" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>步</th><th>反应</th><th>酶（人基因）</th><th>EC</th><th>辅因子/能量</th><th>区室</th></tr></thead><tbody><tr><td>①</td><td>Gln + HCO₃⁻ + 2 ATP + H₂O → 氨甲酰磷酸 + Glu + 2 ADP + Pi</td><td>CPS II（CAD 的 CPSase 域）</td><td>6.3.5.5</td><td>2 ATP、Mg²⁺、变构 PRPP</td><td>胞质</td></tr><tr><td>②</td><td>氨甲酰磷酸 + Asp → 氨甲酰天冬氨酸 + Pi</td><td>ATC（CAD）</td><td>2.1.3.2</td><td>—</td><td>胞质</td></tr><tr><td>③</td><td>氨甲酰天冬氨酸 → 二氢乳清酸 + H₂O</td><td>DHOase（CAD）</td><td>3.5.2.3</td><td>Zn²⁺</td><td>胞质</td></tr><tr><td>④</td><td>二氢乳清酸 + Q → 乳清酸 + QH₂</td><td>DHODH</td><td>1.3.5.2</td><td>FMN、CoQ</td><td><strong>线粒体内膜外表面</strong></td></tr><tr><td>⑤</td><td>乳清酸 + PRPP → OMP + PPi</td><td>OPRT（UMPS）</td><td>2.4.2.10</td><td>PRPP、Mg²⁺</td><td>胞质</td></tr><tr><td>⑥</td><td>OMP → UMP + CO₂</td><td>OMPDC（UMPS）</td><td>4.1.1.23</td><td>—</td><td>胞质</td></tr><tr><td>⑦</td><td>UMP + ATP → UDP；UDP + ATP → UTP</td><td>UMPK、NDPK</td><td>2.7.4.14 等</td><td>2 ATP</td><td>胞质</td></tr><tr><td>⑧</td><td>UTP + Gln + ATP + H₂O → CTP + Glu + ADP + Pi</td><td>CTPS1/2</td><td>6.3.4.2</td><td>ATP、Gln、GTP 激活</td><td>胞质</td></tr><tr><td>⑨</td><td>dUMP + 5,10-CH₂-THF → dTMP + DHF</td><td>胸苷酸合成酶 TYMS</td><td>2.1.1.45</td><td>5,10-亚甲基-THF</td><td>胞质</td></tr></tbody></table>
+<blockquote>
+<p><strong>CAD 与 UMPS 都是多结构域蛋白</strong>：CAD（2p23.3）一条链做 ①②③；UMPS（3q21.2）一条链做 ⑤⑥，且 OMP 在酶内”通道化”直接传给脱羧酶，不释放到溶液中。DHODH 是唯一膜结合、也是唯一不与其他步骤同域的一步。</p>
+</blockquote>
+<h3 id="23-分子式核对">2.3 分子式核对<a aria-hidden="true" tabindex="-1" href="#23-分子式核对" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>中间体</th><th>分子式</th><th>中间体</th><th>分子式</th></tr></thead><tbody><tr><td>氨甲酰磷酸</td><td>CH₄NO₅P</td><td>OMP</td><td>C₁₀H₁₃N₂O₁₁P</td></tr><tr><td>氨甲酰天冬氨酸</td><td>C₅H₈N₂O₅</td><td>UMP</td><td>C₉H₁₃N₂O₉P</td></tr><tr><td>二氢乳清酸</td><td>C₅H₆N₂O₄</td><td>CTP</td><td>C₉H₁₆N₃O₁₄P₃</td></tr><tr><td>乳清酸</td><td>C₅H₄N₂O₄</td><td></td><td></td></tr></tbody></table>
+<h3 id="24-环原子的来源">2.4 环原子的来源<a aria-hidden="true" tabindex="-1" href="#24-环原子的来源" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>原子</th><th>来源</th></tr></thead><tbody><tr><td>N1、C4、C5、C6</td><td>Asp（整个天冬氨酸骨架）</td></tr><tr><td>C2</td><td>CO₂（HCO₃⁻）</td></tr><tr><td>N3</td><td>Gln 的酰胺氮</td></tr></tbody></table>
+<p>记忆：<strong>“嘧啶环 = 天冬氨酸 + 氨甲酰磷酸，而氨甲酰的 C 来自 CO₂、N 来自 Gln。”</strong></p>
+<h3 id="25-能量账">2.5 能量账<a aria-hidden="true" tabindex="-1" href="#25-能量账" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>项目</th><th>消耗</th></tr></thead><tbody><tr><td>① CPS II</td><td>2 ATP</td></tr><tr><td>⑤ OPRT</td><td>1 PRPP（折 2 个高能键）</td></tr><tr><td>⑦ UMP → UTP</td><td>2 ATP</td></tr><tr><td>⑧ UTP → CTP</td><td>1 ATP</td></tr><tr><td><strong>到 UMP</strong></td><td><strong>2 ATP + 1 PRPP</strong></td></tr><tr><td><strong>到 CTP</strong></td><td><strong>再加 3 ATP</strong></td></tr></tbody></table>
+<hr/>
+<h2 id="3-两条路线横向对照">3. 两条路线横向对照<a aria-hidden="true" tabindex="-1" href="#3-两条路线横向对照" class="internal"></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>维度</th><th>嘌呤</th><th>嘧啶</th></tr></thead><tbody><tr><td>PRPP 上场时机</td><td><strong>第一步</strong>（PRPP 是骨架）</td><td><strong>第五步</strong>（乳清酸已成型）</td></tr><tr><td>环的搭建</td><td>在核糖上逐步拼双环</td><td>先独立成六元环，再挂核糖</td></tr><tr><td>首个核苷酸</td><td>IMP</td><td>UMP</td></tr><tr><td>关键调控酶</td><td>PPAT</td><td>CPS II</td></tr><tr><td>反馈抑制</td><td>AMP、GMP、IMP 抑制 PPAT</td><td>UTP 抑制 CPS II；CTP 抑制 CTPS</td></tr><tr><td>反馈激活</td><td>PRPP 激活 PPAT</td><td>PRPP 激活 CPS II</td></tr><tr><td>ATP 消耗</td><td>6 个当量 / IMP</td><td>2 ATP + PRPP / UMP</td></tr><tr><td>特征辅因子</td><td>10-CHO-THF（2 次）、Gln、Gly、Asp、CO₂</td><td>Gln、Asp、CO₂、PRPP、CoQ</td></tr><tr><td>特征中间体</td><td>AIR、SAICAR、AICAR、FAICAR</td><td>乳清酸、OMP</td></tr><tr><td>区室</td><td>全部胞质</td><td>胞质 + DHODH（内膜）</td></tr><tr><td>遗传病</td><td>Lesch-Nyhan（补救）、ADSL 缺陷、ATIC 缺陷</td><td>遗传性乳清酸尿症（UMPS）</td></tr></tbody></table>
+<hr/>
+<h2 id="4-调控">4. 调控<a aria-hidden="true" tabindex="-1" href="#4-调控" class="internal"></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>酶</th><th>激活</th><th>抑制</th></tr></thead><tbody><tr><td>PRPP 合成酶（PRPS1/2）</td><td>—</td><td>ADP、AMP、GMP</td></tr><tr><td>PPAT（嘌呤限速）</td><td>PRPP</td><td>AMP、GMP、IMP</td></tr><tr><td>IMPDH</td><td>—</td><td>AMP、GMP</td></tr><tr><td>CPS II（嘧啶限速）</td><td>PRPP</td><td>UTP</td></tr><tr><td>CTP 合成酶</td><td>GTP</td><td>CTP</td></tr></tbody></table>
+<ul>
+<li><strong>PRPP 是两个途径的共同”油门”</strong>：PRPP 升高 → 嘌呤、嘧啶同时加速。</li>
+<li><strong>嘌呤与嘧啶互相平衡</strong>：嘌呤过量时 IMP/GMP 抑制 PPAT，同时 GTP 激活 CTPS 促嘧啶；嘧啶过量时 UTP 抑制 CPS II。</li>
+<li>增殖细胞中 CAD 受生长因子信号（MAPK/ERK、mTORC1–S6K1）磷酸化激活，嘧啶通量上调——这是抗代谢药的治疗窗口。</li>
+</ul>
+<hr/>
+<h2 id="5-临床与药物">5. 临床与药物<a aria-hidden="true" tabindex="-1" href="#5-临床与药物" class="internal"></a></h2>
+<h3 id="51-遗传病">5.1 遗传病<a aria-hidden="true" tabindex="-1" href="#51-遗传病" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>疾病</th><th>缺陷</th><th>表现</th></tr></thead><tbody><tr><td>Lesch-Nyhan 综合征</td><td>HGPRT（补救途径）</td><td>尿酸↑、自伤、舞蹈症；PRPP 堆积→从头合成加速</td></tr><tr><td>PRPS1 超级活性</td><td>PRPP 合成酶</td><td>高尿酸血症、痛风、耳聋</td></tr><tr><td>APRT 缺陷</td><td>腺嘌呤磷酸核糖转移酶</td><td>2,8-二羟基腺嘌呤结石</td></tr><tr><td>ADA 缺陷</td><td>腺苷脱氨酶</td><td>脱氧腺苷/dATP 堆积 → SCID</td></tr><tr><td>PNP 缺陷</td><td>嘌呤核苷磷酸化酶</td><td>脱氧鸟苷/dGTP 堆积 → 联合免疫缺陷</td></tr><tr><td>ADSL 缺陷</td><td>腺苷酸代琥珀酸裂解酶</td><td>SAICAR、S-Ado 堆积 → 癫痫、智力障碍</td></tr><tr><td>ATIC 缺陷</td><td>AICAR 转甲酰酶/IMP 环水解酶</td><td>AICA-ribosiduria，ZMP 堆积</td></tr><tr><td>遗传性乳清酸尿症 I 型</td><td>UMPS</td><td>乳清酸↑、巨幼细胞贫血、生长迟缓；<strong>无高氨</strong></td></tr><tr><td>乳清酸尿症 II 型</td><td>OMPDC 单独缺陷</td><td>类似但较轻</td></tr></tbody></table>
+<blockquote>
+<p><strong>鉴别要点</strong>：乳清酸升高 + 血氨正常 → UMPS 缺陷；乳清酸升高 + 血氨升高 → 尿素循环障碍（OTC 缺陷）。前者用尿苷治疗，后者限制蛋白 + 氮清除剂。</p>
+</blockquote>
+<h3 id="52-抗代谢药">5.2 抗代谢药<a aria-hidden="true" tabindex="-1" href="#52-抗代谢药" class="internal"></a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>药物</th><th>靶点</th><th>机制</th></tr></thead><tbody><tr><td>甲氨蝶呤 MTX</td><td>DHFR</td><td>THF 耗竭 → ③⑨ 转甲酰反应与 TS 受阻；多聚谷氨酸形式还直接抑制 GART/ATIC</td></tr><tr><td>5-氟尿嘧啶 5-FU</td><td>胸苷酸合成酶</td><td>FdUMP 形成三元复合体，阻断 dTMP</td></tr><tr><td>6-巯基嘌呤 6-MP</td><td>HGPRT 活化</td><td>生成 thio-IMP，抑制 IMPDH 与 PPAT，并掺入核酸</td></tr><tr><td>霉酚酸酯 MMF</td><td>IMPDH</td><td>选择性抑制淋巴细胞嘌呤合成</td></tr><tr><td>来氟米特 / 特立氟胺</td><td>DHODH</td><td>阻断嘧啶合成，抑制增殖</td></tr><tr><td>布喹那 brequinar</td><td>DHODH</td><td>同上（研究/试验）</td></tr><tr><td>阿糖胞苷 Ara-C</td><td>DNA 聚合酶</td><td>掺入 DNA 终止延伸</td></tr><tr><td>5-氮杂胞苷</td><td>DNMT</td><td>表观遗传药物，需先磷酸化为核苷酸</td></tr></tbody></table>
+<p>【易错】别嘌醇抑制黄嘌呤氧化酶，会减少 6-MP 清除 → 合用需减量；MTX 救援用亚叶酸钙（5-甲酰-THF）绕过 DHFR。</p>
+<hr/>
+<h2 id="6-常见误区">6. 常见误区<a aria-hidden="true" tabindex="-1" href="#6-常见误区" class="internal"></a></h2>
+<ol>
+<li><strong>“嘌呤先成环再加 PRPP”</strong>：错，PRPP 第一步就上，环是在磷酸核糖上长出来的。</li>
+<li><strong>“嘧啶合成不需要 PRPP”</strong>：错，第五步 OPRT 必须用 PRPP。</li>
+<li><strong>“嘌呤环的 N 全来自 Gln”</strong>：只有 N3、N9 来自 Gln；N1 来自 Asp，N7 来自 Gly。</li>
+<li><strong>“CO₂ 只参与嘧啶”</strong>：嘌呤 C6 也来自 CO₂。</li>
+<li><strong>“人嘌呤合成有 N⁵-CAIR”</strong>：那是细菌 PurK 的路线；人 PAICS 直接羧化 AIR。</li>
+<li><strong>“嘌呤合成耗 6 个 ATP 是精确数”</strong>：是当量，含 PRPP 合成的 2 个高能键。</li>
+<li><strong>“GMP 合成不耗 ATP”</strong>：GMPS 消耗 ATP → AMP + PPi，等价 2 个高能键。</li>
+<li><strong>“DHODH 在胞质”</strong>：在线粒体内膜外表面，用 CoQ 作电子受体。</li>
+<li><strong>“CTP 由 CMP 磷酸化而来”</strong>：CTP 由 <strong>UTP 氨基化</strong>生成（CTPS）。</li>
+<li><strong>“四氢叶酸与嘌呤合成无关”</strong>：③⑨ 两步甲酰化都要 10-CHO-THF，这是 MTX 的靶点。</li>
+<li><strong>“乳清酸尿症一定高氨”</strong>：UMPS 缺陷血氨正常，高氨提示尿素循环障碍。</li>
+<li><strong>“从头合成是唯一来源”</strong>：脑、骨髓等高度依赖补救途径（HGPRT、APRT、TK）。</li>
+</ol>
+<hr/>
+<h2 id="7-一页速记">7. 一页速记<a aria-hidden="true" tabindex="-1" href="#7-一页速记" class="internal"></a></h2>
+<ul>
+<li><strong>嘌呤</strong>：PRPP → PRA → GAR → FGAR → FGAM → AIR → CAIR → SAICAR → AICAR → FAICAR → IMP；限速酶 PPAT；耗 6 ATP 当量。</li>
+<li><strong>环原子</strong>：N1←Asp，C2/C8←甲酸，N3/N9←Gln，C4/C5/N7←Gly，C6←CO₂。</li>
+<li><strong>分叉</strong>：IMP + Asp + GTP → AMP；IMP → XMP → GMP（Gln + ATP）。</li>
+<li><strong>嘧啶</strong>：Gln + CO₂ + 2 ATP → 氨甲酰磷酸 → 氨甲酰天冬氨酸 → 二氢乳清酸 → 乳清酸 → OMP → UMP；限速酶 CPS II。</li>
+<li><strong>环原子</strong>：N1/C4/C5/C6←Asp，C2←CO₂，N3←Gln。</li>
+<li><strong>后续</strong>：UMP → UTP → CTP（CTPS，Gln + ATP）；dUMP → dTMP（TS，THF）。</li>
+<li><strong>调控</strong>：PRPP 激活两条路；AMP/GMP 抑制 PPAT；UTP 抑制 CPS II；CTP 抑制 CTPS。</li>
+<li><strong>临床</strong>：Lesch-Nyhan、ADA-SCID、乳清酸尿症、MTX/5-FU/6-MP/MMF/来氟米特。</li>
+</ul></article></div><div class="right sidebar"><div class="graph"><h3>双向链接图谱</h3><svg class="zoom-btn" id="global-graph-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大图谱"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div class="graph-outer"><div id="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.7,&quot;repelForce&quot;:0.7,&quot;centerForce&quot;:0.4,&quot;linkDistance&quot;:18,&quot;fontSize&quot;:0.5,&quot;opacityScale&quot;:1.5}"></div></div><div class="zoom-overlay" id="global-graph-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:1,&quot;repelForce&quot;:0.7,&quot;centerForce&quot;:0.35,&quot;linkDistance&quot;:45,&quot;fontSize&quot;:0.7,&quot;opacityScale&quot;:1.5}"></div></div></div></div><div class="markmap-wrapper"><h3>思维导图</h3><svg class="zoom-btn" id="markmap-zoom-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大思维导图"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div id="markmap-container" class="markmap-container"></div><div class="zoom-overlay" id="markmap-zoom-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="markmap-zoom-body"></div></div></div></div></div></div><footer><hr/><p>Powered by GLM-5.2, Kimi 2.6 and Seed 2.1</p><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.0.8</a>, © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer><div class="timer-float"><div class="timer-ball">25:00</div><div class="timer-panel"><div class="timer-header"><span class="timer-title">⏱️ 计时器</span><button class="timer-close">×</button></div><div class="timer-progress"><div class="timer-progress-bar"></div></div><div class="timer-display"><div class="timer-time">25:00</div><div class="timer-mode">专注模式</div></div><div class="timer-modes"><button class="timer-mode-btn active" data-mode="pomodoro">专注</button><button class="timer-mode-btn" data-mode="shortBreak">短休息</button><button class="timer-mode-btn" data-mode="longBreak">长休息</button><button class="timer-mode-btn" data-mode="custom">自定义</button></div><div class="timer-custom"><label>自定义时长（分钟）</label><input type="number" value="25" min="1" max="120"/></div><div class="timer-controls"><button class="timer-btn start">开始</button><button class="timer-btn reset">重置</button></div></div></div><div class="todo-float" data-spa-preserve="true" id="todo-component"><div class="todo-ball">待办</div><div class="todo-panel"><div class="todo-header"><span class="todo-title">待办事项</span><button class="todo-close">×</button></div><div class="todo-input-container"><input type="text" class="todo-input" placeholder="添加待办..."/><button class="todo-add-btn">添加</button></div><div class="todo-list"></div></div></div></div></body><script type="application/javascript">// quartz/components/scripts/quartz/components/scripts/callout.inline.ts
+function toggleCallout() {
+  const outerBlock = this.parentElement;
+  outerBlock.classList.toggle(`is-collapsed`);
+  const collapsed = outerBlock.classList.contains(`is-collapsed`);
+  const height = collapsed ? this.scrollHeight : outerBlock.scrollHeight;
+  outerBlock.style.maxHeight = height + `px`;
+  let current = outerBlock;
+  let parent = outerBlock.parentElement;
+  while (parent) {
+    if (!parent.classList.contains(`callout`)) {
+      return;
+    }
+    const collapsed2 = parent.classList.contains(`is-collapsed`);
+    const height2 = collapsed2 ? parent.scrollHeight : parent.scrollHeight + current.scrollHeight;
+    parent.style.maxHeight = height2 + `px`;
+    current = parent;
+    parent = parent.parentElement;
+  }
+}
+function setupCallout() {
+  const collapsible = document.getElementsByClassName(
+    `callout is-collapsible`
+  );
+  for (const div of collapsible) {
+    const title = div.firstElementChild;
+    if (title) {
+      title.removeEventListener(`click`, toggleCallout);
+      title.addEventListener(`click`, toggleCallout);
+      const collapsed = div.classList.contains(`is-collapsed`);
+      const height = collapsed ? title.scrollHeight : div.scrollHeight;
+      div.style.maxHeight = height + `px`;
+    }
+  }
+}
+document.addEventListener(`nav`, setupCallout);
+window.addEventListener(`resize`, setupCallout);
+</script><script type="module">
+// ===== 科学示意图渲染（Mermaid + SMILES）=====
+// 由 quartz/plugins/transformers/scienceDiagrams.ts 注入。
+// 约定：渲染失败时**不要**动原始文本，用户至少还能读到内容。
+
+const DIAGRAM_MERMAID_URLS = [
+  'https://cdn.jsdelivr.net/npm/mermaid@11.12.0/dist/mermaid.esm.min.mjs',
+  'https://unpkg.com/mermaid@11.12.0/dist/mermaid.esm.min.mjs',
+  'https://esm.sh/mermaid@11.12.0',
+]
+
+const DIAGRAM_SMILES_URLS = [
+  'https://cdn.jsdelivr.net/npm/smiles-drawer@2.1.7/dist/smiles-drawer.min.js',
+  'https://unpkg.com/smiles-drawer@2.1.7/dist/smiles-drawer.min.js',
+]
+
+function diagramIsDark() {
+  return document.documentElement.getAttribute('saved-theme') === 'dark'
+}
+
+function diagramTheme() {
+  return diagramIsDark() ? 'dark' : 'light'
+}
+
+// ---------- Mermaid ----------
+
+let mermaidPromise = null
+let mermaidInitedTheme = null
+
+function loadMermaid() {
+  if (mermaidPromise) return mermaidPromise
+  mermaidPromise = (async () => {
+    for (const url of DIAGRAM_MERMAID_URLS) {
+      try {
+        const mod = await import(url)
+        return mod.default ?? mod
+      } catch (err) {
+        console.warn('[mermaid] CDN 失败，换下一个源：', url, err)
+      }
+    }
+    console.warn('[mermaid] 所有 CDN 都没加载成功')
+    return null
+  })()
+  return mermaidPromise
+}
+
+async function renderMermaid() {
+  const nodes = Array.from(document.querySelectorAll('code.mermaid'))
+  if (nodes.length === 0) return
+
+  const mermaid = await loadMermaid()
+  if (!mermaid) {
+    nodes.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramTheme()
+  if (mermaidInitedTheme !== theme) {
+    const dark = theme === 'dark'
+    // 透明底 + 透明节点：不画白框，切换主题时不会出现“白底白字”。
+    // 文字/连线的颜色按当前主题给，主题切换时由下面的 MutationObserver 重渲染。
+    mermaid.initialize({
+      startOnLoad: false,
+      securityLevel: 'loose',
+      theme: 'base',
+      themeVariables: {
+        darkMode: dark,
+        background: 'transparent',
+        primaryColor: 'transparent',
+        mainBkg: 'transparent',
+        secondaryColor: 'transparent',
+        tertiaryColor: 'transparent',
+        primaryTextColor: dark ? '#f8fafc' : '#0f172a',
+        textColor: dark ? '#f8fafc' : '#0f172a',
+        primaryBorderColor: dark ? '#cbd5e1' : '#334155',
+        nodeBorder: dark ? '#cbd5e1' : '#334155',
+        lineColor: dark ? '#cbd5e1' : '#334155',
+        clusterBkg: 'transparent',
+        clusterBorder: dark ? '#64748b' : '#cbd5e1',
+        edgeLabelBackground: 'transparent',
+        fontSize: '16px',
+      },
+      fontFamily: 'var(--bodyFont)',
+    })
+    mermaidInitedTheme = theme
+  }
+
+  for (const el of nodes) {
+    // 首次渲染从文本里取源码；之后（换主题）从 dataset 取，
+    // 因为渲染完 innerHTML 已经被换成 SVG 了。
+    const src = el.dataset.diagramSrc || el.textContent || ''
+    el.dataset.diagramSrc = src
+    if (el.dataset.renderedTheme === theme) {
+      if (el.querySelector('svg')) continue
+    }
+
+    try {
+      const id = 'mmd-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+      const result = await mermaid.render(id, src)
+      el.innerHTML = result.svg
+      el.dataset.renderedTheme = theme
+      el.classList.remove('diagram-failed')
+      normalizeMermaid(el.querySelector('svg'))
+    } catch (err) {
+      console.warn('[mermaid] 渲染失败，保留源码：', err)
+      el.textContent = src
+      el.dataset.renderedTheme = ''
+      el.classList.add('diagram-failed')
+    }
+  }
+}
+
+// ---------- SMILES（Obsidian Chem 语法）----------
+
+let smilesPromise = null
+
+function loadScriptOnce(url) {
+  return new Promise((resolve) => {
+    const s = document.createElement('script')
+    s.src = url
+    s.async = true
+    s.onload = () => resolve(true)
+    s.onerror = () => resolve(false)
+    document.head.appendChild(s)
+  })
+}
+
+function loadSmilesDrawer() {
+  if (window.SmilesDrawer) {
+    if (window.SmilesDrawer.Drawer) return Promise.resolve(window.SmilesDrawer)
+  }
+  if (smilesPromise) return smilesPromise
+  smilesPromise = (async () => {
+    for (const url of DIAGRAM_SMILES_URLS) {
+      const ok = await loadScriptOnce(url)
+      if (ok) {
+        if (window.SmilesDrawer) {
+          if (window.SmilesDrawer.Drawer) return window.SmilesDrawer
+        }
+      }
+    }
+    console.warn('[smiles] SmilesDrawer 加载失败')
+    return null
+  })()
+  return smilesPromise
+}
+
+function drawSmilesLine(SD, line, host, theme, width, height, onError) {
+  SD.parse(
+    line,
+    (tree) => {
+      try {
+        // ⚠️ 2.1.7 的 UMD 包有 bug：Drawer.drawCanvas 内部引用不存在的 this.svgDrawer，
+        // 走 canvas 必炸（drawCanvas is not a function / 读 undefined 的 draw）。
+        // 能用的是 SvgDrawer.draw(tree, svg, theme, null, false) —— 注意第 4 个参数
+        // 必须是 null（weights），传 false 会让内部的 svgWrapper 不初始化。
+        // 直接画成 SVG 也更清晰：矢量图，缩放不糊，还能继承主题配色。
+        const drawer = new SD.SvgDrawer({
+          width: width,
+          height: height,
+          bondThickness: 1.1,
+          padding: 12,
+          terminalCarbons: true,
+        })
+        const NS = 'http://www.w3.org/2000/svg'
+        const svg = document.createElementNS(NS, 'svg')
+        svg.setAttribute('xmlns', NS)
+        svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height)
+        svg.setAttribute('width', '100%')
+        svg.setAttribute('height', String(height))
+        drawer.draw(tree, svg, theme, null, false)
+        svg.style.maxWidth = '100%'
+        svg.style.height = 'auto'
+        host.appendChild(svg)
+      } catch (err) {
+        onError(err)
+      }
+    },
+    onError,
+  )
+}
+
+async function renderSmiles() {
+  const blocks = Array.from(document.querySelectorAll('code.smiles-diagram'))
+  if (blocks.length === 0) return
+
+  const SD = await loadSmilesDrawer()
+  if (!SD) {
+    blocks.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramIsDark() ? 'dark' : 'light'
+
+  for (const code of blocks) {
+    const pre = code.parentElement
+    if (!pre) continue
+
+    const src = code.dataset.diagramSrc || code.textContent || ''
+    code.dataset.diagramSrc = src
+    const lines = src
+      .split('\n')
+      .map((s) => s.trim())
+      .filter((s) => !(!s.length || s.startsWith('#')))
+
+    let wrap = pre.nextElementSibling
+    if (!wrap) {
+      wrap = document.createElement('div')
+      wrap.className = 'smiles-diagram-wrap'
+      pre.after(wrap)
+      pre.hidden = true
+    }
+    if (!wrap.classList.contains('smiles-diagram-wrap')) {
+      wrap = document.createElement('div')
+      wrap.className = 'smiles-diagram-wrap'
+      pre.after(wrap)
+      pre.hidden = true
+    }
+    wrap.innerHTML = ''
+
+    lines.forEach((line) => {
+      const fig = document.createElement('figure')
+      fig.className = 'smiles-item'
+      fig.title = line
+      wrap.appendChild(fig)
+      drawSmilesLine(SD, line, fig, theme, 240, 240, (err) => {
+        console.warn('[smiles] 解析失败：', line, err)
+        fig.classList.add('diagram-failed')
+        fig.textContent = line
+      })
+    })
+  }
+}
+
+// ---------- 行内 $smiles=...（Obsidian Chem 的行内语法）----------
+
+const INLINE_SMILES_RE = /\$smiles=([^\s,;，。；、]+)/g
+
+function expandInlineSmiles() {
+  const host = document.querySelector('.markdown-preview-view') || document.body
+  if (!host) return
+
+  const walker = document.createTreeWalker(host, NodeFilter.SHOW_TEXT, null)
+  const nodes = []
+  while (walker.nextNode()) {
+    const node = walker.currentNode
+    const text = node.nodeValue
+    if (!text) continue
+    if (text.indexOf('$smiles=') === -1) continue
+    const parent = node.parentElement
+    if (!parent) continue
+    if (parent.closest('pre, code, .katex, script, style')) continue
+    nodes.push(node)
+  }
+
+  nodes.forEach((node) => {
+    const text = node.nodeValue || ''
+    const frag = document.createDocumentFragment()
+    let last = 0
+    text.replace(INLINE_SMILES_RE, (match, smiles, index) => {
+      if (index > last) frag.appendChild(document.createTextNode(text.slice(last, index)))
+      const span = document.createElement('span')
+      span.className = 'smiles-inline'
+      span.dataset.smiles = smiles
+      span.title = smiles
+      frag.appendChild(span)
+      last = index + match.length
+      return match
+    })
+    if (last === 0) return
+    if (last !== text.length) frag.appendChild(document.createTextNode(text.slice(last)))
+    if (node.parentNode) node.parentNode.replaceChild(frag, node)
+  })
+}
+
+async function renderInlineSmiles() {
+  const spans = Array.from(document.querySelectorAll('span.smiles-inline'))
+  if (spans.length === 0) return
+
+  const SD = await loadSmilesDrawer()
+  if (!SD) {
+    spans.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramIsDark() ? 'dark' : 'light'
+  for (const span of spans) {
+    if (span.dataset.renderedTheme === theme) {
+      if (span.querySelector('svg')) continue
+    }
+    const smiles = span.dataset.smiles || ''
+    if (!smiles) continue
+
+    span.innerHTML = ''
+    drawSmilesLine(SD, smiles, span, theme, 110, 110, (err) => {
+      console.warn('[smiles] 行内解析失败：', smiles, err)
+      span.classList.add('diagram-failed')
+      span.textContent = smiles
+    })
+    span.dataset.renderedTheme = theme
+  }
+}
+
+// ---------- 入口与主题联动 ----------
+
+function renderAllDiagrams() {
+  expandInlineSmiles()
+  wrapInlineSvgs()
+  normalizeSvgCards()
+  renderMermaid().catch((err) => console.warn('[diagrams] mermaid 渲染异常', err))
+  renderSmiles().catch((err) => console.warn('[diagrams] smiles 渲染异常', err))
+  renderInlineSmiles().catch((err) => console.warn('[diagrams] 行内 smiles 渲染异常', err))
+}
+
+// ---------- 统一处理正文里的内联 SVG（用户手写 / ASCII 改造产生的）----------
+// ![[x.svg]] 由 localSvg.ts 在构建期内联并包好 .svg-figure；
+// 这里负责 md 里直接写的 svg：套白卡片、强制深色墨水，
+// 否则暗色模式下 currentColor 变白、压在图里的浅色块上会看不见。
+
+function colorLum(value) {
+  if (!value) return null
+  // 注意：这段脚本整体写在模板字符串里，正则里的 ( 和 ) 会被吃掉，
+  // 所以不要用带括号的正则，直接抽数字。
+  const nums = String(value).replace(/[^0-9.,]/g, '')
+  if (!nums) return null
+  const parts = nums.split(',').map((v) => parseFloat(v))
+  if (!parts.length) return null
+  if (parts.length > 3) {
+    if (parts[3] === 0) return null
+  }
+  const r = parts[0] || 0
+  const g = parts[1] || 0
+  const b = parts[2] || 0
+  return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255
+}
+
+// 一张 SVG 卡片的对比度修复：
+// 1) 整张图自带深色底 → 卡片换深底、文字转浅色；
+// 2) 否则一律白底：把浅色文字（白/浅灰）改成深墨，把浅色描边改成深灰，
+//    这样不会出现“白底白字/浅灰字看不清/整张图像空的”。
+function normalizeSvgCard(svg, card) {
+  if (!svg) return
+  if (svg.dataset.contrastFixed === '1') return
+  svg.dataset.contrastFixed = '1'
+
+  let vb = null
+  if (svg.viewBox) vb = svg.viewBox.baseVal
+  let vw = 0
+  let vh = 0
+  if (vb) {
+    if (vb.width) vw = vb.width
+    if (vb.height) vh = vb.height
+  }
+
+  let darkBg = false
+  const rects = Array.from(svg.querySelectorAll('rect'))
+  for (const rect of rects) {
+    const w = parseFloat(rect.getAttribute('width') || '0')
+    const h = parseFloat(rect.getAttribute('height') || '0')
+    if (!vw || !vh) continue
+    if (vw * 0.85 > w) continue
+    if (vh * 0.85 > h) continue
+    const lum = colorLum(getComputedStyle(rect).fill)
+    if (lum !== null) {
+      if (0.45 > lum) darkBg = true
+    }
+  }
+
+  const ink = darkBg ? '#f8fafc' : '#1f2937'
+  const line = darkBg ? '#cbd5e1' : '#334155'
+  card.classList.toggle('is-dark', darkBg)
+
+  for (const text of Array.from(svg.querySelectorAll('text, tspan'))) {
+    const lum = colorLum(getComputedStyle(text).fill)
+    if (lum === null) continue
+    if (darkBg) {
+      if (0.55 > lum) text.style.fill = ink
+    } else {
+      if (lum > 0.55) text.style.fill = ink
+      if (text.style.stroke) {
+        const sl = colorLum(getComputedStyle(text).stroke)
+        if (sl !== null) {
+          if (sl > 0.8) text.style.stroke = 'none'
+        }
+      }
+    }
+  }
+
+  for (const shape of Array.from(svg.querySelectorAll('line, path, polyline, polygon, circle, ellipse, rect'))) {
+    const stroke = getComputedStyle(shape).stroke
+    const lum = colorLum(stroke)
+    if (lum !== null) {
+      if (lum > 0.85) shape.style.stroke = line
+    }
+    if (darkBg) continue
+    const fill = colorLum(getComputedStyle(shape).fill)
+    if (fill === null) continue
+    if (fill > 0.96) {
+      // 纯白填充在白卡上等于隐形：箭头、方框、分隔条都可能这样。
+      // 背景大矩形除外（它就是画布本身）。
+      const rect = shape.getBoundingClientRect()
+      const cardRect = card.getBoundingClientRect()
+      if (rect.width > cardRect.width * 0.92) continue
+      if (rect.height > cardRect.height * 0.92) continue
+      shape.style.fill = '#e5e7eb'
+    }
+  }
+}
+
+function normalizeSvgCards() {
+  const nodes = document.querySelectorAll('figure.svg-figure svg, span.svg-card svg')
+  for (const svg of Array.from(nodes)) {
+    const card = svg.closest('figure.svg-figure') || svg.closest('span.svg-card')
+    if (card) normalizeSvgCard(svg, card)
+  }
+}
+
+// Mermaid 也统一：节点填充全部透明（保留描边区分分组），
+// 文字按主题上色；高度超过 78vh 的图缩到可读尺寸（点击仍可放大）。
+function normalizeMermaid(svg) {
+  if (!svg) return
+  const dark = diagramIsDark()
+  const ink = dark ? '#f8fafc' : '#0f172a'
+  const line = dark ? '#cbd5e1' : '#334155'
+  const shapes = svg.querySelectorAll('.node rect, .node polygon, .node circle, .node ellipse, .node path')
+  for (const el of Array.from(shapes)) {
+    el.style.setProperty('fill', 'transparent', 'important')
+    if (el.style.stroke) el.style.setProperty('stroke', line, 'important')
+  }
+  for (const el of Array.from(svg.querySelectorAll('.nodeLabel, .edgeLabel, .label, text'))) {
+    // classDef 的 color 写在 mermaid 注入的 style 标签里，必须 !important 才盖得住
+    el.style.setProperty('fill', ink, 'important')
+    el.style.setProperty('color', ink, 'important')
+  }
+  // 尺寸策略（不放大、不过度缩小）：
+  // - 小图保持原始尺寸，不再被拉伸到满行（否则字会突然变巨大）；
+  // - 超宽图缩到容器宽度，但最多缩到 0.7 倍（约 11px 正文），再宽就横向滚动；
+  // - 超高由 CSS 的 max-height + overflow 处理。
+  // 注意：这段脚本在模板字符串里，不能出现 &amp;&amp; 和小于号。
+  let vb = null
+  if (svg.viewBox) vb = svg.viewBox.baseVal
+  const host = svg.parentElement
+  if (vb) {
+    if (vb.width > 0) {
+      if (host) {
+        const avail = host.clientWidth || Math.min(750, window.innerWidth * 0.7)
+        let target = vb.width
+        if (target > avail) {
+          const minW = vb.width * 0.7
+          target = avail > minW ? avail : minW
+        }
+        svg.style.setProperty('width', Math.round(target) + 'px', 'important')
+        svg.style.setProperty('max-width', 'none', 'important')
+        svg.style.setProperty('height', 'auto', 'important')
+      }
+    }
+  }
+}
+
+function wrapInlineSvgs() {
+  const article = document.querySelector('article') || document.body
+  if (!article) return
+  const svgs = Array.from(article.querySelectorAll('svg'))
+  for (const svg of svgs) {
+    if (svg.closest('code.mermaid')) continue
+    if (svg.closest('.svg-figure')) continue
+    if (svg.closest('span.svg-card')) continue
+    if (svg.closest('.callout')) continue
+    if (svg.closest('.graph')) continue
+    if (svg.closest('.markmap-wrapper')) continue
+    if (svg.closest('.molecule-wrapper')) continue
+    // KaTeX 会插一个 width=&quot;400em&quot;、height≈0 的 SVG 撑高排版，别包成图卡片。
+    if (svg.closest('.katex')) continue
+    if (svg.closest('.katex-display')) continue
+    if (svg.getAttribute('width') === '400em') continue
+    if (svg.closest('a')) continue
+    if (svg.closest('button')) continue
+    const card = document.createElement('span')
+    card.className = 'svg-card'
+    svg.parentNode.insertBefore(card, svg)
+    card.appendChild(svg)
+    svg.classList.add('inlined-svg')
+  }
+}
+
+// ---------- 点击放大（Mermaid + 内联 SVG 共用）----------
+
+let diagramZoomEl = null
+
+function diagramZoomOverlay() {
+  if (diagramZoomEl) return diagramZoomEl
+  const overlay = document.createElement('div')
+  overlay.className = 'diagram-zoom-overlay'
+  const body = document.createElement('div')
+  body.className = 'diagram-zoom-body'
+  const close = document.createElement('button')
+  close.className = 'diagram-zoom-close'
+  close.setAttribute('aria-label', '关闭')
+  close.textContent = '×'
+  overlay.appendChild(body)
+  overlay.appendChild(close)
+  document.body.appendChild(overlay)
+  diagramZoomEl = overlay
+
+  const hide = () => {
+    overlay.classList.remove('is-open')
+    body.innerHTML = ''
+    document.body.classList.remove('diagram-zoom-lock')
+  }
+  overlay.addEventListener('click', (event) => {
+    if (event.target === overlay) hide()
+  })
+  close.addEventListener('click', hide)
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') hide()
+  })
+  return overlay
+}
+
+function openDiagramZoom(svg) {
+  const overlay = diagramZoomOverlay()
+  const body = overlay.querySelector('.diagram-zoom-body')
+  if (!body) return
+  body.innerHTML = ''
+  const clone = svg.cloneNode(true)
+  clone.removeAttribute('width')
+  clone.removeAttribute('height')
+  clone.style.width = '100%'
+  // 高图在浮层里也保持原始纵横比，超出部分滚动查看，不压扁。
+  clone.style.height = 'auto'
+  clone.style.maxWidth = '100%'
+  clone.style.maxHeight = 'none'
+  body.appendChild(clone)
+  overlay.classList.add('is-open')
+  document.body.classList.add('diagram-zoom-lock')
+}
+
+document.addEventListener('click', (event) => {
+  const target = event.target
+  if (!target) return
+  if (!target.closest) return
+  const svg = target.closest('code.mermaid svg, figure.svg-figure svg, span.svg-card svg')
+  if (!svg) return
+  openDiagramZoom(svg)
+})
+
+document.addEventListener('nav', renderAllDiagrams)
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', renderAllDiagrams)
+} else {
+  renderAllDiagrams()
+}
+
+// 站点主题切换只改 html 上的 saved-theme 属性，没有自定义事件，
+// 只能盯着这个属性（MEMORY.md 里记过这条）。
+let diagramThemeTimer = undefined
+new MutationObserver(() => {
+  if (diagramThemeTimer) clearTimeout(diagramThemeTimer)
+  diagramThemeTimer = setTimeout(renderAllDiagrams, 200)
+}).observe(document.documentElement, { attributes: true, attributeFilter: ['saved-theme'] })
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../../../postscript.js" type="module"></script></html>

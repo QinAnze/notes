@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html><head><title>穿梭</title><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta property="og:title" content="穿梭"/><meta property="og:description" content="苹果酸、异柠檬酸、α-磷酸甘油：三种穿梭 相关笔记：电子传递链、细胞色素,铁硫蛋白,泛醌,维生素组成的辅酶、基本类型 0. 一句话概括 线粒体内膜不通透，NADH、NADPH、乙酰-CoA、草酰乙酸都不能自由通过。细胞于是用三套穿梭系统”绕道”搬运： 苹果酸-天冬氨酸穿梭：把胞质 NADH 原样送进基质，电子从复合体 I 进入，每个 NADH 约 2."/><meta property="og:image" content="https://qinanze.github.io/notes/static/og-image.png"/><meta property="og:width" content="1200"/><meta property="og:height" content="675"/><link rel="icon" href="../../../static/icon.png"/><meta name="description" content="苹果酸、异柠檬酸、α-磷酸甘油：三种穿梭 相关笔记：电子传递链、细胞色素,铁硫蛋白,泛醌,维生素组成的辅酶、基本类型 0. 一句话概括 线粒体内膜不通透，NADH、NADPH、乙酰-CoA、草酰乙酸都不能自由通过。细胞于是用三套穿梭系统”绕道”搬运： 苹果酸-天冬氨酸穿梭：把胞质 NADH 原样送进基质，电子从复合体 I 进入，每个 NADH 约 2."/><meta name="generator" content="Quartz"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link href="../../../index.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><link href="https://fonts.googleapis.com/css2?family=IBM Plex Mono&amp;family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;display=swap" rel="stylesheet" type="text/css" spa-preserve/><script src="../../../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch(`../../../static/contentIndex.json`).then(data => data.json())</script></head><body data-slug="原稿/生物化学/知识点/穿梭"><div id="quartz-root" class="page"><div class="bg-stack" aria-hidden="true"><div class="bg-layer bg-image-light"></div><div class="bg-layer bg-image-dark"></div><div class="bg-tint"></div></div><div id="quartz-body"><div class="left sidebar"><h1 class="page-title"><a href="https://qinanze.github.io/notes/" data-router-ignore="true">🪴 Quartz 4.0</a><a href="#" class="page-back" id="page-back-btn" title="返回上一级" aria-label="返回上一级"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="20" y1="12" x2="5" y2="12"></line><polyline points="11,18 5,12 11,6"></polyline></svg></a></h1><div class="spacer mobile-only"></div><div class="search"><div id="search-icon"><p>Search</p><div></div><svg tabIndex="0" aria-labelledby="title desc" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title id="title">Search</title><desc id="desc">Search</desc><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg></div><div id="search-container"><div id="search-space"><input autocomplete="off" id="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div id="results-container"></div></div></div></div><div class="darkmode"><input class="toggle" id="darkmode-toggle" type="checkbox" tabIndex="-1"/><label id="toggle-label-light" for="darkmode-toggle" tabIndex="-1"><svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" id="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35;" xmlSpace="preserve"><title>Light mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg></label><label id="toggle-label-dark" for="darkmode-toggle" tabIndex="-1"><svg xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" id="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background='new 0 0 100 100'" xmlSpace="preserve"><title>Dark mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></label></div><div class="toc desktop-only"><button type="button" id="toc"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="toc-content"><ul class="overflow"><li class="depth-0"><a href="#苹果酸异柠檬酸α-磷酸甘油三种穿梭" data-for="苹果酸异柠檬酸α-磷酸甘油三种穿梭">苹果酸、异柠檬酸、α-磷酸甘油：三种穿梭</a></li><li class="depth-1"><a href="#0-一句话概括" data-for="0-一句话概括">0. 一句话概括</a></li><li class="depth-1"><a href="#1-为什么必须有穿梭" data-for="1-为什么必须有穿梭">1. 为什么必须有穿梭</a></li><li class="depth-1"><a href="#2-苹果酸-天冬氨酸穿梭" data-for="2-苹果酸-天冬氨酸穿梭">2. 苹果酸-天冬氨酸穿梭</a></li><li class="depth-2"><a href="#21-分布" data-for="21-分布">2.1 分布</a></li><li class="depth-2"><a href="#22-五步循环" data-for="22-五步循环">2.2 五步循环</a></li><li class="depth-2"><a href="#23-净反应" data-for="23-净反应">2.3 净反应</a></li><li class="depth-2"><a href="#24-特点" data-for="24-特点">2.4 特点</a></li><li class="depth-2"><a href="#25-临床" data-for="25-临床">2.5 临床</a></li><li class="depth-1"><a href="#3-α-磷酸甘油穿梭" data-for="3-α-磷酸甘油穿梭">3. α-磷酸甘油穿梭</a></li><li class="depth-2"><a href="#31-分布" data-for="31-分布">3.1 分布</a></li><li class="depth-2"><a href="#32-两步反应" data-for="32-两步反应">3.2 两步反应</a></li><li class="depth-2"><a href="#33-净反应" data-for="33-净反应">3.3 净反应</a></li><li class="depth-2"><a href="#34-特点" data-for="34-特点">3.4 特点</a></li><li class="depth-2"><a href="#35-生理与病理" data-for="35-生理与病理">3.5 生理与病理</a></li><li class="depth-1"><a href="#4-异柠檬酸穿梭" data-for="4-异柠檬酸穿梭">4. 异柠檬酸穿梭</a></li><li class="depth-2"><a href="#41-目的把-nadph-与乙酰单位送出去" data-for="41-目的把-nadph-与乙酰单位送出去">4.1 目的：把 NADPH 与乙酰单位送出去</a></li><li class="depth-2"><a href="#42-步骤" data-for="42-步骤">4.2 步骤</a></li><li class="depth-2"><a href="#43-与苹果酸穿梭的关系" data-for="43-与苹果酸穿梭的关系">4.3 与苹果酸穿梭的关系</a></li><li class="depth-2"><a href="#44-意义与病理" data-for="44-意义与病理">4.4 意义与病理</a></li><li class="depth-1"><a href="#5-三者横向对照" data-for="5-三者横向对照">5. 三者横向对照</a></li><li class="depth-1"><a href="#6-为什么-atp-账不同" data-for="6-为什么-atp-账不同">6. 为什么 ATP 账不同</a></li><li class="depth-1"><a href="#7-其他穿梭容易混淆" data-for="7-其他穿梭容易混淆">7. 其他&quot;穿梭&quot;（容易混淆）</a></li><li class="depth-1"><a href="#8-常见误区" data-for="8-常见误区">8. 常见误区</a></li><li class="depth-1"><a href="#9-一页速记" data-for="9-一页速记">9. 一页速记</a></li></ul></div></div><div class="molecule-wrapper desktop-only" id="molecule-wrapper" style="display:none;"><h3>结构演示</h3><svg class="zoom-btn is-hidden" id="molecule-zoom-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大结构式"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div class="molecule-head"><span class="molecule-title" id="molecule-title">结构演示</span><span class="molecule-group" id="molecule-group"></span></div><div class="molecule-view" id="molecule-view"><div class="molecule-hint" id="molecule-hint">正在加载渲染器…</div></div><div class="molecule-meta" id="molecule-meta"></div><div class="molecule-ctrl"><button class="molecule-btn" id="molecule-prev" title="上一个结构" aria-label="上一个">◀</button><span class="molecule-index" id="molecule-index">0 / 0</span><button class="molecule-btn" id="molecule-next" title="下一个结构" aria-label="下一个">▶</button><button class="molecule-btn molecule-btn-mode" id="molecule-mode" title="切换 2D / 3D">看 3D</button></div><div class="molecule-tip" id="molecule-tip"></div><div class="zoom-overlay" id="molecule-zoom-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="molecule-zoom-body"></div></div></div></div></div><div class="center"><div class="page-header"><div class="popover-hint"><h1 class="article-title">穿梭</h1><p class="content-meta">Dec 26, 2026, 14 min read</p></div></div><article class="popover-hint"><h1 id="苹果酸异柠檬酸α-磷酸甘油三种穿梭">苹果酸、异柠檬酸、α-磷酸甘油：三种穿梭<a aria-hidden="true" tabindex="-1" href="#苹果酸异柠檬酸α-磷酸甘油三种穿梭" class="internal"></a></h1>
+<blockquote>
+<p>相关笔记：<a href="../../../细胞生物学/知识点/电子传递链" class="internal">电子传递链</a>、<a href="../../../原稿/生物化学/知识点/细胞色素,铁硫蛋白,泛醌,维生素组成的辅酶" class="internal">细胞色素,铁硫蛋白,泛醌,维生素组成的辅酶</a>、<a href="../../../原稿/生物化学/知识点/基本类型" class="internal">基本类型</a></p>
+</blockquote>
+<h2 id="0-一句话概括">0. 一句话概括<a aria-hidden="true" tabindex="-1" href="#0-一句话概括" class="internal"></a></h2>
+<p>线粒体内膜不通透，NADH、NADPH、乙酰-CoA、草酰乙酸都不能自由通过。细胞于是用三套穿梭系统”绕道”搬运：</p>
+<ul>
+<li><strong>苹果酸-天冬氨酸穿梭</strong>：把胞质 NADH 原样送进基质，电子从<strong>复合体 I</strong> 进入，每个 NADH 约 <strong>2.5 ATP</strong>。</li>
+<li><strong>α-磷酸甘油穿梭</strong>：把胞质 NADH 的电子交给 <strong>Q</strong>，绕过复合体 I，每个 NADH 约 <strong>1.5 ATP</strong>。</li>
+<li><strong>异柠檬酸穿梭</strong>：把 <strong>NADPH 与乙酰单位</strong>送往胞质，服务脂肪酸与胆固醇合成，本身不是 ATP 生产线。</li>
+</ul>
+<hr/>
+<h2 id="1-为什么必须有穿梭">1. 为什么必须有穿梭<a aria-hidden="true" tabindex="-1" href="#1-为什么必须有穿梭" class="internal"></a></h2>
+<ul>
+<li><strong>内膜是封闭的</strong>：NADH、NADPH 带电荷且分子大，不能直接穿过内膜；乙酰-CoA、草酰乙酸同样不能。</li>
+<li><strong>糖酵解在胞质产生 NADH</strong>：要氧化它，必须把还原当量送进基质，否则胞质 NAD⁺ 会被耗尽，糖酵解停摆。</li>
+<li><strong>脂肪酸合成在胞质进行</strong>：需要乙酰-CoA（来自基质）与大量 NADPH（主要来自戊糖磷酸途径与苹果酸酶），而乙酰-CoA 在基质生成。</li>
+<li>所有穿梭都具备三个要素：<strong>膜上转运体</strong> + <strong>可跨膜的”载体代谢物”</strong> + <strong>两侧的酶</strong>。</li>
+</ul>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420">
+<rect width="1120" height="420" fill="#ffffff"></rect>
+<text x="560.0" y="38" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="bold" fill="#1F2937">三种穿梭：还原力从哪里进入，值多少个 ATP</text>
+<rect x="60" y="88" width="310" height="76" rx="8" fill="#FCFDFF" stroke="#DCE4EE" stroke-width="1.5"></rect>
+<rect x="60" y="88" width="6" height="76" rx="3" fill="#2F6FBF"></rect>
+<text x="82" y="114" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="bold" fill="#1F2937">苹果酸-天冬氨酸穿梭</text>
+<text x="82" y="138" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="10.2" fill="#5B6B7C">心、肝、肾；胞质 NADH → 基质 NADH</text>
+<text x="82" y="156" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="10" fill="#5B6B7C"></text>
+<rect x="405" y="88" width="310" height="76" rx="8" fill="#FCFDFF" stroke="#DCE4EE" stroke-width="1.5"></rect>
+<rect x="405" y="88" width="6" height="76" rx="3" fill="#C0392B"></rect>
+<text x="427" y="114" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="bold" fill="#1F2937">α-磷酸甘油穿梭</text>
+<text x="427" y="138" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="10.2" fill="#5B6B7C">骨骼肌、脑、棕色脂肪；胞质 NADH → FADH2</text>
+<text x="427" y="156" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="10" fill="#5B6B7C"></text>
+<rect x="750" y="88" width="310" height="76" rx="8" fill="#FCFDFF" stroke="#DCE4EE" stroke-width="1.5"></rect>
+<rect x="750" y="88" width="6" height="76" rx="3" fill="#1E8449"></rect>
+<text x="772" y="114" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="bold" fill="#1F2937">异柠檬酸穿梭</text>
+<text x="772" y="138" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="10.2" fill="#5B6B7C">脂肪组织、肝；输出 NADPH 与乙酰单位</text>
+<text x="772" y="156" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="10" fill="#5B6B7C"></text>
+<text x="60" y="236" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="11" fill="#8A94A0">线粒体内膜</text>
+<line x1="60" y1="244" x2="1060" y2="244" stroke="#C9D6E6" stroke-width="10" opacity="1.0" stroke-linecap="round"></line>
+<line x1="60" y1="244" x2="1060" y2="244" stroke="#E9F0F8" stroke-width="6" opacity="1.0" stroke-linecap="round"></line>
+<rect x="203" y="262" width="104" height="40" rx="6" fill="#FFFFFF" stroke="#9DB4CC" stroke-width="1.5"></rect>
+<text x="255" y="287" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#1F2937">复合体 I</text>
+<rect x="403" y="262" width="104" height="40" rx="6" fill="#FFFFFF" stroke="#9DB4CC" stroke-width="1.5"></rect>
+<text x="455" y="287" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#1F2937">Q 池</text>
+<rect x="573" y="262" width="104" height="40" rx="6" fill="#FFFFFF" stroke="#9DB4CC" stroke-width="1.5"></rect>
+<text x="625" y="287" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#1F2937">复合体 III</text>
+<rect x="743" y="262" width="104" height="40" rx="6" fill="#FFFFFF" stroke="#9DB4CC" stroke-width="1.5"></rect>
+<text x="795" y="287" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#1F2937">复合体 IV</text>
+<line x1="307" y1="282" x2="403" y2="282" stroke="#6B7280" stroke-width="1.6" marker-end="url(#a-6B7280)"></line>
+<line x1="507" y1="282" x2="573" y2="282" stroke="#6B7280" stroke-width="1.6" marker-end="url(#a-6B7280)"></line>
+<line x1="677" y1="282" x2="743" y2="282" stroke="#6B7280" stroke-width="1.6" marker-end="url(#a-6B7280)"></line>
+<line x1="899" y1="282" x2="924" y2="282" stroke="#6B7280" stroke-width="1.6" marker-end="url(#a-6B7280)"></line>
+<rect x="930" y="262" width="104" height="40" rx="6" fill="#FFF7F2" stroke="#E0B49A" stroke-width="1.5"></rect>
+<text x="982" y="287" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="11.5" fill="#8C4A2F">O2 → H2O</text>
+<text x="255" y="322" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="11" fill="#B5651D">2.5 ATP</text>
+<text x="455" y="322" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="11" fill="#B5651D">1.5 ATP</text>
+<line x1="215" y1="166" x2="251.0" y2="248.8" stroke="#2F6FBF" stroke-width="2.0" marker-end="url(#a-2F6FBF)" stroke-linecap="round"></line>
+<line x1="560" y1="166" x2="477.0" y2="250.9" stroke="#C0392B" stroke-width="2.0" marker-end="url(#a-C0392B)" stroke-linecap="round"></line>
+<line x1="905" y1="166" x2="905.0" y2="200.0" stroke="#1E8449" stroke-width="2.0" marker-end="url(#a-1E8449)" stroke-linecap="round"></line>
+<rect x="820" y="212" width="190" height="34" rx="6" fill="#F0F8F2" stroke="#9CCFAE" stroke-width="1.5"></rect>
+<text x="915" y="234" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="10.2" fill="#1E6B3A">NADPH（供合成，不直接产 ATP）</text>
+<text x="60" y="368" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="11" fill="#5B6B7C">苹果酸-天冬氨酸：电子从复合体 I 进入 → 每个 NADH 约 2.5 ATP</text>
+<text x="60" y="392" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="11" fill="#5B6B7C">α-磷酸甘油：电子绕过复合体 I，从 Q 进入 → 每个 NADH 约 1.5 ATP</text>
+<text x="640" y="368" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="11" fill="#1E6B3A">异柠檬酸：把 NADPH 与乙酰单位送往胞质，</text>
+<text x="640" y="392" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="11" fill="#1E6B3A">用于脂肪酸与胆固醇合成，本身不是 ATP 生产线。</text>
+<defs><marker id="a-6B7280" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#6B7280"></path></marker><marker id="a-2F6FBF" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#2F6FBF"></path></marker><marker id="a-C0392B" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#C0392B"></path></marker><marker id="a-1E8449" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#1E8449"></path></marker></defs>
+</svg>
+<hr/>
+<h2 id="2-苹果酸-天冬氨酸穿梭">2. 苹果酸-天冬氨酸穿梭<a aria-hidden="true" tabindex="-1" href="#2-苹果酸-天冬氨酸穿梭" class="internal"></a></h2>
+<h3 id="21-分布">2.1 分布<a aria-hidden="true" tabindex="-1" href="#21-分布" class="internal"></a></h3>
+<p>心脏、肝脏、肾脏活性最高；骨骼肌与脑较低（它们主要用 α-磷酸甘油穿梭）。这是”同样一个 NADH，在不同组织值不同 ATP”的解剖学基础。</p>
+<h3 id="22-五步循环">2.2 五步循环<a aria-hidden="true" tabindex="-1" href="#22-五步循环" class="internal"></a></h3>
+<ol>
+<li><strong>胞质</strong>：草酰乙酸（OAA）+ NADH → 苹果酸（Mal）+ NAD⁺，由胞质苹果酸脱氢酶（cMDH）催化。</li>
+<li><strong>跨膜</strong>：苹果酸与 α-酮戊二酸（α-KG）经<strong>苹果酸-α-酮戊二酸反向转运体</strong>（OGC，SLC25A11）交换，苹果酸进基质、α-KG 出基质。</li>
+<li><strong>基质</strong>：苹果酸 + NAD⁺ → OAA + NADH，由基质苹果酸脱氢酶（mMDH）催化——还原当量就此进入基质。</li>
+<li><strong>转氨</strong>：OAA 不能过膜，必须先在基质转氨为天冬氨酸（Asp）：OAA + 谷氨酸 → Asp + α-KG（基质天冬氨酸转氨酶，mAST/GOT2）。</li>
+<li><strong>跨膜与再生</strong>：Asp 与谷氨酸经<strong>天冬氨酸-谷氨酸反向转运体</strong>（AGC；aralar/AGC1，SLC25A12；citrin/AGC2，SLC25A13）交换；胞质中 Asp + α-KG → OAA + 谷氨酸（cAST/GOT1），OAA 回到第 1 步。</li>
+</ol>
+<h3 id="23-净反应">2.3 净反应<a aria-hidden="true" tabindex="-1" href="#23-净反应" class="internal"></a></h3>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathrm">NAD</span><span class="mord"><span class="mord mathrm">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathrm mtight">cyt</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0942em;vertical-align:-0.2827em;"></span><span class="mord"><span class="mord mathrm">NA</span><span class="mord"><span class="mord mathrm">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8115em;"><span style="top:-2.4173em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathrm mtight">matrix</span></span></span></span><span style="top:-3.1031em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">+</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2827em;"><span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1933em;vertical-align:-0.3819em;"></span><span class="mord"><span class="mord mathrm">NA</span><span class="mord"><span class="mord mathrm">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8115em;"><span style="top:-2.4542em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathrm mtight">cyt</span></span></span></span><span style="top:-3.1031em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">+</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3819em;"><span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathrm">NAD</span><span class="mord"><span class="mord mathrm">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3175em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathrm mtight">matrix</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></span></p>
+<p>中间物全部再生，<strong>没有净消耗</strong>；代价是这条循环本身接近平衡，靠内膜电位与浓度梯度驱动。</p>
+<h3 id="24-特点">2.4 特点<a aria-hidden="true" tabindex="-1" href="#24-特点" class="internal"></a></h3>
+<ul>
+<li><strong>可逆</strong>：糖异生时方向反转，把基质还原力或碳骨架送回胞质。</li>
+<li><strong>依赖转氨酶</strong>：氨基氧乙酸（AOA）抑制转氨酶即可阻断该穿梭，是常用实验工具。</li>
+<li><strong>不搬运核苷酸</strong>：真正跨膜的是苹果酸、Asp，而不是 NADH 本身。</li>
+</ul>
+<h3 id="25-临床">2.5 临床<a aria-hidden="true" tabindex="-1" href="#25-临床" class="internal"></a></h3>
+<ul>
+<li><strong>citrin 缺陷（SLC25A13）</strong>：新生儿肝内胆汁淤积（NICCD）、成人 II 型瓜氨酸血症（CTLN2）。</li>
+<li><strong>aralar 缺陷（SLC25A12）</strong>：脑髓鞘化不良、癫痫、发育迟缓。</li>
+<li>血清 AST（GOT）升高时，需想到它同时存在于胞质与线粒体，反映的可能是穿梭系统或肝细胞损伤。</li>
+</ul>
+<hr/>
+<h2 id="3-α-磷酸甘油穿梭">3. α-磷酸甘油穿梭<a aria-hidden="true" tabindex="-1" href="#3-α-磷酸甘油穿梭" class="internal"></a></h2>
+<h3 id="31-分布">3.1 分布<a aria-hidden="true" tabindex="-1" href="#31-分布" class="internal"></a></h3>
+<p>骨骼肌、脑、棕色脂肪、昆虫飞行肌；这些组织需要<strong>快速</strong>处理糖酵解产生的 NADH。</p>
+<h3 id="32-两步反应">3.2 两步反应<a aria-hidden="true" tabindex="-1" href="#32-两步反应" class="internal"></a></h3>
+<ol>
+<li><strong>胞质</strong>：磷酸二羟丙酮（DHAP）+ NADH → <strong>α-磷酸甘油（G3P）</strong> + NAD⁺，由胞质甘油-3-磷酸脱氢酶（GPD1）催化。</li>
+<li><strong>内膜外侧</strong>：G3P 被线粒体甘油-3-磷酸脱氢酶（GPD2，<strong>FAD 依赖</strong>）氧化回 DHAP，产生的 FADH₂ 直接把电子交给<strong>泛醌（Q）</strong>。</li>
+</ol>
+<h3 id="33-净反应">3.3 净反应<a aria-hidden="true" tabindex="-1" href="#33-净反应" class="internal"></a></h3>
+<p><span class="math math-inline"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathrm">NAD</span><span class="mord"><span class="mord mathrm">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathrm mtight">cyt</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathrm">Q</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7713em;"></span><span class="mord">2</span><span class="mord"><span class="mord mathrm">H</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7713em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">+</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1933em;vertical-align:-0.3819em;"></span><span class="mord"><span class="mord mathrm">NA</span><span class="mord"><span class="mord mathrm">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8115em;"><span style="top:-2.4542em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathrm mtight">cyt</span></span></span></span><span style="top:-3.1031em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">+</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3819em;"><span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathrm">Q</span><span class="mord"><span class="mord mathrm">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></span></p>
+<p>电子<strong>绕过复合体 I</strong>，从 Q 进入，因此每个 NADH 只产约 <strong>1.5 ATP</strong>。</p>
+<h3 id="34-特点">3.4 特点<a aria-hidden="true" tabindex="-1" href="#34-特点" class="internal"></a></h3>
+<ul>
+<li><strong>速度快</strong>：G3P 与 DHAP 都是小分子，GPD2 位于内膜外侧，无需跨膜转运核苷酸。</li>
+<li><strong>GPD2 受钙调节</strong>：在胰岛 β 细胞中，这条穿梭参与”代谢-分泌偶联”，把葡萄糖氧化产生的还原力转成线粒体信号。</li>
+<li><strong>不进入基质</strong>：G3P 在内膜外侧就被氧化，DHAP 返回胞质，循环在膜两侧”擦边”完成。</li>
+</ul>
+<h3 id="35-生理与病理">3.5 生理与病理<a aria-hidden="true" tabindex="-1" href="#35-生理与病理" class="internal"></a></h3>
+<ul>
+<li>肌肉、脑大量依赖它，所以这些组织里 1 个 NADH 只算 1.5 ATP。</li>
+<li>高血糖时，糖酵解通量增大导致 G3P 堆积，可转化为二酰甘油（DAG）激活 PKC，并促进晚期糖基化终产物（AGEs），是糖尿病并发症的机制之一。</li>
+<li>GPD2 活性变化与糖耐量、胰岛素分泌有关，但人群证据仍不如酶学机制清楚。</li>
+</ul>
+<hr/>
+<h2 id="4-异柠檬酸穿梭">4. 异柠檬酸穿梭<a aria-hidden="true" tabindex="-1" href="#4-异柠檬酸穿梭" class="internal"></a></h2>
+<h3 id="41-目的把-nadph-与乙酰单位送出去">4.1 目的：把 NADPH 与乙酰单位送出去<a aria-hidden="true" tabindex="-1" href="#41-目的把-nadph-与乙酰单位送出去" class="internal"></a></h3>
+<p>脂肪酸合成、胆固醇合成都在胞质进行，需要：</p>
+<ul>
+<li><strong>乙酰-CoA</strong>（碳骨架，来自基质）；</li>
+<li><strong>NADPH</strong>（还原力，主要来自戊糖磷酸途径、苹果酸酶与胞质 IDH1）。</li>
+</ul>
+<p>异柠檬酸穿梭解决的就是”基质产生的柠檬酸如何变成胞质的乙酰-CoA 与 NADPH”。</p>
+<h3 id="42-步骤">4.2 步骤<a aria-hidden="true" tabindex="-1" href="#42-步骤" class="internal"></a></h3>
+<ol>
+<li><strong>出膜</strong>：基质柠檬酸经<strong>柠檬酸转运体</strong>（CIC，SLC25A1）与苹果酸反向交换，进入胞质。</li>
+<li><strong>异构化</strong>：胞质乌头酸酶把柠檬酸 ⇌ 异柠檬酸。</li>
+<li><strong>产 NADPH</strong>：胞质异柠檬酸脱氢酶 <strong>IDH1</strong>（NADP⁺ 依赖）把异柠檬酸氧化为 α-酮戊二酸，同时生成 <strong>NADPH</strong> 与 CO₂。</li>
+<li><strong>回程</strong>：α-KG 经苹果酸-α-KG 反向转运体（OGC）或谷氨酸/天冬氨酸系统回到基质，参与下一轮。</li>
+<li><strong>产乙酰-CoA 的分支</strong>：柠檬酸也可在胞质被 <strong>ATP-柠檬酸裂解酶（ACLY）</strong> 裂解为<strong>乙酰-CoA + OAA</strong>（消耗 1 个 ATP）；OAA 还原为苹果酸，再由苹果酸酶生成丙酮酸与 NADPH，丙酮酸回基质——这条支路常称<strong>柠檬酸-丙酮酸循环</strong>。</li>
+</ol>
+<h3 id="43-与苹果酸穿梭的关系">4.3 与苹果酸穿梭的关系<a aria-hidden="true" tabindex="-1" href="#43-与苹果酸穿梭的关系" class="internal"></a></h3>
+<p>两者都使用苹果酸/α-KG 的交换系统，但<strong>方向与目的相反</strong>：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th></th><th>苹果酸-天冬氨酸穿梭</th><th>异柠檬酸穿梭</th></tr></thead><tbody><tr><td>方向</td><td>胞质 → 基质（NADH 进口）</td><td>基质 → 胞质（NADPH、乙酰单位出口）</td></tr><tr><td>核心代谢物</td><td>苹果酸、天冬氨酸</td><td>柠檬酸、异柠檬酸、α-KG</td></tr><tr><td>目的</td><td>把还原力送去氧化</td><td>把还原力与碳单位送去合成</td></tr></tbody></table>
+<h3 id="44-意义与病理">4.4 意义与病理<a aria-hidden="true" tabindex="-1" href="#44-意义与病理" class="internal"></a></h3>
+<ul>
+<li>脂肪组织、肝脏的脂肪合成高度依赖这条路线。</li>
+<li>肿瘤中 <strong>IDH1 突变</strong>（如 R132H）获得新功能，把 α-KG 转为 <strong>2-羟基戊二酸（2-HG）</strong>，抑制去甲基化酶，参与白血病与胶质瘤的发生——胞质异柠檬酸节点因此成为药物靶点。</li>
+<li>教科书常把”异柠檬酸穿梭”与”柠檬酸-丙酮酸循环”混称，答题时应说明是”输出 NADPH”还是”输出乙酰-CoA”。</li>
+</ul>
+<hr/>
+<h2 id="5-三者横向对照">5. 三者横向对照<a aria-hidden="true" tabindex="-1" href="#5-三者横向对照" class="internal"></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>维度</th><th>苹果酸-天冬氨酸</th><th>α-磷酸甘油</th><th>异柠檬酸</th></tr></thead><tbody><tr><td>主要组织</td><td>心、肝、肾</td><td>骨骼肌、脑、棕色脂肪</td><td>脂肪组织、肝</td></tr><tr><td>跨膜载体</td><td>苹果酸/α-KG、Asp/Glu</td><td>G3P/DHAP</td><td>柠檬酸/苹果酸、α-KG</td></tr><tr><td>电子入口</td><td>复合体 I（NADH）</td><td>泛醌 Q（FADH₂）</td><td>不进入呼吸链</td></tr><tr><td>产物</td><td>基质 NADH</td><td>QH₂</td><td>胞质 NADPH、乙酰-CoA</td></tr><tr><td>ATP 产量</td><td>约 2.5 / NADH</td><td>约 1.5 / NADH</td><td>不直接产 ATP</td></tr><tr><td>可逆性</td><td>可逆</td><td>基本单向（受 GPD2 调控）</td><td>单向输出</td></tr><tr><td>关键酶</td><td>cMDH、mMDH、AST</td><td>GPD1、GPD2</td><td>CIC、乌头酸酶、IDH1、ACLY</td></tr></tbody></table>
+<hr/>
+<h2 id="6-为什么-atp-账不同">6. 为什么 ATP 账不同<a aria-hidden="true" tabindex="-1" href="#6-为什么-atp-账不同" class="internal"></a></h2>
+<ul>
+<li>复合体 I 泵出 4 个 H⁺，复合体 III 泵 4 个，复合体 IV 泵 2 个；NADH 从 I 进入共 10 H⁺，约 2.5 ATP。</li>
+<li>FADH₂（以及 G3P 穿梭送来的电子）从 Q 进入，跳过复合体 I，只有 6 H⁺，约 1.5 ATP。</li>
+<li>所以”1 个 NADH 等于 2.5 还是 1.5 ATP”，取决于<strong>它走哪条穿梭</strong>——这是生化考试里最经典的陷阱之一。</li>
+</ul>
+<hr/>
+<h2 id="7-其他穿梭容易混淆">7. 其他”穿梭”（容易混淆）<a aria-hidden="true" tabindex="-1" href="#7-其他穿梭容易混淆" class="internal"></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>名称</th><th>搬运什么</th><th>是否跨内膜</th></tr></thead><tbody><tr><td>肉碱穿梭</td><td>长链脂酰-CoA 进入基质</td><td>是（脂酰肉碱/肉碱交换）</td></tr><tr><td>柠檬酸-丙酮酸循环</td><td>乙酰-CoA 出基质</td><td>是（与异柠檬酸穿梭部分重叠）</td></tr><tr><td>苹果酸-天冬氨酸穿梭</td><td>NADH 进基质</td><td>是</td></tr><tr><td>肌酸-磷酸肌酸穿梭</td><td>能量缓冲（ATP/PCr）</td><td>否，属胞质-线粒体能量传递</td></tr><tr><td>乳酸穿梭</td><td>乳酸在细胞/组织间转移</td><td>否，属细胞间代谢耦合</td></tr></tbody></table>
+<blockquote>
+<p>“穿梭”一词在中文教材里用法较宽，答题时要说明是<strong>跨线粒体内膜的还原力/碳单位转运</strong>，还是<strong>细胞间的代谢物转移</strong>。</p>
+</blockquote>
+<hr/>
+<h2 id="8-常见误区">8. 常见误区<a aria-hidden="true" tabindex="-1" href="#8-常见误区" class="internal"></a></h2>
+<ol>
+<li><strong>“三种穿梭都产 2.5 ATP”</strong>：α-磷酸甘油穿梭只产 1.5，因为电子从 Q 进入。</li>
+<li><strong>“α-磷酸甘油被运进基质”</strong>：它在内膜外侧就被 GPD2 氧化，DHAP 返回胞质。</li>
+<li><strong>“苹果酸穿梭消耗草酰乙酸”</strong>：OAA 在循环中再生，净消耗的是胞质 NADH。</li>
+<li><strong>“草酰乙酸可以直接过膜”</strong>：不能，必须先转氨成天冬氨酸。</li>
+<li><strong>“异柠檬酸穿梭产 ATP”</strong>：它输出 NADPH 与乙酰单位，供合成代谢。</li>
+<li><strong>“异柠檬酸穿梭就是 TCA 循环”</strong>：前者在胞质、用 IDH1/NADP⁺；后者在基质、用 IDH3/NAD⁺。</li>
+<li><strong>“所有组织都用苹果酸穿梭”</strong>：骨骼肌、脑主要用 α-磷酸甘油穿梭。</li>
+<li><strong>“苹果酸穿梭不可逆”</strong>：它可逆，糖异生时反向运行。</li>
+<li><strong>“G3P 的 FADH₂ 进复合体 II”</strong>：直接交给 Q，不经过复合体 II。</li>
+<li><strong>“乳酸穿梭也是线粒体膜穿梭”</strong>：它是细胞间/细胞内的乳酸转移，不跨内膜。</li>
+</ol>
+<hr/>
+<h2 id="9-一页速记">9. 一页速记<a aria-hidden="true" tabindex="-1" href="#9-一页速记" class="internal"></a></h2>
+<ul>
+<li><strong>苹果酸-天冬氨酸</strong>：OAA→Mal 进基质→OAA→Asp 出；电子进<strong>复合体 I</strong>，<strong>2.5 ATP</strong>；心肝肾。</li>
+<li><strong>α-磷酸甘油</strong>：DHAP→G3P，膜外 GPD2 氧化，电子进 <strong>Q</strong>，<strong>1.5 ATP</strong>；肌肉脑。</li>
+<li><strong>异柠檬酸</strong>：柠檬酸出→异柠檬酸→α-KG + <strong>NADPH</strong>（IDH1）；ACLY 支路产<strong>乙酰-CoA</strong>；供脂肪/胆固醇合成。</li>
+<li><strong>判断口诀</strong>：进复合体 I 的算 2.5，进 Q 的算 1.5，出 NADPH 的不算 ATP。</li>
+<li><strong>临床</strong>：citrin 缺陷、aralar 缺陷、IDH1 突变、糖尿病中的 G3P 堆积。</li>
+</ul></article></div><div class="right sidebar"><div class="graph"><h3>双向链接图谱</h3><svg class="zoom-btn" id="global-graph-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大图谱"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div class="graph-outer"><div id="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.7,&quot;repelForce&quot;:0.7,&quot;centerForce&quot;:0.4,&quot;linkDistance&quot;:18,&quot;fontSize&quot;:0.5,&quot;opacityScale&quot;:1.5}"></div></div><div class="zoom-overlay" id="global-graph-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:1,&quot;repelForce&quot;:0.7,&quot;centerForce&quot;:0.35,&quot;linkDistance&quot;:45,&quot;fontSize&quot;:0.7,&quot;opacityScale&quot;:1.5}"></div></div></div></div><div class="markmap-wrapper"><h3>思维导图</h3><svg class="zoom-btn" id="markmap-zoom-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="button" aria-label="放大思维导图"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><div id="markmap-container" class="markmap-container"></div><div class="zoom-overlay" id="markmap-zoom-outer"><div class="zoom-overlay-inner"><div class="zoom-overlay-body" id="markmap-zoom-body"></div></div></div></div></div></div><footer><hr/><p>Powered by GLM-5.2, Kimi 2.6 and Seed 2.1</p><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.0.8</a>, © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer><div class="timer-float"><div class="timer-ball">25:00</div><div class="timer-panel"><div class="timer-header"><span class="timer-title">⏱️ 计时器</span><button class="timer-close">×</button></div><div class="timer-progress"><div class="timer-progress-bar"></div></div><div class="timer-display"><div class="timer-time">25:00</div><div class="timer-mode">专注模式</div></div><div class="timer-modes"><button class="timer-mode-btn active" data-mode="pomodoro">专注</button><button class="timer-mode-btn" data-mode="shortBreak">短休息</button><button class="timer-mode-btn" data-mode="longBreak">长休息</button><button class="timer-mode-btn" data-mode="custom">自定义</button></div><div class="timer-custom"><label>自定义时长（分钟）</label><input type="number" value="25" min="1" max="120"/></div><div class="timer-controls"><button class="timer-btn start">开始</button><button class="timer-btn reset">重置</button></div></div></div><div class="todo-float" data-spa-preserve="true" id="todo-component"><div class="todo-ball">待办</div><div class="todo-panel"><div class="todo-header"><span class="todo-title">待办事项</span><button class="todo-close">×</button></div><div class="todo-input-container"><input type="text" class="todo-input" placeholder="添加待办..."/><button class="todo-add-btn">添加</button></div><div class="todo-list"></div></div></div></div></body><script type="application/javascript">// quartz/components/scripts/quartz/components/scripts/callout.inline.ts
+function toggleCallout() {
+  const outerBlock = this.parentElement;
+  outerBlock.classList.toggle(`is-collapsed`);
+  const collapsed = outerBlock.classList.contains(`is-collapsed`);
+  const height = collapsed ? this.scrollHeight : outerBlock.scrollHeight;
+  outerBlock.style.maxHeight = height + `px`;
+  let current = outerBlock;
+  let parent = outerBlock.parentElement;
+  while (parent) {
+    if (!parent.classList.contains(`callout`)) {
+      return;
+    }
+    const collapsed2 = parent.classList.contains(`is-collapsed`);
+    const height2 = collapsed2 ? parent.scrollHeight : parent.scrollHeight + current.scrollHeight;
+    parent.style.maxHeight = height2 + `px`;
+    current = parent;
+    parent = parent.parentElement;
+  }
+}
+function setupCallout() {
+  const collapsible = document.getElementsByClassName(
+    `callout is-collapsible`
+  );
+  for (const div of collapsible) {
+    const title = div.firstElementChild;
+    if (title) {
+      title.removeEventListener(`click`, toggleCallout);
+      title.addEventListener(`click`, toggleCallout);
+      const collapsed = div.classList.contains(`is-collapsed`);
+      const height = collapsed ? title.scrollHeight : div.scrollHeight;
+      div.style.maxHeight = height + `px`;
+    }
+  }
+}
+document.addEventListener(`nav`, setupCallout);
+window.addEventListener(`resize`, setupCallout);
+</script><script type="module">
+// ===== 科学示意图渲染（Mermaid + SMILES）=====
+// 由 quartz/plugins/transformers/scienceDiagrams.ts 注入。
+// 约定：渲染失败时**不要**动原始文本，用户至少还能读到内容。
+
+const DIAGRAM_MERMAID_URLS = [
+  'https://cdn.jsdelivr.net/npm/mermaid@11.12.0/dist/mermaid.esm.min.mjs',
+  'https://unpkg.com/mermaid@11.12.0/dist/mermaid.esm.min.mjs',
+  'https://esm.sh/mermaid@11.12.0',
+]
+
+const DIAGRAM_SMILES_URLS = [
+  'https://cdn.jsdelivr.net/npm/smiles-drawer@2.1.7/dist/smiles-drawer.min.js',
+  'https://unpkg.com/smiles-drawer@2.1.7/dist/smiles-drawer.min.js',
+]
+
+function diagramIsDark() {
+  return document.documentElement.getAttribute('saved-theme') === 'dark'
+}
+
+function diagramTheme() {
+  return diagramIsDark() ? 'dark' : 'light'
+}
+
+// ---------- Mermaid ----------
+
+let mermaidPromise = null
+let mermaidInitedTheme = null
+
+function loadMermaid() {
+  if (mermaidPromise) return mermaidPromise
+  mermaidPromise = (async () => {
+    for (const url of DIAGRAM_MERMAID_URLS) {
+      try {
+        const mod = await import(url)
+        return mod.default ?? mod
+      } catch (err) {
+        console.warn('[mermaid] CDN 失败，换下一个源：', url, err)
+      }
+    }
+    console.warn('[mermaid] 所有 CDN 都没加载成功')
+    return null
+  })()
+  return mermaidPromise
+}
+
+async function renderMermaid() {
+  const nodes = Array.from(document.querySelectorAll('code.mermaid'))
+  if (nodes.length === 0) return
+
+  const mermaid = await loadMermaid()
+  if (!mermaid) {
+    nodes.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramTheme()
+  if (mermaidInitedTheme !== theme) {
+    const dark = theme === 'dark'
+    // 透明底 + 透明节点：不画白框，切换主题时不会出现“白底白字”。
+    // 文字/连线的颜色按当前主题给，主题切换时由下面的 MutationObserver 重渲染。
+    mermaid.initialize({
+      startOnLoad: false,
+      securityLevel: 'loose',
+      theme: 'base',
+      themeVariables: {
+        darkMode: dark,
+        background: 'transparent',
+        primaryColor: 'transparent',
+        mainBkg: 'transparent',
+        secondaryColor: 'transparent',
+        tertiaryColor: 'transparent',
+        primaryTextColor: dark ? '#f8fafc' : '#0f172a',
+        textColor: dark ? '#f8fafc' : '#0f172a',
+        primaryBorderColor: dark ? '#cbd5e1' : '#334155',
+        nodeBorder: dark ? '#cbd5e1' : '#334155',
+        lineColor: dark ? '#cbd5e1' : '#334155',
+        clusterBkg: 'transparent',
+        clusterBorder: dark ? '#64748b' : '#cbd5e1',
+        edgeLabelBackground: 'transparent',
+        fontSize: '16px',
+      },
+      fontFamily: 'var(--bodyFont)',
+    })
+    mermaidInitedTheme = theme
+  }
+
+  for (const el of nodes) {
+    // 首次渲染从文本里取源码；之后（换主题）从 dataset 取，
+    // 因为渲染完 innerHTML 已经被换成 SVG 了。
+    const src = el.dataset.diagramSrc || el.textContent || ''
+    el.dataset.diagramSrc = src
+    if (el.dataset.renderedTheme === theme) {
+      if (el.querySelector('svg')) continue
+    }
+
+    try {
+      const id = 'mmd-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+      const result = await mermaid.render(id, src)
+      el.innerHTML = result.svg
+      el.dataset.renderedTheme = theme
+      el.classList.remove('diagram-failed')
+      normalizeMermaid(el.querySelector('svg'))
+    } catch (err) {
+      console.warn('[mermaid] 渲染失败，保留源码：', err)
+      el.textContent = src
+      el.dataset.renderedTheme = ''
+      el.classList.add('diagram-failed')
+    }
+  }
+}
+
+// ---------- SMILES（Obsidian Chem 语法）----------
+
+let smilesPromise = null
+
+function loadScriptOnce(url) {
+  return new Promise((resolve) => {
+    const s = document.createElement('script')
+    s.src = url
+    s.async = true
+    s.onload = () => resolve(true)
+    s.onerror = () => resolve(false)
+    document.head.appendChild(s)
+  })
+}
+
+function loadSmilesDrawer() {
+  if (window.SmilesDrawer) {
+    if (window.SmilesDrawer.Drawer) return Promise.resolve(window.SmilesDrawer)
+  }
+  if (smilesPromise) return smilesPromise
+  smilesPromise = (async () => {
+    for (const url of DIAGRAM_SMILES_URLS) {
+      const ok = await loadScriptOnce(url)
+      if (ok) {
+        if (window.SmilesDrawer) {
+          if (window.SmilesDrawer.Drawer) return window.SmilesDrawer
+        }
+      }
+    }
+    console.warn('[smiles] SmilesDrawer 加载失败')
+    return null
+  })()
+  return smilesPromise
+}
+
+function drawSmilesLine(SD, line, host, theme, width, height, onError) {
+  SD.parse(
+    line,
+    (tree) => {
+      try {
+        // ⚠️ 2.1.7 的 UMD 包有 bug：Drawer.drawCanvas 内部引用不存在的 this.svgDrawer，
+        // 走 canvas 必炸（drawCanvas is not a function / 读 undefined 的 draw）。
+        // 能用的是 SvgDrawer.draw(tree, svg, theme, null, false) —— 注意第 4 个参数
+        // 必须是 null（weights），传 false 会让内部的 svgWrapper 不初始化。
+        // 直接画成 SVG 也更清晰：矢量图，缩放不糊，还能继承主题配色。
+        const drawer = new SD.SvgDrawer({
+          width: width,
+          height: height,
+          bondThickness: 1.1,
+          padding: 12,
+          terminalCarbons: true,
+        })
+        const NS = 'http://www.w3.org/2000/svg'
+        const svg = document.createElementNS(NS, 'svg')
+        svg.setAttribute('xmlns', NS)
+        svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height)
+        svg.setAttribute('width', '100%')
+        svg.setAttribute('height', String(height))
+        drawer.draw(tree, svg, theme, null, false)
+        svg.style.maxWidth = '100%'
+        svg.style.height = 'auto'
+        host.appendChild(svg)
+      } catch (err) {
+        onError(err)
+      }
+    },
+    onError,
+  )
+}
+
+async function renderSmiles() {
+  const blocks = Array.from(document.querySelectorAll('code.smiles-diagram'))
+  if (blocks.length === 0) return
+
+  const SD = await loadSmilesDrawer()
+  if (!SD) {
+    blocks.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramIsDark() ? 'dark' : 'light'
+
+  for (const code of blocks) {
+    const pre = code.parentElement
+    if (!pre) continue
+
+    const src = code.dataset.diagramSrc || code.textContent || ''
+    code.dataset.diagramSrc = src
+    const lines = src
+      .split('\n')
+      .map((s) => s.trim())
+      .filter((s) => !(!s.length || s.startsWith('#')))
+
+    let wrap = pre.nextElementSibling
+    if (!wrap) {
+      wrap = document.createElement('div')
+      wrap.className = 'smiles-diagram-wrap'
+      pre.after(wrap)
+      pre.hidden = true
+    }
+    if (!wrap.classList.contains('smiles-diagram-wrap')) {
+      wrap = document.createElement('div')
+      wrap.className = 'smiles-diagram-wrap'
+      pre.after(wrap)
+      pre.hidden = true
+    }
+    wrap.innerHTML = ''
+
+    lines.forEach((line) => {
+      const fig = document.createElement('figure')
+      fig.className = 'smiles-item'
+      fig.title = line
+      wrap.appendChild(fig)
+      drawSmilesLine(SD, line, fig, theme, 240, 240, (err) => {
+        console.warn('[smiles] 解析失败：', line, err)
+        fig.classList.add('diagram-failed')
+        fig.textContent = line
+      })
+    })
+  }
+}
+
+// ---------- 行内 $smiles=...（Obsidian Chem 的行内语法）----------
+
+const INLINE_SMILES_RE = /\$smiles=([^\s,;，。；、]+)/g
+
+function expandInlineSmiles() {
+  const host = document.querySelector('.markdown-preview-view') || document.body
+  if (!host) return
+
+  const walker = document.createTreeWalker(host, NodeFilter.SHOW_TEXT, null)
+  const nodes = []
+  while (walker.nextNode()) {
+    const node = walker.currentNode
+    const text = node.nodeValue
+    if (!text) continue
+    if (text.indexOf('$smiles=') === -1) continue
+    const parent = node.parentElement
+    if (!parent) continue
+    if (parent.closest('pre, code, .katex, script, style')) continue
+    nodes.push(node)
+  }
+
+  nodes.forEach((node) => {
+    const text = node.nodeValue || ''
+    const frag = document.createDocumentFragment()
+    let last = 0
+    text.replace(INLINE_SMILES_RE, (match, smiles, index) => {
+      if (index > last) frag.appendChild(document.createTextNode(text.slice(last, index)))
+      const span = document.createElement('span')
+      span.className = 'smiles-inline'
+      span.dataset.smiles = smiles
+      span.title = smiles
+      frag.appendChild(span)
+      last = index + match.length
+      return match
+    })
+    if (last === 0) return
+    if (last !== text.length) frag.appendChild(document.createTextNode(text.slice(last)))
+    if (node.parentNode) node.parentNode.replaceChild(frag, node)
+  })
+}
+
+async function renderInlineSmiles() {
+  const spans = Array.from(document.querySelectorAll('span.smiles-inline'))
+  if (spans.length === 0) return
+
+  const SD = await loadSmilesDrawer()
+  if (!SD) {
+    spans.forEach((el) => el.classList.add('diagram-failed'))
+    return
+  }
+
+  const theme = diagramIsDark() ? 'dark' : 'light'
+  for (const span of spans) {
+    if (span.dataset.renderedTheme === theme) {
+      if (span.querySelector('svg')) continue
+    }
+    const smiles = span.dataset.smiles || ''
+    if (!smiles) continue
+
+    span.innerHTML = ''
+    drawSmilesLine(SD, smiles, span, theme, 110, 110, (err) => {
+      console.warn('[smiles] 行内解析失败：', smiles, err)
+      span.classList.add('diagram-failed')
+      span.textContent = smiles
+    })
+    span.dataset.renderedTheme = theme
+  }
+}
+
+// ---------- 入口与主题联动 ----------
+
+function renderAllDiagrams() {
+  expandInlineSmiles()
+  wrapInlineSvgs()
+  normalizeSvgCards()
+  renderMermaid().catch((err) => console.warn('[diagrams] mermaid 渲染异常', err))
+  renderSmiles().catch((err) => console.warn('[diagrams] smiles 渲染异常', err))
+  renderInlineSmiles().catch((err) => console.warn('[diagrams] 行内 smiles 渲染异常', err))
+}
+
+// ---------- 统一处理正文里的内联 SVG（用户手写 / ASCII 改造产生的）----------
+// ![[x.svg]] 由 localSvg.ts 在构建期内联并包好 .svg-figure；
+// 这里负责 md 里直接写的 svg：套白卡片、强制深色墨水，
+// 否则暗色模式下 currentColor 变白、压在图里的浅色块上会看不见。
+
+function colorLum(value) {
+  if (!value) return null
+  // 注意：这段脚本整体写在模板字符串里，正则里的 ( 和 ) 会被吃掉，
+  // 所以不要用带括号的正则，直接抽数字。
+  const nums = String(value).replace(/[^0-9.,]/g, '')
+  if (!nums) return null
+  const parts = nums.split(',').map((v) => parseFloat(v))
+  if (!parts.length) return null
+  if (parts.length > 3) {
+    if (parts[3] === 0) return null
+  }
+  const r = parts[0] || 0
+  const g = parts[1] || 0
+  const b = parts[2] || 0
+  return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255
+}
+
+// 一张 SVG 卡片的对比度修复：
+// 1) 整张图自带深色底 → 卡片换深底、文字转浅色；
+// 2) 否则一律白底：把浅色文字（白/浅灰）改成深墨，把浅色描边改成深灰，
+//    这样不会出现“白底白字/浅灰字看不清/整张图像空的”。
+function normalizeSvgCard(svg, card) {
+  if (!svg) return
+  if (svg.dataset.contrastFixed === '1') return
+  svg.dataset.contrastFixed = '1'
+
+  let vb = null
+  if (svg.viewBox) vb = svg.viewBox.baseVal
+  let vw = 0
+  let vh = 0
+  if (vb) {
+    if (vb.width) vw = vb.width
+    if (vb.height) vh = vb.height
+  }
+
+  let darkBg = false
+  const rects = Array.from(svg.querySelectorAll('rect'))
+  for (const rect of rects) {
+    const w = parseFloat(rect.getAttribute('width') || '0')
+    const h = parseFloat(rect.getAttribute('height') || '0')
+    if (!vw || !vh) continue
+    if (vw * 0.85 > w) continue
+    if (vh * 0.85 > h) continue
+    const lum = colorLum(getComputedStyle(rect).fill)
+    if (lum !== null) {
+      if (0.45 > lum) darkBg = true
+    }
+  }
+
+  const ink = darkBg ? '#f8fafc' : '#1f2937'
+  const line = darkBg ? '#cbd5e1' : '#334155'
+  card.classList.toggle('is-dark', darkBg)
+
+  for (const text of Array.from(svg.querySelectorAll('text, tspan'))) {
+    const lum = colorLum(getComputedStyle(text).fill)
+    if (lum === null) continue
+    if (darkBg) {
+      if (0.55 > lum) text.style.fill = ink
+    } else {
+      if (lum > 0.55) text.style.fill = ink
+      if (text.style.stroke) {
+        const sl = colorLum(getComputedStyle(text).stroke)
+        if (sl !== null) {
+          if (sl > 0.8) text.style.stroke = 'none'
+        }
+      }
+    }
+  }
+
+  for (const shape of Array.from(svg.querySelectorAll('line, path, polyline, polygon, circle, ellipse, rect'))) {
+    const stroke = getComputedStyle(shape).stroke
+    const lum = colorLum(stroke)
+    if (lum !== null) {
+      if (lum > 0.85) shape.style.stroke = line
+    }
+    if (darkBg) continue
+    const fill = colorLum(getComputedStyle(shape).fill)
+    if (fill === null) continue
+    if (fill > 0.96) {
+      // 纯白填充在白卡上等于隐形：箭头、方框、分隔条都可能这样。
+      // 背景大矩形除外（它就是画布本身）。
+      const rect = shape.getBoundingClientRect()
+      const cardRect = card.getBoundingClientRect()
+      if (rect.width > cardRect.width * 0.92) continue
+      if (rect.height > cardRect.height * 0.92) continue
+      shape.style.fill = '#e5e7eb'
+    }
+  }
+}
+
+function normalizeSvgCards() {
+  const nodes = document.querySelectorAll('figure.svg-figure svg, span.svg-card svg')
+  for (const svg of Array.from(nodes)) {
+    const card = svg.closest('figure.svg-figure') || svg.closest('span.svg-card')
+    if (card) normalizeSvgCard(svg, card)
+  }
+}
+
+// Mermaid 也统一：节点填充全部透明（保留描边区分分组），
+// 文字按主题上色；高度超过 78vh 的图缩到可读尺寸（点击仍可放大）。
+function normalizeMermaid(svg) {
+  if (!svg) return
+  const dark = diagramIsDark()
+  const ink = dark ? '#f8fafc' : '#0f172a'
+  const line = dark ? '#cbd5e1' : '#334155'
+  const shapes = svg.querySelectorAll('.node rect, .node polygon, .node circle, .node ellipse, .node path')
+  for (const el of Array.from(shapes)) {
+    el.style.setProperty('fill', 'transparent', 'important')
+    if (el.style.stroke) el.style.setProperty('stroke', line, 'important')
+  }
+  for (const el of Array.from(svg.querySelectorAll('.nodeLabel, .edgeLabel, .label, text'))) {
+    // classDef 的 color 写在 mermaid 注入的 style 标签里，必须 !important 才盖得住
+    el.style.setProperty('fill', ink, 'important')
+    el.style.setProperty('color', ink, 'important')
+  }
+  // 尺寸策略（不放大、不过度缩小）：
+  // - 小图保持原始尺寸，不再被拉伸到满行（否则字会突然变巨大）；
+  // - 超宽图缩到容器宽度，但最多缩到 0.7 倍（约 11px 正文），再宽就横向滚动；
+  // - 超高由 CSS 的 max-height + overflow 处理。
+  // 注意：这段脚本在模板字符串里，不能出现 &amp;&amp; 和小于号。
+  let vb = null
+  if (svg.viewBox) vb = svg.viewBox.baseVal
+  const host = svg.parentElement
+  if (vb) {
+    if (vb.width > 0) {
+      if (host) {
+        const avail = host.clientWidth || Math.min(750, window.innerWidth * 0.7)
+        let target = vb.width
+        if (target > avail) {
+          const minW = vb.width * 0.7
+          target = avail > minW ? avail : minW
+        }
+        svg.style.setProperty('width', Math.round(target) + 'px', 'important')
+        svg.style.setProperty('max-width', 'none', 'important')
+        svg.style.setProperty('height', 'auto', 'important')
+      }
+    }
+  }
+}
+
+function wrapInlineSvgs() {
+  const article = document.querySelector('article') || document.body
+  if (!article) return
+  const svgs = Array.from(article.querySelectorAll('svg'))
+  for (const svg of svgs) {
+    if (svg.closest('code.mermaid')) continue
+    if (svg.closest('.svg-figure')) continue
+    if (svg.closest('span.svg-card')) continue
+    if (svg.closest('.callout')) continue
+    if (svg.closest('.graph')) continue
+    if (svg.closest('.markmap-wrapper')) continue
+    if (svg.closest('.molecule-wrapper')) continue
+    // KaTeX 会插一个 width=&quot;400em&quot;、height≈0 的 SVG 撑高排版，别包成图卡片。
+    if (svg.closest('.katex')) continue
+    if (svg.closest('.katex-display')) continue
+    if (svg.getAttribute('width') === '400em') continue
+    if (svg.closest('a')) continue
+    if (svg.closest('button')) continue
+    const card = document.createElement('span')
+    card.className = 'svg-card'
+    svg.parentNode.insertBefore(card, svg)
+    card.appendChild(svg)
+    svg.classList.add('inlined-svg')
+  }
+}
+
+// ---------- 点击放大（Mermaid + 内联 SVG 共用）----------
+
+let diagramZoomEl = null
+
+function diagramZoomOverlay() {
+  if (diagramZoomEl) return diagramZoomEl
+  const overlay = document.createElement('div')
+  overlay.className = 'diagram-zoom-overlay'
+  const body = document.createElement('div')
+  body.className = 'diagram-zoom-body'
+  const close = document.createElement('button')
+  close.className = 'diagram-zoom-close'
+  close.setAttribute('aria-label', '关闭')
+  close.textContent = '×'
+  overlay.appendChild(body)
+  overlay.appendChild(close)
+  document.body.appendChild(overlay)
+  diagramZoomEl = overlay
+
+  const hide = () => {
+    overlay.classList.remove('is-open')
+    body.innerHTML = ''
+    document.body.classList.remove('diagram-zoom-lock')
+  }
+  overlay.addEventListener('click', (event) => {
+    if (event.target === overlay) hide()
+  })
+  close.addEventListener('click', hide)
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') hide()
+  })
+  return overlay
+}
+
+function openDiagramZoom(svg) {
+  const overlay = diagramZoomOverlay()
+  const body = overlay.querySelector('.diagram-zoom-body')
+  if (!body) return
+  body.innerHTML = ''
+  const clone = svg.cloneNode(true)
+  clone.removeAttribute('width')
+  clone.removeAttribute('height')
+  clone.style.width = '100%'
+  // 高图在浮层里也保持原始纵横比，超出部分滚动查看，不压扁。
+  clone.style.height = 'auto'
+  clone.style.maxWidth = '100%'
+  clone.style.maxHeight = 'none'
+  body.appendChild(clone)
+  overlay.classList.add('is-open')
+  document.body.classList.add('diagram-zoom-lock')
+}
+
+document.addEventListener('click', (event) => {
+  const target = event.target
+  if (!target) return
+  if (!target.closest) return
+  const svg = target.closest('code.mermaid svg, figure.svg-figure svg, span.svg-card svg')
+  if (!svg) return
+  openDiagramZoom(svg)
+})
+
+document.addEventListener('nav', renderAllDiagrams)
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', renderAllDiagrams)
+} else {
+  renderAllDiagrams()
+}
+
+// 站点主题切换只改 html 上的 saved-theme 属性，没有自定义事件，
+// 只能盯着这个属性（MEMORY.md 里记过这条）。
+let diagramThemeTimer = undefined
+new MutationObserver(() => {
+  if (diagramThemeTimer) clearTimeout(diagramThemeTimer)
+  diagramThemeTimer = setTimeout(renderAllDiagrams, 200)
+}).observe(document.documentElement, { attributes: true, attributeFilter: ['saved-theme'] })
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.7/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../../../postscript.js" type="module"></script></html>
