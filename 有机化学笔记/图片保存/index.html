@@ -287,6 +287,30 @@ function expandInlineSmiles() {
   const host = document.querySelector('.markdown-preview-view') || document.body
   if (!host) return
 
+  // Obsidian 里常见写法是把 $smiles=... 塞进行内反引号里。
+  // 下面这段先处理 code 元素，否则会被后面的 walker 当作代码跳过。
+  const codes = Array.from(host.querySelectorAll('code'))
+  for (const code of codes) {
+    if (code.closest('pre')) continue
+    const codeText = code.textContent || ''
+    if (codeText.indexOf('$smiles=') === -1) continue
+    const frag = document.createDocumentFragment()
+    let last = 0
+    codeText.replace(INLINE_SMILES_RE, (match, smiles, index) => {
+      if (index > last) frag.appendChild(document.createTextNode(codeText.slice(last, index)))
+      const span = document.createElement('span')
+      span.className = 'smiles-inline'
+      span.dataset.smiles = smiles
+      span.title = smiles
+      frag.appendChild(span)
+      last = index + match.length
+      return match
+    })
+    if (last === 0) continue
+    if (last !== codeText.length) frag.appendChild(document.createTextNode(codeText.slice(last)))
+    if (code.parentNode) code.parentNode.replaceChild(frag, code)
+  }
+
   const walker = document.createTreeWalker(host, NodeFilter.SHOW_TEXT, null)
   const nodes = []
   while (walker.nextNode()) {
